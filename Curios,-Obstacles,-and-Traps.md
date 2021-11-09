@@ -263,6 +263,34 @@ Mess around with this machine.
 | Quirk | Random Positive Quirk | Shovel, 80% | `정교한 공학 설계에 영감을 불어넣었습니다!`<br/>`Delicate engineering inspires the hero!` |
 | Loot | 1 "G" + Drop 1 random potion, or a warpstone | Torch, 100% | `횃불로 태우자 잔해들이 결정화됩니다.`<br/>`Burning it left us with crystalized gems.` |
 
+## Sack Rat's Stash (주머니쥐의 상자): Secret Room
+
+[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/sackrats_stash.png]]
+
+```
+주머니쥐가 숨겨둔 상자입니다. 도둑의 집을 한 번 도둑질해볼까요?
+A chest hidden by a sack rat. Shall we teach the thief a lesson?
+```
+
+Tags: Treasure, All, Scrouning
+
+### Barehand:
+
+```
+상자를 열어봅시다.
+Let's open the chest.
+```
+
+| effect type     | effect       | Chance  | String | 
+| :--------- |  :--------------------------------- | :------ | :---------------------------- | 
+| Loot | 2 'C' Tables | 100% | `상당히 많은 양의 골드가 숨겨져있습니다!`<br/>`Quite an amount of gold!` |
+
+### Interacted with Provisions:
+
+| effect type     | effect       | Provision, Chance  | String | 
+| :--------- |  :--------------------------------- | :---------------- | :---------------------------- |
+| Loot | 1 Rare or above trinket + 1 'C' Table | Key, 100% | `열쇠가 맞아들어갑니다! 매우 희귀한 장신구를 발견했습니다!`<br/>`The key works! A very rare trinket retrieved!` |
+
 ## Noisy Repair - 상호작용할 때 이름 및 설명이 뜨지 않음
 
 [[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/props/shared/curios/noisy_repairs/noisy_repairs.png]]
