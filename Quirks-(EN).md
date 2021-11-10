@@ -18,6 +18,7 @@ If infected, start from Exposed (Stage 2)
 * Stage 2 - Exposed
 * Stage 2' - Enlaced
 * Stage 3 - Corrupted
+* Upon using a cure - Tended
 
 ## Warpstone
 
@@ -33,6 +34,7 @@ If infected, start from Exposed (Stage 2)
  
 * Blight / Stun Chance +10% (3 rds), Stress +5
 * No chance to catch WSA in 1st usage. If used for 2nd time in the same quest, 100% chance to catch WSA.
+* From 3rd usage and onward, +10 Stress, with 100% chance to catch WSA and without buffs.
 
 ### Warped Effect: 
 * +20 rds of duration, Blight / Stun Chance +10% (20 rds)
@@ -104,6 +106,7 @@ If infected, start from Exposed (Stage 2)
 | WSA - Exposed   |  `max hp +0.1`                                                                                        | `stress recv +0.15`<br/>`blight res -0.1`                                                                                                                                                                                                                               | CC <br/> Other WSAs <br/> Darkwraith, Pelagic<br/>Cryophilic (Mountain)  | 21 ~ 39 rds<br/>+100rds if not in vmt_mine    |
 | WSA - Enlaced   |  `max hp +0.15`<br/>`spd +2`<br/>`dmg +0.1`                                                                                         | `stress recv +0.15`<br/>`blight res -0.1`                                                                                                                                                                                                                               | CC <br/> Other WSAs <br/> Darkwraith, Pelagic<br/>Cryophilic (Mountain)  |  19 ~ 31 rds    |
 | WSA - Corrupted    |                                                                                               | `stress recv p +0.5`<br/>`resolve check p -0.2`<br/>`blight res -0.3`<br/>`max_hp p -0.2`<br/>`spd -4`                                                                                                                                                                              | CC <br/> Other WSAs <br/> Darkwraith, Pelagic<br/>Cryophilic (Mountain) |  indefinite    |
+| WSA - Tended    | `spd +1`                                                                                      | `stress recv +0.15` <br/>`blight res -0.1`                                                                                                                                                                              | CC <br/> Other WSAs <br/> Darkwraith, Pelagic<br/>Cryophilic (Mountain) |  indefinite    |
 
 * 15 rds passes when in hamlet
 
