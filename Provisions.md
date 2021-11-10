@@ -103,7 +103,7 @@ Target: Performer
 
 | effect                              | drop table                                                                                      | duration   | 
 | :--------------------------------------------------------------- |  :------------------------------------------- | :---------------- |
-| `On first use:`<br/>`Blight/Stun chance +10%, stress +5`<br/>`On second use:`<br/>`Blight/Stun chance +10%, stress +5, 100% chance to get WSA` | `From Warpstone Refinery district: 2 warpstones per week`<br/>`vermintide_warp_stone curio: 100% to get 5 warpstones, with shovel`<br/>`doom_production curio: 100% to get 3 warpstones, with torch`<br/><br/>`ratling, engineer, warpfire thrower, globadier:`<br/>`40% chance to drop a warpstone on kill`<br/> |`duration: 3`<br/>`duration type: after_turn`
+| `On first use:`<br/>`Blight/Stun chance +10%, stress +5`<br/>`On second use:`<br/>`Blight/Stun chance +10%, stress +5, 100% chance to get WSA`<br/>`On third use:`<br/>`stress +10, 100% chance to get WSA` | `From Warpstone Refinery district: 2 warpstones per week`<br/>`vermintide_warp_stone curio: 100% to get 5 warpstones, with shovel`<br/>`doom_production curio: 100% to get 3 warpstones, with torch`<br/><br/>`ratling, engineer, warpfire thrower, globadier:`<br/>`40% chance to drop a warpstone on kill`<br/> |`duration: 3`<br/>`duration type: after_turn`
 
 Refer to Quirks on wiki for more detailed effect when in Warpstone Addiction.
 
@@ -120,4 +120,4 @@ Target: Performer
 
 | effect                              | drop table                                                                                      | duration   | 
 | :--------------------------------------------------------------- |  :------------------------------------------- | :---------------- |
-| `Cure Warpstone Addiction` | `From Plague Priest: 12 per difficulty` |`instant`
+| `Tends Warpstone Addiction` | `From Plague Priest: 12 per difficulty` |`instant`
