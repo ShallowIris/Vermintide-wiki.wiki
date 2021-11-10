@@ -18,6 +18,7 @@
 * 2단계 - Exposed (노출됨) - 기본, 감염될시 Exposed에서 시작
 * 2'단계 - Enlaced (뒤얽힘) - 워프스톤의 기운이 몸에 충만해진 상태, 영어로 'lace'는 하나의 약에 다른 약을 섞은 것을 뜻하기도 하기 때문에 이를 노린 네이밍
 * 3단계 - Corrupted (오염됨) - 기존의 Hazy와 같음
+* 치료제 사용 이후 - Tended (진정됨)
 
 ## 워프스톤
 
@@ -33,6 +34,7 @@
  
 * 중독 및 기절 확률 +10% (3턴간), 스트레스 +5
 * 첫번째 사용할 경우 걸릴 확률이 없음, 해당 원정에서 2번째 이상 사용할 경우 100% 확률로 워프스톤 중독에 걸림
+* 3번 이상으로 사용시, 스트레스 +10 및 워프스톤 중독. 기절 및 중독 확률 버프는 받을 수 없음
 
 ### 뒤틀림 상태에서: 
 * 복용시 뒤틀림 상태의 지속시간 20턴 증가, 중독 및 기절 확률 +10% (20턴간)
@@ -104,6 +106,7 @@
 | 워프스톤 중독 - 노출됨<br/>(WSA - Exposed)   |  `max hp +0.1`                                                                                        | `stress recv +0.15`<br/>`blight res -0.1`                                                                                                                                                                                                                               | 핏빛 저주 모든 단계 <br/> 워프스톤 중독 다른 단계 <br/> Darkwraith, 대양인 질병  | 21 ~ 39 rds<br/>vmt_mine이 아닐시 지속시간 100rds 증가    |
 | 워프스톤 중독 - 뒤얽힘<br/>(WSA - Enlaced)   |  `max hp +0.15`<br/>`spd +2`<br/>`dmg +0.1`                                                                                         | `stress recv +0.15`<br/>`blight res -0.1`                                                                                                                                                                                                                               | 핏빛 저주 모든 단계 <br/> 워프스톤 중독 다른 단계 <br/> Darkwraith, 대양인 질병  |  19 ~ 31 rds    |
 | 워프스톤 중독 - 오염됨<br/>(WSA - Corrupted)    |                                                                                               | `stress recv p +0.5`<br/>`resolve check p -0.2`<br/>`blight res -0.3`<br/>`max_hp p -0.2`<br/>`spd -4`                                                                                                                                                                              | 핏빛 저주 모든 단계 <br/> 워프스톤 중독 다른 단계 <br/> Darkwraith, 대양인 질병 |  indefinite    |
+| 워프스톤 중독 - 진정됨<br/>(WSA - Tended)   | `spd +1`                                                                                      | `stress recv +0.15` <br/>`blight res -0.1`                                                                                                                                                                              | 핏빛 저주 모든 단계 <br/> 워프스톤 중독 다른 단계 <br/> Darkwraith, 대양인 질병 |  indefinite    |
 
 * 마을에 있을시 일괄 15 rds 지남
 
