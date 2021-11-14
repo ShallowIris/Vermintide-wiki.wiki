@@ -276,7 +276,7 @@ _Cannot be used with other dice trinkets_
 
 **Set Effect**
 
-> ACC +5<br/>
+> ACC +10<br/>
 > Stun Chance +15%<br/>
 > “These weapons can even subdue Wolfrats or Rat Ogres.”
 
@@ -286,14 +286,17 @@ _Cannot be used with other dice trinkets_
 
 > DMG vs Bleeding +25%<br/>
 > Bleed Chance +30%, Bleed Duration +33%<br/>
-> Bleed Resistance -20%
+> Bleed Resistance -20%<br/>
+> Max HP -10%
 
 ### 생물 살해자 (Creature Killer)
 
 [[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/panels/icons_equip/trinket/inv_trinket%2Bcreature_killer.png]]
 
 > Ignore Guard<br/>
-> Move Chance +40%
+> Move Chance +40%<br/>
+> Debuff Chance +30%<br/>
+> Max HP -10%
 
 
 
@@ -305,27 +308,25 @@ _Cannot be used with other dice trinkets_
 
 **Set Effect**
 
-> Dodge +15<br/>
+> vs Marked: -50% DMG<br/>
+> vs Marked: +100% CRIT<br/>
 > “In the end, we all fall down.”
 
 ### 거터러너의 두개골 (Gutter Runner’s Skull)
 
 [[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/panels/icons_equip/trinket/inv_trinket%2Bgutterrunner_skull.png]]
 
-> If Stealthed: ACC +15, CRIT +7%<br/>
 > On Hit: 33% Chance to Stealth (apply_once true, 2rds)<br/>
 > Ignore Stealth<br/>
-> Stress +20%, Virtue Chance -10%
+> Stress +20%
 
 ### 희생자들의 전리품 (Victims’ Trophy)
 
 [[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/panels/icons_equip/trinket/inv_trinket%2Bgutterrunner_victim.png]]
 
-> DMG +15%<br/>
-> On Kill: Stress -5 
+> On Kill: Stress -3<br/>
 > On Attack: Self Buff: ACC +4 (5 rds)<br/>
-> On Hero Death: Party Stress +25%, Virtue Chance -25% (Until Quest End)<br/>
-> Stress +20%, Virtue Chance -10%
+> Stress +20%
 
 ## Ratogre
 
