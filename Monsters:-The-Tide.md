@@ -242,9 +242,9 @@
 **SACRIFICE**
 > |            | hp  | def    | prot | spd | stun_res | poison_res | bleed_res | debuff_res | move_res |
 > | :--------- | :-- | :----- | :--- | :-- | :------- | :--------- | :-------- | :--------- | :------- |
-> | apprentice | 20  | 0%     | 0%   | 0   | 245%     | 245%       | 245%      | 40%        | 50%      |
-> | veteran    | 32  | 8.75%  | 0%   | 1   | 265%     | 265%       | 265%      | 60%        | 70%      |
-> | champion   | 40  | 22.50% | 0%   | 2   | 285%     | 285%       | 285%      | 80%        | 95%      |
+> | apprentice | 100 | 0%     | 0%   | 0   | 245%     | 245%       | 245%      | 40%        | 50%      |
+> | veteran    | 160 | 8.75%  | 0%   | 1   | 265%     | 265%       | 265%      | 60%        | 70%      |
+> | champion   | 200 | 22.50% | 0%   | 2   | 285%     | 285%       | 285%      | 80%        | 95%      |
 
 </details>
 
@@ -265,7 +265,7 @@
 > | "poisonous_fumes"    | "ranged" | 108.75% | 4 4   | 11%   | 4321    | ~1234   | "PP PH1 PF Blight 3"<br/>"PP Debuff DisRes"                                       |       |
 > | "poisonous_fumes"    | "ranged" | 122.5%  | 5 5   | 12%   | 4321    | ~1234   | "PP PH1 PF Blight 5"<br/>"PP Debuff DisRes"                                       |       |
 
-`Book of Woes: Remove Vampire, Disease - vmt yellow skull fever, Cure - performer`
+`Book of Woes: Remove Vampire, Disease - vmt yellow skull fever, Cure - performer. Only uses once HP below 75%`
 
 `Corrupting Frail: Poison - 100/120/140% * 3/4/5 * 3rds, Debuff - 500% * disease resistance -10%, Stress 10`
 
@@ -305,7 +305,7 @@
 
 **SACRIFICE**
 
-***Aura of Pestilence***: A malignant magic from the book of woes debuffs heroes dmg by -200/250/250%.
+***Aura of Pestilence***: A malignant magic from the book of woes debuffs heroes dmg by -100/150/150%.
 
 ---
 
