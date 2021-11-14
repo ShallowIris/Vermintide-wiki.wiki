@@ -10,7 +10,7 @@
 
 **Effect:**
 ```
-Create 2 Warpstones per week
+Create 4 Warpstones per week
 ```
 
 # Rat Culture Labratory (괴수 배양액 연구소)
