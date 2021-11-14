@@ -562,9 +562,9 @@ DM_running_death, DM_weeping_blade, and DM_deathsigil cannot be used more than o
 
 > |            | hp  | def    | prot | spd | stun_res | poison_res | bleed_res | debuff_res | move_res |
 > | :--------- | :-- | :----- | :--- | :-- | :------- | :--------- | :-------- | :--------- | :------- |
-> | apprentice | 21  | 0%     | 0%   | 4   | 50%      | 50%        | 50%       | 50%        | 50%      |
-> | veteran    | 31  | 8.75%  | 0%   | 5   | 70%      | 70%        | 70%       | 70%        | 70%      |
-> | champion   | 41  | 22.5%  | 0%   | 6   | 90%      | 90%        | 90%       | 90%        | 90%      |
+> | apprentice | 8   | 0%     | 0%   | 4   | 50%      | 50%        | 50%       | 50%        | 50%      |
+> | veteran    | 12  | 8.75%  | 0%   | 5   | 70%      | 70%        | 70%       | 70%        | 70%      |
+> | champion   | 16  | 22.5%  | 0%   | 6   | 90%      | 90%        | 90%       | 90%        | 90%      |
 
 </details>
 
