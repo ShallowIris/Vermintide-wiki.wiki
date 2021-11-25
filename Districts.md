@@ -29,7 +29,7 @@ Weakened Potion Effects - Refer to Potions section in the wiki.
 Vermintide Potions will affect every hero in the party.
 ```
 
-# Warmachine Arsenal (워머신 병기창)
+# Skaven Supply Depot (스케이븐 병참 기지)
 
 [[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/warmachine_arsenal.png]]
 
