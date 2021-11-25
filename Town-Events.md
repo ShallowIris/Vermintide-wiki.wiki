@@ -101,7 +101,7 @@ Base chance: https://docs.google.com/spreadsheets/d/1zDJH1WkPzHUwLlQ9_yjdnOm6ufp
 
 | base_chance<br/>(calculated chance)   | priority | per_not_rolled | effect | is_unique |  minimum_week | cooldown  |
 | :------- | :------ | :---- | :--------------------- | :---- | :---- | :---- |
-| 2.0<br/>(1.1%) | - | 1.0<br/>(about 0.6%) | Buff Duration Percent: +33%<br/>*Applies to debuff/dot/mark*<br/>DoT Duration Received: +50% | N | 18 | 6  
+| 2.0<br/>(1.1%) | - | 1.0<br/>(about 0.6%) | Debuff chance: +30%<br/>Debuff resist: -30% | N | 18 | 6  
 
 ### SCRIPT
 >"스케이븐 주술의 영향으로 사방에 마나가 넘칩니다! 조심하지 않으면 크게 당할 수도 있지만, 이 상황을 유리하게 써먹을 수도 있을 것 같습니다."<br/>
