@@ -26,7 +26,7 @@ Cannot be stocked in hamlet
 
 | effect                              | drop table                                                                                      | duration   | 
 | :--------------------------------------------------------------- |  :------------------------------------------- | :---------------- |
-| `ACC +10`<br/>`CRIT +7%`<br/>`ACC +7, CRIT +5% if Moulder District is built` | `V_potions: 25% chance to be chosen`<br/>`V_P&M: 16.7% chance to choose potion of concentration`<br/><br/>`vermintide_crates curio: 80% to choose V_P&M, barehanded`<br/>`doom_production curio: 100% to choose V_P&M, with torch`<br/><br/>`ratling, engineer, warpfire thrower, globadier:`<br/>`5% chance to drop V_potions on kill` | `duration: 4`<br/>`2 if Moulder District is built`<br/>`duration type: after_turn`
+| `ACC +15`<br/>`ACC +7 if Moulder District is built` | `V_potions: 25% chance to be chosen`<br/>`V_P&M: 16.7% chance to choose potion of concentration`<br/><br/>`vermintide_crates curio: 80% to choose V_P&M, barehanded`<br/>`doom_production curio: 100% to choose V_P&M, with torch`<br/><br/>`ratling, engineer, warpfire thrower, globadier:`<br/>`5% chance to drop V_potions on kill` | `duration: 4`<br/>`2 if Moulder District is built`<br/>`duration type: until combat end`
 
 ### 속도의 포션 (Potion of Speed)
 
@@ -37,7 +37,7 @@ Cannot be stocked in hamlet
 
 | effect                              | drop table                                                                                      | duration   | 
 | :--------------------------------------------------------------- |  :------------------------------------------- | :---------------- |
-| `SPD +3`<br/>`DODGE +10`<br/>`SPD +2, DODGE +7 if Moulder District is built` | `V_potions: 25% chance to be chosen`<br/>`16.7% chance to choose potion of speed`<br/><br/>`vermintide_crates curio: 80% to choose V_P&M, barehanded`<br/>`doom_production curio: 100% to choose V_P&M, with torch`<br/><br/>`ratling, engineer, warpfire thrower, globadier:`<br/>`5% chance to drop V_potions on kill` | `duration: 4`<br/>`2 if Moulder District is built`<br/>`duration type: after_turn`
+| `SPD +5`<br/>`SPD +2 if Moulder District is built` | `V_potions: 25% chance to be chosen`<br/>`16.7% chance to choose potion of speed`<br/><br/>`vermintide_crates curio: 80% to choose V_P&M, barehanded`<br/>`doom_production curio: 100% to choose V_P&M, with torch`<br/><br/>`ratling, engineer, warpfire thrower, globadier:`<br/>`5% chance to drop V_potions on kill` | `duration: 4`<br/>`2 if Moulder District is built`<br/>`duration type: until combat end`
 
 ### 완력의 포션 (Potion of Strength)
 
@@ -48,7 +48,7 @@ Cannot be stocked in hamlet
 
 | effect                              | drop table                                                                                      | duration   | 
 | :--------------------------------------------------------------- |  :------------------------------------------- | :---------------- |
-| `DMG +20%`<br/>`MAX HP +10%`<br/>`DMG +15%, MAX HP +10% if Moulder District is built` | `V_potions: 25% chance to be chosen`<br/>`V_P&M: 16.7% chance to choose potion of strength`<br/><br/>`vermintide_crates curio: 80% to choose V_P&M, barehanded`<br/>`doom_production curio: 100% to choose V_P&M, with torch`<br/><br/>`ratling, engineer, warpfire thrower, globadier:`<br/>`5% chance to drop V_potions on kill` | `duration: 4`<br/>`2 if Moulder District is built`<br/>`duration type: after_turn`
+| `DMG +30%`<br/>`DMG +15% if Moulder District is built` | `V_potions: 25% chance to be chosen`<br/>`V_P&M: 16.7% chance to choose potion of strength`<br/><br/>`vermintide_crates curio: 80% to choose V_P&M, barehanded`<br/>`doom_production curio: 100% to choose V_P&M, with torch`<br/><br/>`ratling, engineer, warpfire thrower, globadier:`<br/>`5% chance to drop V_potions on kill` | `duration: 4`<br/>`2 if Moulder District is built`<br/>`duration type: until combat end`
 
 
 
@@ -69,7 +69,7 @@ Target: Performer
 
 | effect                              | drop table                                                                                      | duration   | 
 | :--------------------------------------------------------------- |  :------------------------------------------- | :---------------- |
-| `Heal 5`<br/>`cure bleed/blight`<br/>`HEALRECV +15%` | `V_P&M: 16.7% chance to choose basic_medical_supplies`<br/><br/>`vermintide_crates curio: 80% to choose V_P&M, barehanded`<br/>`vermintide_crates curio: 70% chance to be dropped, with herb`<br/>`doom_production curio: 100% to choose V_P&M, with torch`<br/> | `duration: 2`<br/>`duration type: combat_end`
+| `Heal 5`<br/>`cure bleed/blight`<br/>`HEALRECV +15%` | `V_P&M: 16.7% chance to choose basic_medical_supplies`<br/><br/>`vermintide_crates curio: 80% to choose V_P&M, barehanded`<br/>`vermintide_crates curio: 70% chance to be dropped, with herb`<br/>`doom_production curio: 100% to choose V_P&M, with torch`<br/> | `duration: 2`<br/>`duration type: until combat end`
 
 ### 최상급 치료 키트 (Advanced Medical Supplies)
 
@@ -82,7 +82,7 @@ Target: Performer_group
 
 | effect                              | drop table                                                                                      | duration   | 
 | :--------------------------------------------------------------- |  :------------------------------------------- | :---------------- |
-| `Heal 5`<br/>`cure debuff` | `V_P&M: 16.7% chance to choose advanced_medical_supplies`<br/><br/>`vermintide_crates curio: 80% to choose V_P&M, barehanded`<br/>`vermintide_crates curio: 30% chance to be dropped, with herb`<br/>`doom_production curio: 100% to choose V_P&M, with torch`<br/> | `duration: 2`<br/>`duration type: combat_end`
+| `Heal 5`<br/>`cure debuff` | `V_P&M: 16.7% chance to choose advanced_medical_supplies`<br/><br/>`vermintide_crates curio: 80% to choose V_P&M, barehanded`<br/>`vermintide_crates curio: 30% chance to be dropped, with herb`<br/>`doom_production curio: 100% to choose V_P&M, with torch`<br/> | `instant`
 
 
 
@@ -92,7 +92,7 @@ Can be stocked in hamlet
 
 ### 워프스톤 (Warpstone)
 
-Stack: 8 per type
+Stack: 12 per type
 
 Target: Performer
 
@@ -103,7 +103,7 @@ Target: Performer
 
 | effect                              | drop table                                                                                      | duration   | 
 | :--------------------------------------------------------------- |  :------------------------------------------- | :---------------- |
-| `On first use:`<br/>`Blight/Stun chance +10%, stress +5`<br/>`On second use:`<br/>`Blight/Stun chance +10%, stress +5, 100% chance to get WSA`<br/>`On third use:`<br/>`stress +10, 100% chance to get WSA` | `From Warpstone Refinery district: 2 warpstones per week`<br/>`vermintide_warp_stone curio: 100% to get 5 warpstones, with shovel`<br/>`doom_production curio: 100% to get 3 warpstones, with torch`<br/><br/>`ratling, engineer, warpfire thrower, globadier:`<br/>`40% chance to drop a warpstone on kill`<br/> |`duration: 3`<br/>`duration type: after_turn`
+| `On first use:`<br/>`Blight/Stun chance +10%, stress +5`<br/>`On second use:`<br/>`Blight/Stun chance +10%, stress +5, 100% chance to get WSA`<br/>`On third use:`<br/>`stress +10, 100% chance to get WSA` | `From Warpstone Refinery district: 4 warpstones per week`<br/>`vermintide_warp_stone curio: 100% to get 3 warpstones, with shovel`<br/>`doom_production curio: 100% to get 3 warpstones, with torch`<br/><br/>`ratling, engineer, warpfire thrower, globadier:`<br/>`40% chance to drop a warpstone on kill`<br/> |`duration: 3`<br/>`duration type: after_turn`
 
 Refer to Quirks on wiki for more detailed effect when in Warpstone Addiction.
 
