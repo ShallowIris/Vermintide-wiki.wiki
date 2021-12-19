@@ -93,7 +93,7 @@ Base chance: https://docs.google.com/spreadsheets/d/1zDJH1WkPzHUwLlQ9_yjdnOm6ufp
 >"A squeaking hunchback visited our hamlet, asking whether they can lend us a helping hand. No, this hero does not seem suspicious at all."<br/>
 >"웬 찍찍대는 곱사등이가 도움을 주겠다며 우리 영지를 찾아왔습니다. 수상쩍어보이진 않는 친구같네요."
 
-## 4. Overflowing Mana (넘쳐흐르는 마나)
+## 4. Winds of Magic (마법의 바람)
 
 [[https://user-images.githubusercontent.com/26363759/128753852-8e15890c-d225-40f1-9d2f-aaad325dcb27.png]]
 
@@ -104,8 +104,8 @@ Base chance: https://docs.google.com/spreadsheets/d/1zDJH1WkPzHUwLlQ9_yjdnOm6ufp
 | 2.0<br/>(1.1%) | - | 1.0<br/>(about 0.6%) | Debuff chance: +30%<br/>Debuff resist: -30% | N | 18 | 6  
 
 ### SCRIPT
->"스케이븐 주술의 영향으로 사방에 마나가 넘칩니다! 조심하지 않으면 크게 당할 수도 있지만, 이 상황을 유리하게 써먹을 수도 있을 것 같습니다."<br/>
->"Mana is overflowing due to Skaven sorcery! If we are being careful enough, we can use this to our favor."
+>"스케이븐 주술의 영향으로 마법의 바람이 거세게 불어옵니다! 조심하지 않으면 크게 당할 수도 있지만, 이 상황을 유리하게 써먹을 수도 있을 것 같습니다."<br/>
+>"Winds of Magic are blowing rampantly due to Skaven sorcery! If we are being careful enough, we can use this to our advantage."
 
 # Negative Town Events
 
