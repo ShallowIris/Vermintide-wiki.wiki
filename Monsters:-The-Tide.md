@@ -144,7 +144,7 @@
 > | "riposte"           | "melee" | 88.75% | 1 1  | 6%    | 4321    | 1234    | "PMM Riposte Blight 3"                                       |                     |
 > | "riposte"           | "melee" | 102.5% | 1 1  | 7%    | 4321    | 1234    | "PMM Riposte Blight 5"                                       |                     |
 
-`Hymn of Vengeance: Riposte - [Blight - 100/120/140% * 6/8/10 * 1rds] * hit chance add 100% * miss chance add 100%`
+`Hymn of Vengeance: Riposte - [Blight - 100/120/140% * 4/6/8 * 1rds] * hit chance add 100% * miss chance add 100%`
 
 `Rusty Blow: Blight - 100/120/140% * 2/3/4 * 3rds, Stun - 100/120/140% * 1rds`
 
@@ -157,7 +157,7 @@
 > | "hymn_of_vengeance" | 1       |
 > | "rusty_blow"        | 1       |
 
-***MUSICIAN***: At first round, this unit sings vengenful hymn(Blight - 100/120/140% * 6/8/10 on ripsote).
+***MUSICIAN***: At first round, this unit sings vengenful hymn(Blight - 100/120/140% * 4/6/8 on ripsote).
 
 ***Scar Maker***: Rusty Blow leaves scar on target(actor dot - *poetid scar*).
 
@@ -199,7 +199,7 @@
 > | "riposte"           | "melee" | 88.75% | 1 1  | 6%    | 4321    | 1234    | "PMS Riposte Blight 3"                                              |                     |
 > | "riposte"           | "melee" | 102.5% | 1 1  | 7%    | 4321    | 1234    | "PMS Riposte Blight 5"                                              |                     |
 
-`Hymn of Vengeance: Riposte - [Blight - 100/120/140% * 6/8/10 * 1rds] * hit chance add 100% * miss chance add 100%`
+`Hymn of Vengeance: Riposte - [Blight - 100/120/140% * 4/6/8 * 1rds] * hit chance add 100% * miss chance add 100%`
 
 `Rusty Slice: Blight - 100/120/140% * 2/3/4 * 3rds, Disease - 12% * the black plague, Actor Dot - 1000% * poetid scar`
 
@@ -212,7 +212,7 @@
 > | "hymn_of_vengeance" | 1       |
 > | "rusty_slice"       | 1       |
 
-***MUSICIAN***: At first round, this unit sings vengenful hymn(Blight - 100/120/140% * 6/8/10 on ripsote).
+***MUSICIAN***: At first round, this unit sings vengenful hymn(Blight - 100/120/140% * 4/6/8 on ripsote).
 
 ***Scar Maker***: Rusty Slice leaves scar on target(actor dot - *poetid scar*).
 
@@ -255,8 +255,8 @@
 > | "book_of_woes"       |          | INF     |       |       | 4321    | ~1234   | "PP BoW Remove Vamp"<br/>"PP BoW Disease YF"<br/>"PP BOW Cure Perf"<br/>"To PP D" |       |
 > | "book_of_woes"       |          | INF     |       |       | 4321    | ~1234   | "PP BoW Remove Vamp"<br/>"PP BoW Disease YF"<br/>"PP BOW Cure Perf"<br/>"To PP E" |       |
 > | "book_of_woes"       |          | INF     |       |       | 4321    | ~1234   | "PP BoW Remove Vamp"<br/>"PP BoW Disease YF"<br/>"PP BOW Cure Perf"<br/>"To PP F" |       |
-> | "corrupting_frail"   | "melee"  | 102.5%  | 6 10  | 6%    | 4321    | 1234    | "PP CF Blight 1"<br/>"PP Debuff DisRes"<br/>"PP CF Stress"                        |       |
-> | "corrupting_frail"   | "melee"  | 108.75% | 7 13  | 11%   | 4321    | 1234    | "PP CF Blight 3"<br/>"PP Debuff DisRes"<br/>"PP CF Stress"                        |       |
+> | "corrupting_frail"   | "melee"  | 102.5%  | 6 10  | 6%    | 4321    | 1234    | "PP CF Blight 1"<br/>"PP Debuff DisRes"<br/>"PP CF Stress"<br/>"PP Debuff HEALRECV Self"                        |       |
+> | "corrupting_frail"   | "melee"  | 108.75% | 7 13  | 11%   | 4321    | 1234    | "PP CF Blight 3"<br/>"PP Debuff DisRes"<br/>"PP CF Stress"<br/>"PP Debuff HEALRECV Self"                        |       |
 > | "corrupting_frail"   | "melee"  | 122.5%  | 10 20 | 12%   | 4321    | 1234    | "PP CF Blight 5"<br/>"PP Debuff DisRes"<br/>"PP CF Stress"                        |       |
 > | "pestilent_rallying" |          | 102.5%  |       |       | 4321    | ~1234   | "PP PR Stress 1"<br/>"PP PR Summon 1"                                             |       |
 > | "pestilent_rallying" |          | 108.75% |       |       | 4321    | ~1234   | "PP PR Stress 3"<br/>"PP PR Summon 3"                                             |       |
@@ -301,7 +301,7 @@
 > | "pestilent_rallying" | -1      | 3              |
 > | "poisonous_fumes"    | 1       |                |
 
-***Blessings of the Horned Rat***: While this unit devoting to the great horned one, each hit by heroes will heal this unit 30/45/60
+***Blessings of the Horned Rat***: While this unit devoting to the great horned one, each hit by heroes will heal this unit 30/45/60. However, due to his disintegrating flesh, he will received -10% healing received debuff per each initiative.
 
 **SACRIFICE**
 
