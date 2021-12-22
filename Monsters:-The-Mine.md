@@ -274,11 +274,9 @@ Used by: Clanrat, Slave Rat, Stormvermin
 > | "DM_reveal"             |          |         |      |       | 4321    |         | "To DM E"                              |                                                                  |
 > | "DM_execute"            | "melee"  | INF     | 5    | 13%   | 4321    | 1234    | "DM WB Bleed"<br/>"DM WB Blight"       | .ignore_protection true .ignore_stealth true .ignore_guard true  |
 
-`DM_reinforcement: Summons 2 Stormvermins, Limit: 1 for Warrior, 2 for Halberdier
+`DM_reinforcement: Summons 2 Stormvermins, Limit: 1 for Warrior, 2 for Halberdier`
 
 `DM_execute: 160% * 7 * 1 rd Blight and Bleed`
-
-`Wither: Debuff - 140% * stress damage received percent 10% * combat end, Stress - 15`
 
 **PHASE 2**
 
