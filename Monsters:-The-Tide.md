@@ -161,7 +161,7 @@
 
 ***Scar Maker***: Rusty Blow leaves scar on target(actor dot - *poetid scar*).
 
-***Contined Hunting***: The least poison resistant and marked target get more targeting chance +3/+3 respectively(1 for random chance).
+***Continued Hunting***: The least poison resistant and marked target get more targeting chance +3/+3 respectively(1 for random chance).
 
 ***Avenger***: On death, he uses Rusty Blow.
 
@@ -216,7 +216,7 @@
 
 ***Scar Maker***: Rusty Slice leaves scar on target(actor dot - *poetid scar*).
 
-***Contined Hunting***: The least poison resistant and marked target get more targeting chance +3/+3 respectively(1 for random chance).
+***Continued Hunting***: The least poison resistant and marked target get more targeting chance +3/+3 respectively(1 for random chance).
 
 ***Avenger***: On death, he uses rusty slice.
 
@@ -235,16 +235,16 @@
 **DEVOTING**
 > |            | hp  | def    | prot | spd | stun_res | poison_res | bleed_res | debuff_res | move_res |
 > | :--------- | :-- | :----- | :--- | :-- | :------- | :--------- | :-------- | :--------- | :------- |
-> | apprentice | 200 | 0%     | 10%  | 0   | 225%     | 20%        | 20%       | 40%        | 50%      |
-> | veteran    | 320 | 8.75%  | 10%  | 1   | 245%     | 40%        | 40%       | 60%        | 70%      |
-> | champion   | 400 | 22.50% | 10%  | 2   | 265%     | 60%        | 60%       | 80%        | 90%      |
+> | apprentice | 100 | 0%     | 10%  | 0   | 225%     | 20%        | 20%       | 40%        | 50%      |
+> | veteran    | 160 | 8.75%  | 10%  | 1   | 245%     | 40%        | 40%       | 60%        | 70%      |
+> | champion   | 200 | 22.50% | 10%  | 2   | 265%     | 60%        | 60%       | 80%        | 90%      |
 
 **SACRIFICE**
 > |            | hp  | def    | prot | spd | stun_res | poison_res | bleed_res | debuff_res | move_res |
 > | :--------- | :-- | :----- | :--- | :-- | :------- | :--------- | :-------- | :--------- | :------- |
-> | apprentice | 100 | 0%     | 0%   | 0   | 245%     | 245%       | 245%      | 40%        | 50%      |
-> | veteran    | 160 | 8.75%  | 0%   | 1   | 265%     | 265%       | 265%      | 60%        | 70%      |
-> | champion   | 200 | 22.50% | 0%   | 2   | 285%     | 285%       | 285%      | 80%        | 95%      |
+> | apprentice | 80 | 0%     | 0%   | 0   | 245%     | 245%       | 245%      | 40%        | 50%      |
+> | veteran    | 128 | 8.75%  | 0%   | 1   | 265%     | 265%       | 265%      | 60%        | 70%      |
+> | champion   | 160 | 22.50% | 0%   | 2   | 285%     | 285%       | 285%      | 80%        | 95%      |
 
 </details>
 
@@ -255,9 +255,9 @@
 > | "book_of_woes"       |          | INF     |       |       | 4321    | ~1234   | "PP BoW Remove Vamp"<br/>"PP BoW Disease YF"<br/>"PP BOW Cure Perf"<br/>"To PP D" |       |
 > | "book_of_woes"       |          | INF     |       |       | 4321    | ~1234   | "PP BoW Remove Vamp"<br/>"PP BoW Disease YF"<br/>"PP BOW Cure Perf"<br/>"To PP E" |       |
 > | "book_of_woes"       |          | INF     |       |       | 4321    | ~1234   | "PP BoW Remove Vamp"<br/>"PP BoW Disease YF"<br/>"PP BOW Cure Perf"<br/>"To PP F" |       |
-> | "corrupting_frail"   | "melee"  | 102.5%  | 6 10  | 6%    | 4321    | 1234    | "PP CF Blight 1"<br/>"PP Debuff DisRes"<br/>"PP CF Stress"<br/>"PP Debuff HEALRECV Self"                        |       |
-> | "corrupting_frail"   | "melee"  | 108.75% | 7 13  | 11%   | 4321    | 1234    | "PP CF Blight 3"<br/>"PP Debuff DisRes"<br/>"PP CF Stress"<br/>"PP Debuff HEALRECV Self"                        |       |
-> | "corrupting_frail"   | "melee"  | 122.5%  | 10 20 | 12%   | 4321    | 1234    | "PP CF Blight 5"<br/>"PP Debuff DisRes"<br/>"PP CF Stress"                        |       |
+> | "corrupting_frail"   | "melee"  | 102.5%  | 6 9  | 6%    | 4321    | 1234    | "PP CF Blight 1"<br/>"PP Debuff DisRes"<br/>"PP CF Stress"<br/>"PP Debuff HEALRECV Self"                        |       |
+> | "corrupting_frail"   | "melee"  | 108.75% | 9 12  | 11%   | 4321    | 1234    | "PP CF Blight 3"<br/>"PP Debuff DisRes"<br/>"PP CF Stress"<br/>"PP Debuff HEALRECV Self"                        |       |
+> | "corrupting_frail"   | "melee"  | 122.5%  | 11 16 | 12%   | 4321    | 1234    | "PP CF Blight 5"<br/>"PP Debuff DisRes"<br/>"PP CF Stress"                        |       |
 > | "pestilent_rallying" |          | 102.5%  |       |       | 4321    | ~1234   | "PP PR Stress 1"<br/>"PP PR Summon 1"                                             |       |
 > | "pestilent_rallying" |          | 108.75% |       |       | 4321    | ~1234   | "PP PR Stress 3"<br/>"PP PR Summon 3"                                             |       |
 > | "pestilent_rallying" |          | 122.5%  |       |       | 4321    | ~1234   | "PP PR Stress 5"<br/>"PP PR Summon 5"                                             |       |
@@ -265,7 +265,7 @@
 > | "poisonous_fumes"    | "ranged" | 108.75% | 4 4   | 11%   | 4321    | ~1234   | "PP PH1 PF Blight 3"<br/>"PP Debuff DisRes"                                       |       |
 > | "poisonous_fumes"    | "ranged" | 122.5%  | 5 5   | 12%   | 4321    | ~1234   | "PP PH1 PF Blight 5"<br/>"PP Debuff DisRes"                                       |       |
 
-`Book of Woes: Remove Vampire, Disease - vmt yellow skull fever, Cure - performer. Only uses once HP below 75%`
+`Book of Woes: Remove Vampire, Disease - vmt yellow skull fever, Cure - performer. Only uses once HP below 50%`
 
 `Corrupting Frail: Poison - 100/120/140% * 3/4/5 * 3rds, Debuff - 500% * disease resistance -10%, Stress 10`
 
@@ -305,7 +305,7 @@
 
 **SACRIFICE**
 
-***Aura of Pestilence***: A malignant magic from the book of woes debuffs heroes dmg by -100/150/150%.
+***Aura of Pestilence***: A malignant magic from the book of woes debuffs heroes dmg by -90/150/150%.
 
 ---
 
