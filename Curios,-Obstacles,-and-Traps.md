@@ -32,9 +32,9 @@ Lay your hand on this wretched stone...
 
 | effect type     | effect       | Chance  | String | 
 | :--------- |  :--------------------------------- | :------ | :---------------------------- | 
-| Quirk | Heretic Quirk | 20% | `강렬한 기운이 영웅에게 흘러들어옵니다!`<br/>`An intense force flows through the hero!` | 
-| Quirk | Counterspell Quirk | 9% | `강렬한 기운이 영웅에게 흘러들어옵니다!`<br/>`An intense force flows through the hero!` | 
-| Quirk | Horned Rat's Gift Quirk | 1% | `강렬한 기운이 영웅에게 흘러들어옵니다!`<br/>`An intense force flows through the hero!` | 
+| Quirk | Heretic Quirk | 20% | `강렬한 기운이 영웅에게 흘러들어옵니다!`<br/>`Intense force flows through the hero!` | 
+| Quirk | Counterspell Quirk | 9% | `강렬한 기운이 영웅에게 흘러들어옵니다!`<br/>`Intense force flows through the hero!` | 
+| Quirk | Horned Rat's Gift Quirk | 1% | `강렬한 기운이 영웅에게 흘러들어옵니다!`<br/>`Intense force flows through the hero!` | 
 | Effect | Hero: Stress +25 | 70% | `불길한 기운이 영웅을 저주합니다.`<br/>`An ominous feeling mars the hero's mind.` | 
 
 ### Interacted with Provisions:
@@ -116,6 +116,7 @@ Handle paraphernalias with bare hands...
 | effect type     | effect       | Provision, Chance  | String | 
 | :--------- |  :--------------------------------- | :---------------- | :---------------------------- | 
 | Loot | Drop 1 random potion | antivenom, 100% | `오염된 포션을 해독제로 중화했습니다!`<br/>`Contaminant in the potion has been neutralized!` |
+| Effect | +25% Healing Received | herbs, 100% | `포션을 약초와 배합해 강력한 치유효과를 이끌어냅니다!`<br/>`A bottle of potion laced with herbs gives the hero potent power of regeneration!` |
 
 ## Huge Warpstone Ore (대형 워프스톤 광맥)
 
@@ -217,13 +218,14 @@ Forcefully open the cage.
 
 | effect type     | effect       | Chance  | String | 
 | :--------- |  :--------------------------------- | :------ | :---------------------------- | 
-| Nothing | - | 100% | `맨손으로는 열리지 않습니다.`<br/>`Cannot open this cage without tools.` |
+| Effect | Stress +5 to all heroes | 100% | `철장이 열리지 않습니다. 비명이 점점 잦아듭니다…`<br/>`Cannot open the cage. The scream fades...` |
 
 ### Interacted with Provisions:
 
 | effect type     | effect       | Provision, Chance  | String | 
 | :--------- |  :--------------------------------- | :---------------- | :---------------------------- | 
 | Summon | 2 Mutated Rat Wolves, 1 Unclean Hybrid | Shovel, 100% | `철장이 열리자 이를 눈치챈 주인이 돌아왔습니다!`<br/>`Upon opening the cage, the owner noticed it and returned!` |
+| Effect | Stress -25 | Skeleton Key, 100% | `갇혀있던 인질을 성공적으로 구출했습니다!`<br/>`Successfully rescued the victim!` |
 
 ## Unfinished Doomwheel (미완성된 둠휠)
 
