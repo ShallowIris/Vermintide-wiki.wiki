@@ -108,8 +108,6 @@
 | 워프스톤 중독 - 오염됨<br/>(WSA - Corrupted)    |                                                                                               | `stress recv p +0.5`<br/>`resolve check p -0.2`<br/>`blight res -0.3`<br/>`max_hp p -0.2`<br/>`spd -4`                                                                                                                                                                              | 핏빛 저주 모든 단계 <br/> 워프스톤 중독 다른 단계 <br/> Darkwraith, 대양인 질병 |  indefinite    |
 | 워프스톤 중독 - 진정됨<br/>(WSA - Tended)   | `spd +1`                                                                                      | `stress recv +0.15` <br/>`blight res -0.1`                                                                                                                                                                              | 핏빛 저주 모든 단계 <br/> 워프스톤 중독 다른 단계 <br/> Darkwraith, 대양인 질병 |  indefinite    |
 
-* 마을에 있을시 일괄 20 rds 지남
-
 # Disease
 
 총 기반 확률 31
@@ -147,7 +145,7 @@ Nemesis나 Mistwalker같이 기존에 '어떤 몬스터를 처치했을 때' 기
 | 처형자 (Executioner)           | `atk +0.07 vs hp below 0.5`<br/>`crit +0.07 vs hpbelow 0.5`                                                                       |                           | 0.75<br/>`일반병종 처치시 1% 확률로 획득`      |                                                         |      |
 | 쥐 혐오 (Hatred of Rat)         | `dmg p +0.15 vs rat`<br/>`stress res p -0.15 vs rat`                                                                            |                           | 0.75      | fear_of_rat                                             |      |
 | 뿔난 쥐의 은총 (Horn Rats Gift)        | `bleed res +0.2`<br/>`blight res +0.2`<br/>`disease res +0.3`                                                                   | `stress recv p +0.13`      | 0.5    |                                                         | 고유기벽    |
-| 선천성 얼간이 (Bonehead)            | `stun res +0.2`                                                                                                                 | `resolve xp bonus p -0.5` | 0.75      |                                              |  고유기벽    |
+| 선천성 얼간이 (Natural Born Idiot)            | `stun res +0.2`                                                                                                                 | `resolve xp bonus p -0.5` | 0.75      |                                              |  고유기벽    |
 | 행운을 타고난 자 (Luckwearer)            | `def +0.025`<br/>`crit +0.025`<br/>`scouting 0.025`                                                                                |                           | 0.75      | unluckwearer                                            |      |
 | 안개걸음 (Mistwalker)            | `턴 시작시, 15% 확률로 스스로에게 은신 (2rds)`                                                                                                                                |                           | 0<br/>`거터러너류 처치시 2% 확률`     |                                                         |      |
 | 징벌자 (Nemesis)               | `dmg p +0.15 vs sz2`<br/>`atk +0.05 vs sz2`                                                                                     |                           | 0<br/>`랫오거류 타격시 1% 확률`    |                                                         |      |
