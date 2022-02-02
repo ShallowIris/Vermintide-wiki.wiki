@@ -36,7 +36,7 @@
 
 Long fight(hp under 70%) make certain monsters to enter frenzy and binge on whatever they see. The quick will eat the dead and heal themself, with some buffs.
 
-> |      |      | :apprentice | :veteran  |  :champion  |                           |
+> |      |      | apprentice | veteran  |  champion  |                           |
 > | :--- | :--- | :---------- | :-------- | :---------- | :------------------------ |
 > | size | heal | dot heal    | dot heal  | dot heal    | buffs                     |
 > | 1    | 30%  | 2\*3rds     | 3\*3rds   | 4\*3rds     | spd +3, DMG +20%, ACC +10 | 
@@ -70,17 +70,24 @@ Used by: Clanrat, Slave Rat, Stormvermin
 > | "barricade_reinforcements" | ""      |        |      |       | 4321    |         | ""VB Summon Reinforcements 3" |           |
 > | "barricade_reinforcements" | ""      |        |      |       | 4321    |         | ""VB Summon Reinforcements 5" |           |
 
-` barricade_reinforcements: Summon an Engineer and a Warpfire Thrower `
+` barricade_reinforcements: Summon a Stormvermin squad `
 
 </details>
 
 <details><summary>AI & ATTRIBUTES</summary>
 
-***Reinforcements!***: At the start of round 8, will call reinforcements. Has a cooldown of 5. 
+***Reinforcements!***: At the start of round 7, will call reinforcements and disappear.
 
 ---
 
 </details>
+
+**Internal Code & Files**: [Files](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/tree/dev/0_2_0_Skaven%20Mod%20Alpha/monsters/vmt_barricade),
+[Audio](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/audio/vermintide.campaign.guid_overrides.json#L64-L67),
+[Effect](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/effects/vermintide.effects.darkest#L176-L183),
+[AI](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/raid/ai/vermintide.monster_brains.json#L5-L15)
+
+**Comments & Change Log**: https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomment-950008468
 
 ## Clan Rat Halberdier
 
@@ -102,9 +109,9 @@ Used by: Clanrat, Slave Rat, Stormvermin
 
 > | .id            | .type   | .atk   | .dmg | .crit | .launch | .target | .effect                | .misc     |
 > | :------------- | :------ | :----- | :--- | :---- | :------ | :------ | :--------------------- | :-------- |
-> | "CRH_stabbing" | "melee" | 77.5%  | 5 9  | 6%    | 432     | 34      | "CRH Debuff MoveRes 1" |           |
-> | "CRH_stabbing" | "melee" | 83.75% | 6 12 | 11%   | 432     | 34      | "CRH Debuff MoveRes 3" |           |
-> | "CRH_stabbing" | "melee" | 97.5%  | 9 19 | 12%   | 432     | 34      | "CRH Debuff MoveRes 5" |           |
+> | "CRH_stabbing" | "melee" | 77.5%  | 4 8  | 6%    | 432     | 34      | "CRH Debuff MoveRes 1" |           |
+> | "CRH_stabbing" | "melee" | 83.75% | 5 11 | 11%   | 432     | 34      | "CRH Debuff MoveRes 3" |           |
+> | "CRH_stabbing" | "melee" | 97.5%  | 8 16 | 12%   | 432     | 34      | "CRH Debuff MoveRes 5" |           |
 > | "open_wounds"  | "melee" | 72.5%  | 2 3  | 2%    | 1       | 1234    | "CRH Bleed 1"          | .move 1 0 |
 > | "open_wounds"  | "melee" | 78.75% | 3 4  | 6%    | 1       | 1234    | "CRH Bleed 3"          | .move 1 0 |
 > | "open_wounds"  | "melee" | 92.5%  | 4 7  | 7%    | 1       | 1234    | "CRH Bleed 5"          | .move 1 0 |
@@ -127,6 +134,14 @@ Used by: Clanrat, Slave Rat, Stormvermin
 ---
 
 </details>
+
+**Internal Code & Files**: [Files](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/tree/dev/0_2_0_Skaven%20Mod%20Alpha/monsters/clanrat_halberdier),
+[Audio](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/audio/vermintide.campaign.guid_overrides.json#L33-L50),
+[Effect](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/effects/vermintide.effects.darkest#L92-L113),
+[AI](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/raid/ai/vermintide.monster_brains.json#L6-L24)
+
+**Comments & Change Log**: https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomment-823553691
+
 
 ## Clan Rat Maceman
 
@@ -151,13 +166,13 @@ Used by: Clanrat, Slave Rat, Stormvermin
 > | "skull_shaking" | "melee" | 72.5%  | 3 7  | 6%    | 43      | 234     | "CRM Dot Suffle 1" |       |
 > | "skull_shaking" | "melee" | 78.75% | 5 9  | 11%   | 43      | 234     | "CRM Dot Suffle 3" |       |
 > | "skull_shaking" | "melee" | 92.5%  | 7 13 | 12%   | 43      | 234     | "CRM Dot Suffle 5" |       |
-> | "smash_skull"   | "melee" | 82.5%  | 3 7  | 6%    | 321     | 123     | "CRM Stun 1"       |       |
-> | "smash_skull"   | "melee" | 88.75% | 5 9  | 11%   | 321     | 123     | "CRM Stun 3"       |       |
-> | "smash_skull"   | "melee" | 102.5% | 7 13 | 12%   | 321     | 123     | "CRM Stun 5"       |       |
+> | "smash_skull"   | "melee" | 82.5%  | 3 5  | 6%    | 321     | 123     | "CRM Stun 1"       |       |
+> | "smash_skull"   | "melee" | 88.75% | 5 7  | 11%   | 321     | 123     | "CRM Stun 3"       |       |
+> | "smash_skull"   | "melee" | 102.5% | 6 9 | 12%   | 321     | 123     | "CRM Stun 5"       |       |
 
 `Skull Shaking: Dot Shuffle: 100/120/140% * 1rds`
 
-`Smash Skull: Stun - 110/130/150% * 1rds`
+`Smash Skull: Stun - 100/120/140% * 1rds`
 
 </details>
 
@@ -181,6 +196,13 @@ Used by: Clanrat, Slave Rat, Stormvermin
 ---
 
 </details>
+
+**Internal Code & Files**: [Files](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/tree/dev/0_2_0_Skaven%20Mod%20Alpha/monsters/clanrat_maceman),
+[Audio](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/audio/vermintide.campaign.guid_overrides.json#L52-L69),
+[Effect](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/effects/vermintide.effects.darkest#L118-L139),
+[AI](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/raid/ai/vermintide.monster_brains.json#L26-L103)
+
+**Comments & Change Log**: https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomment-823553824
 
 ## Clan Rat Warrior
 
@@ -236,6 +258,13 @@ Used by: Clanrat, Slave Rat, Stormvermin
 
 </details>
 
+**Internal Code & Files**: [Files](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/tree/dev/0_2_0_Skaven%20Mod%20Alpha/monsters/clanrat_warrior),
+[Audio](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/audio/vermintide.campaign.guid_overrides.json#L71-L90),
+[Effect](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/effects/vermintide.effects.darkest#L144-L170),
+[AI](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/raid/ai/vermintide.monster_brains.json#L104-L143)
+
+**Comments & Change Log**: https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomment-823553926
+
 ## Deathmaster
 
 [[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/deathmaster_combat.png]]
@@ -276,7 +305,7 @@ Used by: Clanrat, Slave Rat, Stormvermin
 
 `DM_reinforcement: Summons 2 Stormvermins, Limit: 1 for Warrior, 2 for Halberdier`
 
-`DM_execute: 160% * 7 * 1 rd Blight and Bleed`
+`DM_execute: 150% * 7 * 1 rd Blight and Bleed`
 
 **PHASE 2**
 
@@ -284,16 +313,16 @@ Used by: Clanrat, Slave Rat, Stormvermin
 > | :------------------ | :------- | :------ | :--- | :---- | :------ | :------ | :-------------------------------------------------------------------------------------- | :--------------------------------------------------------------- |
 > | "DM_conceal"        |          |         |      |       | 4321    |         | "dm_heal_over_time"                                                                     |                                                                  |
 > | "DM_running_death"  | "melee"  | 117.5%  | 2    | 13%   | 4321    | ~1234   | "DM RD Shuffle Party"                                                                   | .ignore_protection true .ignore_stealth true                     |
-> | "DM_weeping_blade"  | "melee"  | INF     | 5    | 13%   | 4321    | 1234    | "DM WB Bleed"<br/>"DM WB Blight"                                                        | .ignore_protection true .ignore_stealth true .ignore_guard true  |
-> | "DM_deathsigil"     | "ranged" | INF     |      | 0%    | 4321    | 1234    | "DM DS Clear Guard"<br/>"DM DS Mark"<br/>"DM DS Stress"<br/>"DM DS Summon Stormvermin"  | .ignore_stealth true .ignore_guard true                          |
-> | "DM_execute"        | "melee"  | INF     | 5    | 13%   | 4321    | 1234    | "DM WB Bleed"<br/>"DM WB Blight"                                                        | .ignore_protection true .ignore_stealth true .ignore_guard true  |
+> | "DM_weeping_blade"  | "melee"  | INF     | 5    | 6.5%   | 4321    | 1234    | "DM WB Bleed"<br/>"DM WB Blight"                                                        | .ignore_protection true .ignore_stealth true .ignore_guard true  |
+> | "DM_deathsigil"     | "ranged" | INF     |      | 0%    | 4321    | 1234    | "DM DS Mark"<br/>"DM DS Stress"<br/>"DM DS Summon Stormvermin"  | .ignore_stealth true .ignore_guard true                          |
+> | "DM_execute"        | "melee"  | INF     | 5    | 6.5%   | 4321    | 1234    | "DM WB Bleed"<br/>"DM WB Blight"                                                        | .ignore_protection true .ignore_stealth true .ignore_guard true  |
 > | "DM_anotherplan"    |          |         |      |       | 4321    |         | "To DM G"                                                                               |                                                                  |
 
 `DM_running_death: 100% chance to shuffle party`
 
-`DM_deathsigil: Summons 1 Stormvermin, Limit: 1 for Warrior, 1 for Halberdier
+`DM_deathsigil: Summons 1 Stormvermin, Limit: 1 for Warrior, 1 for Halberdier, Stress +10
 
-`DM_execute, DM_weeping_blade: 160% * 7 * 1 rd Blight and Bleed`
+`DM_execute, DM_weeping_blade: 150% * 7 * 1 rd Blight and Bleed`
 
 **PHASE 3**
 
@@ -357,9 +386,16 @@ DM_running_death, DM_weeping_blade, and DM_deathsigil cannot be used more than o
 
 ***One Last Bite***: Deathmaster will increase his dodge as his first action in Phase 3. DM_running_death as second, and DM_runaway as third.
 
-> Regardless of turns he spent stunned, he will always use DM_runaway if three or more rounds have passed after using DM_anotherplan.
+> He will use DM_runaway if three or more rounds have passed after using DM_anotherplan.
 
 </details>
+
+**Internal Code & Files**: [Files](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/tree/dev/0_2_0_Skaven%20Mod%20Alpha/monsters/deathmaster),
+[Audio](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/audio/vermintide.campaign.guid_overrides.json#L149-L186),
+[Effect](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/effects/vermintide.effects.darkest#L237-L272),
+[AI](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/raid/ai/vermintide.monster_brains.json#L139-L234)
+
+**Comments & Change Log**: https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomment-945326902
 
 ---
 
@@ -499,10 +535,10 @@ DM_running_death, DM_weeping_blade, and DM_deathsigil cannot be used more than o
 > | Light Meter | Attack rating |
 > | :---------- | :------------ |
 > | 76+         | 0%            |
-> | 51-75       | -10%          |
-> | 26-50       | -30%          |
-> | 1-25        | -60%          |
-> | 0           | -90%          |
+> | 51-75       | -30%          |
+> | 26-50       | -60%          |
+> | 1-25        | -90%          |
+> | 0           | -130%          |
 
 ***Sound Behind Fog***: *The darker, the louder*; Buff/Debuff Stress Dot Received Percent
 
@@ -550,6 +586,13 @@ DM_running_death, DM_weeping_blade, and DM_deathsigil cannot be used more than o
 
 </details>
 
+**Internal Code & Files**: [Files](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/tree/dev/0_2_0_Skaven%20Mod%20Alpha/monsters/doomwheel),
+[Audio](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/audio/vermintide.campaign.guid_overrides.json#L113-L478),
+[Effect](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/effects/vermintide.effects.darkest#L191-L277),
+[AI](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/raid/ai/vermintide.monster_brains.json#L179-L481)
+
+**Comments & Change Log**: https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomment-827087619
+
 ### Doomwheel Torchrat
 
 [[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/doomwheel_torchrat.png]]
@@ -585,6 +628,13 @@ DM_running_death, DM_weeping_blade, and DM_deathsigil cannot be used more than o
 ---
 
 </details>
+
+**Internal Code & Files**: [Files](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/tree/dev/0_2_0_Skaven%20Mod%20Alpha/monsters/doomwheel_torchrat),
+[Audio](),
+[Effect](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/effects/vermintide.effects.darkest#L282),
+[AI](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/raid/ai/vermintide.monster_brains.json#L482-L492)
+
+**Comments & Change Log**: 
 
 ## Globadier
 
@@ -637,6 +687,13 @@ DM_running_death, DM_weeping_blade, and DM_deathsigil cannot be used more than o
 ---
 
 </details>
+
+**Internal Code & Files**: [Files](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/tree/dev/0_2_0_Skaven%20Mod%20Alpha/monsters/globadier),
+[Audio](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/audio/vermintide.campaign.guid_overrides.json#L480-L493),
+[Effect](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/effects/vermintide.effects.darkest#L287-L318),
+[AI](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/raid/ai/vermintide.monster_brains.json#L494-L506)
+
+**Comments & Change Log**: https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomment-823554950
 
 ## Grey Seer
 
@@ -778,6 +835,13 @@ DM_running_death, DM_weeping_blade, and DM_deathsigil cannot be used more than o
 
 </details>
 
+**Internal Code & Files**: [Files](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/tree/dev/0_2_0_Skaven%20Mod%20Alpha/monsters/grey_seer),
+[Audio](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/audio/vermintide.campaign.guid_overrides.json#L495-L519),
+[Effect](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/effects/vermintide.effects.darkest#L323-L358),
+[AI](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/raid/ai/vermintide.monster_brains.json#L508-L639)
+
+**Comments & Change Log**: https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomment-823555052
+
 ### Rat Ogre Bonebreaker
 
 [[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/rat_ogre_bonebreaker.png]]
@@ -836,6 +900,13 @@ DM_running_death, DM_weeping_blade, and DM_deathsigil cannot be used more than o
 
 </details>
 
+**Internal Code & Files**: [Files](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/tree/dev/0_2_0_Skaven%20Mod%20Alpha/monsters/rat_ogre_bonebreaker),
+[Audio](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/audio/vermintide.campaign.guid_overrides.json#L579-L594),
+[Effect](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/effects/vermintide.effects.darkest#L455-L477),
+[AI](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/raid/ai/vermintide.monster_brains.json#L811-L831)
+
+**Comments & Change Log**: https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomment-823555873
+
 ### Council Guard
 
 [[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/council_guard.png]]
@@ -875,6 +946,13 @@ DM_running_death, DM_weeping_blade, and DM_deathsigil cannot be used more than o
 ---
 
 </details>
+
+**Internal Code & Files**: [Files](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/tree/dev/0_2_0_Skaven%20Mod%20Alpha/monsters/council_guard),
+[Audio](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/audio/vermintide.campaign.guid_overrides.json#L92-L101),
+[Effect](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/effects/vermintide.effects.darkest#L175-L176),
+[AI](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/raid/ai/vermintide.monster_brains.json#L145-L155)
+
+**Comments & Change Log**: https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomment-827087619
 
 ### Council Guard Captain
 
@@ -920,6 +998,13 @@ DM_running_death, DM_weeping_blade, and DM_deathsigil cannot be used more than o
 
 </details>
 
+**Internal Code & Files**: [Files](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/tree/dev/0_2_0_Skaven%20Mod%20Alpha/monsters/council_guard_captain),
+[Audio](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/audio/vermintide.campaign.guid_overrides.json#L103-L111),
+[Effect](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/effects/vermintide.effects.darkest#L181-L186),
+[AI](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/raid/ai/vermintide.monster_brains.json#L157-L177)
+
+**Comments & Change Log**: https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomment-827087619
+
 ## Gutter Runner
 
 [[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/gutterrunner.png]]
@@ -934,7 +1019,7 @@ DM_running_death, DM_weeping_blade, and DM_deathsigil cannot be used more than o
 > | veteran  | 18  | 23.75%  | 0%   | 11   | 70%      | 70%        | 70%       | 50%        | 50%     |
 > | champion | 25 | 37.5% | 0%   | 12   | 90%      | 90%        | 90%       | 70%        | 70%     |
 
-`SPAWN: Stealth for 2 rds`
+`SPAWN: Stealth for 2 rds, if difficulty above or Veteran`
 
 </details>
 
@@ -987,6 +1072,24 @@ DM_running_death, DM_weeping_blade, and DM_deathsigil cannot be used more than o
 ***Stress Target Preference***: into_the_shadows has 4 base chance to target the most stressed hero.
 </details>
 
+**Internal Code & Files**: [Files](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/tree/dev/0_2_0_Skaven%20Mod%20Alpha/monsters/council_guard_captain),
+[Audio](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/audio/vermintide.campaign.guid_overrides.json#L103-L111),
+[Effect](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/effects/vermintide.effects.darkest#L181-L186),
+[AI](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/raid/ai/vermintide.monster_brains.json#L157-L177)
+
+**Comments & Change Log**: https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomment-827087619
+
+---
+
+**Internal Code & Files**: 
+
+[Files](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/tree/dev/0_2_0_Skaven%20Mod%20Alpha/monsters/gutter_runner),
+[Audio](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/audio/vermintide.campaign.guid_overrides.json#L521-L528),
+[Effect](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/effects/vermintide.effects.darkest#L358-L383),
+[AI](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/raid/ai/vermintide.monster_brains.json#L641-L663)
+
+**Comments & Change Log**: https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomment-823555134
+
 ---
 
 ## Hell Pit Abomination
@@ -999,7 +1102,7 @@ DM_running_death, DM_weeping_blade, and DM_deathsigil cannot be used more than o
 
 > |         | hp  | def    | prot | spd | stun_res | poison_res | bleed_res | debuff_res | move_res |
 > | :------ | :-- | :----- | :--- | :-- | :------- | :--------- | :-------- | :--------- | :------- |
-> | darkest | 360  | 0%  | 10%   | -13   | 150%      | 40%        | 40%       | 105%        | 500%     |
+> | darkest | 400  | 0%  | 10%   | -13   | 125%      | 40%        | 40%       | 90%        | 500%     |
 
 </details>
 
@@ -1013,11 +1116,10 @@ DM_running_death, DM_weeping_blade, and DM_deathsigil cannot be used more than o
 > | "ravenous_feast_liver" | - | - |  -  | -  | 4321    | @1234   | "HPA Feast Kill Target"<br/>"HPA Feast Liver Heal Cure"<br/>"HPA False Attr Daze"<br/>"HPA Disable Daze"  |  .self_target_valid false<br/>.is_knowledgeable false<br/>Shared cooldown         |
 > | "ravenous_feast_rib" | - | - |  -  | -  | 4321    | @1234   | "HPA Feast Kill Target"<br/>"HPA Feast Rib DMG Perf"<br/>"HPA False Attr Daze"<br/>"HPA Disable Daze"  |  .self_target_valid false<br/>.is_knowledgeable false<br/>Shared cooldown     | 
 > | "hpa_terrifying" | "ranged" | INF |  N/A  | N/A   | 4321    | 1234   | "HPA Terrifying Stress DoT"<br/>"HPA Perf DoT Heal" |  .ignore_stealth true   |
-> | "hpa_flailing_fist" | "melee" | 110% |  4 8  | 12%   | 4321    | 1234   | "HPA Flail Stun"<br/>"HPA Flail DoT Shuffle"<br/>"HPA Perf DoT Heal" |  .ignore_protection true    |
-> | "hpa_trample" | "melee" | 110% |  4 8  | 12%   | 4321    | 1234   | "HPA Trample Stun"<br/>"HPA Perf DoT Heal" |  .ignore_protection true    |
-> | "hpa_too_horrible_to_die_alive" | -  | -  | -  | -    | 4321   | Self   | "HPA False Attr Tag"<br/>"HPA Horrible Refresh"     | .is_knowledgeable false<br/>blocks tag with 20%(1st) / 50%(2nd) / 100%(3rd) chance after this skill |
+> | "hpa_flailing_fist" | "melee" | 105% |  6 9  | 12%   | 4321    | 1234   | "HPA Flail Stun"<br/>"HPA Flail DoT Shuffle"<br/>"HPA Perf DoT Heal" |  .ignore_protection true    |
+> | "hpa_trample" | "melee" | 105% |  6 9  | 12%   | 4321    | 1234   | "HPA Trample Stun"<br/>"HPA Perf DoT Heal" |  .ignore_protection true    |
+> | "hpa_too_horrible_to_die_alive" | -  | -  | -  | -    | 4321   | Self   | "HPA False Attr Tag"<br/>"HPA Horrible Refresh"<br/>"HPA Horrible Healp"     | .is_knowledgeable false<br/>blocked after using once |
 > | "hpa_too_horrible_to_die_emerge" | -  | -  | -  | -    | 4321    | Self   | "HPA Horrible Summon CRW"<br/>"HPA Horrible Summon CRH"<br/>"HPA Kill Self"       | .is_knowledgeable false |
-> | "hpa_too_horrible_to_die_dead" | -  | -  | -  | -    | 4321    | Self  | "HPA Kill Self"  | .is_knowledgeable false |  
 
 `HPA Avalanche Summon: summons one spawn, with 1/3 chance respectively`
 
@@ -1029,7 +1131,7 @@ rib - 10 DMG to Hellpit Abom
 
 `Upon using terrifying, flailing fist, trample: 4 * 3rds Heal over time, 33% chance`
 
-`Stun: 150% chance`
+`Stun: 140% chance`
 
 `Shuffle: 150% chance`
 
@@ -1040,20 +1142,27 @@ rib - 10 DMG to Hellpit Abom
 > | .id             | .chance | cond                 |
 > | :-------------- | :------ | :------------------- |
 > | "hyperfast_metabolism" | -       | Used as a bonus initiative at the start of a turn  |
-> | "avalanche_of_flesh"  | 65535       | monsters_max: 1 |
-> | "ravenous_feast"  | 65535       | if heart/liver/rib is alive + Performer HP below 0.5 |
-> | "hpa_terrifying"    | 1       |      |
+> | "avalanche_of_flesh"  | 4294967295       | monsters_max: 1 |
+> | "ravenous_feast"  | 4294967295       | if heart/liver/rib is alive + Performer HP below 0.5 |
+> | "hpa_terrifying"    | 65535       |      |
 > | "hpa_flailing_fist"    | 1       |  non_stunned_heroes_min: 1    |
 > | "hpa_trample"    | 1       |  non_stunned_heroes_min: 1    |
 > | "hpa_too_horrible_to_die"    | -       |  used as a normal initiative if HP below 0.1% (at 0 HP)    |
 
 ***Regular Target Preference***: base chance 1 for every skill.
 
-***Stunned Target Preference***: 0.001 base chance for terrifying, flailing fist, and trample to target a stunned hero. (For 'terrifying', stunned heroes cannot see such a travesty)
+***Stunned Target Preference***: 0.001 base chance for flailing fist, and trample to target a stunned hero.
 
 ***Stun Target Preference***: 65536 base chance for flailing fist to target a hero with lowest stun resistance.
 
 </details>
+
+**Internal Code & Files**: [Files](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/tree/dev/0_2_0_Skaven%20Mod%20Alpha/monsters/hell_pit_abomination),
+[Audio](),
+[Effect](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/effects/vermintide.effects.darkest#L425-L481),
+[AI](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/raid/ai/vermintide.monster_brains.json#L665-L694)
+
+**Comments & Change Log**: https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomment-858588892
 
 ### Hell Pit Heart
 
@@ -1065,7 +1174,7 @@ rib - 10 DMG to Hellpit Abom
 
 > |         | hp  | def    | prot | spd | stun_res | poison_res | bleed_res | debuff_res | move_res |
 > | :------ | :-- | :----- | :--- | :-- | :------- | :--------- | :-------- | :--------- | :------- |
-> | darkest | 72  | 0% | 0%  | 13  | 50%      | 40%        | 40%       | 50%        | 50%      |
+> | darkest | 30  | 0% | 0%  | 13  | 50%      | 40%        | 40%       | 50%        | 50%      |
 
 `life_link: hell_pit_abomination"`
 
@@ -1097,6 +1206,13 @@ rib - 10 DMG to Hellpit Abom
 
 </details>
 
+**Internal Code & Files**: [Files](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/tree/dev/0_2_0_Skaven%20Mod%20Alpha/monsters/hell_pit_heart),
+[Audio](),
+[Effect](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/effects/vermintide.effects.darkest#L487-L489),
+[AI](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/raid/ai/vermintide.monster_brains.json#L696-L706)
+
+**Comments & Change Log**: https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomment-858588892
+
 ### Hell Pit Liver
 
 [[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/hell_pit_liver.png]]
@@ -1107,7 +1223,7 @@ rib - 10 DMG to Hellpit Abom
 
 > |         | hp  | def    | prot | spd | stun_res | poison_res | bleed_res | debuff_res | move_res |
 > | :------ | :-- | :----- | :--- | :-- | :------- | :--------- | :-------- | :--------- | :------- |
-> | darkest | 55  | 0% | 20%  | 13  | 50%      | 40%        | 40%       | 50%        | 50%      |
+> | darkest | 30  | 0% | 20%  | 13  | 50%      | 40%        | 40%       | 50%        | 50%      |
 
 `life_link: hell_pit_abomination"`
 
@@ -1135,6 +1251,13 @@ rib - 10 DMG to Hellpit Abom
 
 </details>
 
+**Internal Code & Files**: [Files](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/tree/dev/0_2_0_Skaven%20Mod%20Alpha/monsters/hell_pit_liver),
+[Audio](),
+[Effect](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/effects/vermintide.effects.darkest#L491),
+[AI](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/raid/ai/vermintide.monster_brains.json#L708-L720)
+
+**Comments & Change Log**: https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomment-858588892
+
 ### Hell Pit Rib
 
 [[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/hell_pit_rib.png]]
@@ -1145,7 +1268,7 @@ rib - 10 DMG to Hellpit Abom
 
 > |         | hp  | def    | prot | spd | stun_res | poison_res | bleed_res | debuff_res | move_res |
 > | :------ | :-- | :----- | :--- | :-- | :------- | :--------- | :-------- | :--------- | :------- |
-> | darkest | 31  | 0% | 50%  | 13  | 50%      | 40%        | 40%       | 50%        | 50%      |
+> | darkest | 30  | 0% | 50%  | 13  | 50%      | 40%        | 40%       | 50%        | 50%      |
 
 `life_link: hell_pit_abomination"`
 
@@ -1172,6 +1295,13 @@ rib - 10 DMG to Hellpit Abom
 ---
 
 </details>
+
+**Internal Code & Files**: [Files](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/tree/dev/0_2_0_Skaven%20Mod%20Alpha/monsters/hell_pit_rib),
+[Audio](),
+[Effect](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/effects/vermintide.effects.darkest#L493),
+[AI](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/raid/ai/vermintide.monster_brains.json#L722-L732)
+
+**Comments & Change Log**: https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomment-858588892
 
 ---
 
@@ -1234,6 +1364,13 @@ rib - 10 DMG to Hellpit Abom
 
 </details>
 
+**Internal Code & Files**: [Files](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/tree/dev/0_2_0_Skaven%20Mod%20Alpha/monsters/rat_ogre_rage),
+[Audio](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/audio/vermintide.campaign.guid_overrides.json#L596-L609),
+[Effect](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/effects/vermintide.effects.darkest#L482-L493),
+[AI](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/raid/ai/vermintide.monster_brains.json#L833-L852)
+
+**Comments & Change Log**: https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomment-823555805
+
 ## Rat Ogre Sly
 
 [[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/rat_ogre_sly.png]]
@@ -1244,9 +1381,9 @@ rib - 10 DMG to Hellpit Abom
 
 > |            | hp  | def    | prot | spd | stun_res | poison_res | bleed_res | debuff_res | move_res |
 > | :--------- | :-- | :----- | :--- | :-- | :------- | :--------- | :-------- | :--------- | :------- |
-> | apprentice | 58  | 0.00%  | 0%   | 10  | 100%     | 20%        | 20%       | 30%        | 100%     |
-> | veteran    | 86  | 8.75%  | 0%   | 11  | 120%     | 40%        | 40%       | 50%        | 120%     |
-> | champion   | 122 | 22.50% | 0%   | 12  | 140%     | 60%        | 60%       | 70%        | 140%     |
+> | apprentice | 45  | 0.00%  | 0%   | 10  | 100%     | 20%        | 20%       | 30%        | 100%     |
+> | veteran    | 65  | 8.75%  | 0%   | 11  | 120%     | 40%        | 40%       | 50%        | 120%     |
+> | champion   | 92 | 22.50% | 0%   | 12  | 140%     | 60%        | 60%       | 70%        | 140%     |
 
 </details>
 
@@ -1257,14 +1394,14 @@ rib - 10 DMG to Hellpit Abom
 > | "beasts_roar" | "ranged" | 133.25% |      | N/A   | 4321    | ~1234   | "ROS BRO Debuff Dmg 1"<br/>"ROS BRO Debuff Stress Recv 1"<br/>"ROS BRO Stress Dot"<br/>"ROS BRO Buff Spd Perf"<br/>"ROS BRO Debuff StunRes Perf" | .starting_cooldown 2                                |
 > | "beasts_roar" | "ranged" | 148.75% |      | N/A   | 4321    | ~1234   | "ROS BRO Debuff Dmg 3"<br/>"ROS BRO Debuff Stress Recv 3"<br/>"ROS BRO Stress Dot"<br/>"ROS BRO Buff Spd Perf"<br/>"ROS BRO Debuff StunRes Perf" | .starting_cooldown 2                                |
 > | "beasts_roar" | "ranged" | 162.5%  |      | N/A   | 4321    | ~1234   | "ROS BRO Debuff Dmg 5"<br/>"ROS BRO Debuff Stress Recv 5"<br/>"ROS BRO Stress Dot"<br/>"ROS BRO Buff Spd Perf"<br/>"ROS BRO Debuff StunRes Perf" | .starting_cooldown 2                                |
-> | "beasts_rush" | "melee"  | 82.5%   | 1 1  | 5%    | 4321    | ~1234   | "ROS BRU Shuffle Party 1"<br/>"ROS BRU Debuff Spd 1"<br/>"ROS BRU STRESS 1"                                                                      | .move 0 2 .starting_cooldown 1 .ignore_stealth true |
-> | "beasts_rush" | "melee"  | 88.75%  | 2 2  | 7%    | 4321    | ~1234   | "ROS BRU Shuffle Party 3"<br/>"ROS BRU Debuff Spd 3"<br/>"ROS BRU STRESS 3"                                                                      | .move 0 2 .starting_cooldown 1 .ignore_stealth true |
-> | "beasts_rush" | "melee"  | 102.5%  | 4 4  | 9%    | 4321    | ~1234   | "ROS BRU Shuffle Party 5"<br/>"ROS BRU Debuff Spd 5"<br/>"ROS BRU STRESS 5"                                                                      | .move 0 2 .starting_cooldown 1 .ignore_stealth true |
+> | "beasts_rush" | "melee"  | 82.5%   | 1 1  | 5%    | 4321    | ~1234   | "ROS BRU Shuffle Party 1"                                                                      | .move 0 2 .starting_cooldown 1 .ignore_stealth true |
+> | "beasts_rush" | "melee"  | 88.75%  | 2 2  | 7%    | 4321    | ~1234   | "ROS BRU Shuffle Party 3"                                                                      | .move 0 2 .starting_cooldown 1 .ignore_stealth true |
+> | "beasts_rush" | "melee"  | 102.5%  | 4 4  | 9%    | 4321    | ~1234   | "ROS BRU Shuffle Party 5"                                                                      | .move 0 2 .starting_cooldown 1 .ignore_stealth true |
 
 
 `Beast's Roar: Debuff - 100/120/140% * dmg -10/15/20% * 3rds, Debuff - 100/120/140% * stress received percent +20% * 3rds, Dot Stress - 75% * 3 * 3rds, Buff - performer SPD 4 * 2rds, Debuff - performer * stun resistance -70% * 2rds, on miss true`
 
-`Beast's Rush: Shuffle Party: 80/90/100%, Debuff - 110/130/150% * spd -6 * 3 rds, Stress - 7/7/10`
+`Beast's Rush: Shuffle Party: 80/90/100%`
 
 </details>
 
@@ -1282,6 +1419,13 @@ rib - 10 DMG to Hellpit Abom
 ---
 
 </details>
+
+**Internal Code & Files**: [Files](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/tree/dev/0_2_0_Skaven%20Mod%20Alpha/monsters/rat_ogre_sly),
+[Audio](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/audio/vermintide.campaign.guid_overrides.json#L611-L620),
+[Effect](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/effects/vermintide.effects.darkest#L498-L514),
+[AI](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/raid/ai/vermintide.monster_brains.json#L854-L871)
+
+**Comments & Change Log**: https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomment-823555742
 
 ## Ratling Gunner
 
@@ -1338,6 +1482,13 @@ rib - 10 DMG to Hellpit Abom
 ---
 
 </details>
+
+**Internal Code & Files**: [Files](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/tree/dev/0_2_0_Skaven%20Mod%20Alpha/monsters/ratling_gunner),
+[Audio](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/audio/vermintide.campaign.guid_overrides.json#L622-L633),
+[Effect](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/effects/vermintide.effects.darkest#L519-L531),
+[AI](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/raid/ai/vermintide.monster_brains.json#L873-L891)
+
+**Comments & Change Log**: https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomment-823556215
 
 ## Sack Rat
 
@@ -1403,6 +1554,13 @@ rib - 10 DMG to Hellpit Abom
 
 </details>
 
+**Internal Code & Files**: [Files](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/tree/dev/0_2_0_Skaven%20Mod%20Alpha/monsters/sack_rat),
+[!Audio](),
+[Effect](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/effects/vermintide.effects.darkest#L536-L545),
+[AI](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/raid/ai/vermintide.monster_brains.json#L893-L905)
+
+**Comments & Change Log**: https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomment-823556529
+
 ## Slave Rat Halberdier
 
 [[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/slave_rat_halberdier.png]]
@@ -1445,6 +1603,13 @@ rib - 10 DMG to Hellpit Abom
 
 </details>
 
+**Internal Code & Files**: [Files](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/tree/dev/0_2_0_Skaven%20Mod%20Alpha/monsters/slave_rat_halberdier),
+[Audio](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/audio/vermintide.campaign.guid_overrides.json#L635-L652),
+[Effect](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/effects/vermintide.effects.darkest#L550-L565),
+[AI](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/raid/ai/vermintide.monster_brains.json#L907-L927)
+
+**Comments & Change Log**: https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomment-823556676
+
 ## Slave Rat Swordsman
 
 [[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/slave_rat_swordsman.png]]
@@ -1486,6 +1651,18 @@ rib - 10 DMG to Hellpit Abom
 ---
 
 </details>
+
+**Internal Code & Files**
+
+[Files](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/tree/dev/0_2_0_Skaven%20Mod%20Alpha/monsters/slave_rat_swordsman),
+[Audio](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/audio/vermintide.campaign.guid_overrides.json#L654-L671),
+[Effect](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/effects/vermintide.effects.darkest#L570-L585),
+[AI](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/raid/ai/vermintide.monster_brains.json#L928-L948)
+
+**Comments & Change Log**
+
+https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomment-823556676
+
 
 ## Stormfiend
 
@@ -1595,6 +1772,13 @@ rib - 10 DMG to Hellpit Abom
 
 </details>
 
+**Internal Code & Files**: [Files](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/tree/dev/0_2_0_Skaven%20Mod%20Alpha/monsters/stormfiend_stalactite),
+[Audio](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/audio/vermintide.campaign.guid_overrides.json#L673-L688),
+[Effect](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/effects/vermintide.effects.darkest#L590-L631),
+[AI](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/raid/ai/vermintide.monster_brains.json#L950-L997)
+
+**Comments & Change Log**: https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomment-823557266
+
 ### Stormfiend Stalactite
 
 [[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/stormfiend_stalactite.png]]
@@ -1670,6 +1854,22 @@ rib - 10 DMG to Hellpit Abom
 
 </details>
 
+**STABLE**
+
+> **Internal Code & Files**: [Files](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/tree/dev/0_2_0_Skaven%20Mod%20Alpha/monsters/stormfiend_stalactite),
+> [Audio](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/audio/vermintide.campaign.guid_overrides.json#L690-L695),
+> [Effect](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/effects/vermintide.effects.darkest#L636-L643),
+> [AI](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/raid/ai/vermintide.monster_brains.json#L999-L1020)
+
+**UNSTABLE**
+
+> **Internal Code & Files**: [Files](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/tree/dev/0_2_0_Skaven%20Mod%20Alpha/monsters/stormfiend_stalactite_u),
+> [Audio](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/tree/dev/0_2_0_Skaven%20Mod%20Alpha/monsters/stormfiend_stalactite_u),
+> [Effect](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/effects/vermintide.effects.darkest#L648-L651),
+> [AI](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/raid/ai/vermintide.monster_brains.json#L1022-L1031)
+
+**Comments & Change Log**: https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomment-823554175
+
 ## Stormvermin Halberdier
 
 [[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/stormvermin_halberdier.png]]
@@ -1715,6 +1915,13 @@ rib - 10 DMG to Hellpit Abom
 ---
 
 </details>
+
+**Internal Code & Files**: [Files](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/tree/dev/0_2_0_Skaven%20Mod%20Alpha/monsters/stormvermin_halberdier),
+[Audio](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/audio/vermintide.campaign.guid_overrides.json#L702-L723),
+[Effect](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/effects/vermintide.effects.darkest#L656-L670),
+[AI](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/raid/ai/vermintide.monster_brains.json#L1033-L1055)
+
+**Comments & Change Log**: https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomment-823557447
 
 ## Stormvermin Warrior
 
@@ -1767,6 +1974,13 @@ rib - 10 DMG to Hellpit Abom
 ---
 
 </details>
+
+**Internal Code & Files**: [Files](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/tree/dev/0_2_0_Skaven%20Mod%20Alpha/monsters/stormvermin_warrior),
+[Audio](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/audio/vermintide.campaign.guid_overrides.json#L725-L744),
+[Effect](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/effects/vermintide.effects.darkest#L675-L694),
+[AI](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/raid/ai/vermintide.monster_brains.json#L1056-L1094)
+
+**Comments & Change Log**: https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomment-823557548
 
 ## Unclean Hybrid
 
@@ -1882,6 +2096,13 @@ rib - 10 DMG to Hellpit Abom
 
 </details>
 
+**Internal Code & Files**: [Files](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/tree/dev/0_2_0_Skaven%20Mod%20Alpha/monsters/unclean_hybrid),
+[Audio](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/audio/vermintide.campaign.guid_overrides.json#L746-L761),
+[Effect](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/effects/vermintide.effects.darkest#L699-L726),
+[AI](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/raid/ai/vermintide.monster_brains.json#L1096-L1137)
+
+**Comments & Change Log**: https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomment-823557687
+
 ### Wolf Rat Mutated
 
 [[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/wolf_rat_mutated.png]]
@@ -1925,6 +2146,13 @@ rib - 10 DMG to Hellpit Abom
 
 </details>
 
+**Internal Code & Files**: [Files](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/tree/dev/0_2_0_Skaven%20Mod%20Alpha/monsters/wolf_rat_mutated),
+[Audio](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/audio/vermintide.campaign.guid_overrides.json#L815-L822),
+[Effect](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/effects/vermintide.effects.darkest#L779-L785),
+[AI](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/raid/ai/vermintide.monster_brains.json#L1208-L1219)
+
+**Comments & Change Log**: https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomment-823556405
+
 ### Unclean Showcage
 
 [[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/unclean_showcage_empty.png]]
@@ -1955,6 +2183,18 @@ rib - 10 DMG to Hellpit Abom
 
 ---
 </details>
+
+**EMPTY**
+> **Internal Code & Files**: [Files](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/tree/dev/0_2_0_Skaven%20Mod%20Alpha/monsters/unclean_showcage_empty),
+> [Audio](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/audio/vermintide.campaign.guid_overrides.json#L767-L770),
+> [Effect](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/effects/vermintide.effects.darkest#L731),
+> [AI](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/raid/ai/vermintide.monster_brains.json#L3)
+
+**FULL**
+> **Internal Code & Files**: [Files](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/tree/dev/0_2_0_Skaven%20Mod%20Alpha/monsters/unclean_showcage_full),
+> [Audio](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/audio/vermintide.campaign.guid_overrides.json#L772-L774),
+> [Effect](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/effects/vermintide.effects.darkest#L731),
+> [AI](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/raid/ai/vermintide.monster_brains.json#L3)
 
 ## Warlock Engineer
 
@@ -2017,6 +2257,13 @@ rib - 10 DMG to Hellpit Abom
 ---
 </details>
 
+**Internal Code & Files**: [Files](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/tree/dev/0_2_0_Skaven%20Mod%20Alpha/monsters/warlock_engineer),
+[Audio](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/audio/vermintide.campaign.guid_overrides.json#L776-L789),
+[Effect](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/effects/vermintide.effects.darkest#L736-L751),
+[AI](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/raid/ai/vermintide.monster_brains.json#L1140-L1160)
+
+**Comments & Change Log**: https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomment-823557895
+
 ## Warpfire Thrower
 
 [[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/warpfire_thrower.png]]
@@ -2037,9 +2284,9 @@ rib - 10 DMG to Hellpit Abom
 
 > | .id                    | .type    | .atk    | .dmg  | .crit | .launch | .target | .effect                                                        | .misc                                           |
 > | :--------------------- | :------- | :------ | :---- | :---- | :------ | :------ | :------------------------------------------------------------- | :---------------------------------------------- |
-> | "die_die_flame_flame"  | "ranged" | 82.5%   | 5 9   | 6%    | 4321    | 1234    | "WT Blight 1"<br/>"WT Buff DmgVsMarked"<br/>"WT WSA Infection" | .can_be_riposted false                          |
-> | "die_die_flame_flame"  | "ranged" | 88.75%  | 6 11  | 11%   | 4321    | 1234    | "WT Blight 3"<br/>"WT Buff DmgVsMarked"<br/>"WT WSA Infection" | .can_be_riposted false                          |
-> | "die_die_flame_flame"  | "ranged" | 102.5%  | 8 14  | 12%   | 4321    | 1234    | "WT Blight 5"<br/>"WT Buff DmgVsMarked"<br/>"WT WSA Infection" | .can_be_riposted false                          |
+> | "die_die_flame_flame"  | "ranged" | 82.5%   | 5 7   | 6%    | 4321    | 1234    | "WT Blight 1"<br/>"WT Buff DmgVsMarked"<br/>"WT WSA Infection" | .can_be_riposted false                          |
+> | "die_die_flame_flame"  | "ranged" | 88.75%  | 7 9  | 11%   | 4321    | 1234    | "WT Blight 3"<br/>"WT Buff DmgVsMarked"<br/>"WT WSA Infection" | .can_be_riposted false                          |
+> | "die_die_flame_flame"  | "ranged" | 102.5%  | 8 12  | 12%   | 4321    | 1234    | "WT Blight 5"<br/>"WT Buff DmgVsMarked"<br/>"WT WSA Infection" | .can_be_riposted false                          |
 > | "unstable_explosion_1" | "ranged" | 242.5%  | 6 6   | N/A   | 1       | ~123    | "WT Suicide Queued"<br/>"WT PerfGrpOther Damage 1"             | .can_be_riposted false<br/>.ignore_stealth true |
 > | "unstable_explosion_1" | "ranged" | 248.75% | 9 9   | N/A   | 1       | ~123    | "WT Suicide Queued"<br/>"WT PerfGrpOther Damage 3"             | .can_be_riposted false<br/>.ignore_stealth true |
 > | "unstable_explosion_1" | "ranged" | 262.5%  | 12 12 | N/A   | 1       | ~123    | "WT Suicide Queued"<br/>"WT PerfGrpOther Damage 5"             | .can_be_riposted false<br/>.ignore_stealth true |
@@ -2074,6 +2321,13 @@ rib - 10 DMG to Hellpit Abom
 ---
 
 </details>
+
+**Internal Code & Files**:[Files](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/tree/dev/0_2_0_Skaven%20Mod%20Alpha/monsters/warpfire_thrower),
+[Audio](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/audio/vermintide.campaign.guid_overrides.json#L791-L804),
+[Effect](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/effects/vermintide.effects.darkest#L756-L764),
+[AI](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/raid/ai/vermintide.monster_brains.json#L1162-L1193)
+
+**Comments & Change Log**: https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomment-823554766
 
 ## Wolf Rat
 
@@ -2116,3 +2370,10 @@ rib - 10 DMG to Hellpit Abom
 > | "wr_claw" | 1       |
 
 </details>
+
+**Internal Code & Files**: [Files](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/tree/dev/0_2_0_Skaven%20Mod%20Alpha/monsters/wolf_rat),
+[Audio](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/audio/vermintide.campaign.guid_overrides.json#L806-L813),
+[Effect](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/effects/vermintide.effects.darkest#L769-L774),
+[AI](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/raid/ai/vermintide.monster_brains.json#L1195-L1206)
+
+**Comments & Change Log**: https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomment-823556305
