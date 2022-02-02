@@ -41,7 +41,7 @@ _Cannot be used with other dice trinkets_
 
 [[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/panels/icons_equip/trinket/inv_trinket%2Bsomeones_catnip.png]]
 
-> Horror Received -66%<br/>
+> Horror Received -33%<br/>
 > Stress Heal Received +25%<br/>
 > DMG Received +5%
 
@@ -79,8 +79,9 @@ _Cannot be used with other dice trinkets_
 
 [[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/panels/icons_equip/trinket/inv_trinket%2Bwarp_bullet_box.png]]
 
-> Ranged ACC +30<br/>
-> On Ranged Attack: Self Stress +10
+> Ranged DMG +20%<br/>
+> Ignore PROT: 25% (vs Size 1)<br/>
+> On Ranged Attack: Self Stress +5 (25% chance)
 
 
 # Rare
@@ -200,6 +201,7 @@ _Cannot be used with other dice trinkets_
 > Exposed, Radiating: 1000 more rounds<br/>
 > Disease Resist +40%<br/>
 > Stress -25% if Warpstone Addiction
+> CRIT +8% if Warpstone Addiction
 
 ### 카나리아의 원통형 상자 (Canary’s Cylindrical Box)
 
@@ -214,9 +216,9 @@ _Cannot be used with other dice trinkets_
 
 [[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/panels/icons_equip/trinket/inv_trinket%2Bmini_doomwheel.png]]
 
-> SPD +2<br/>
-> On Attack: Self SPD 3 * 3rds<br/>
-> On Friendly Skill: Self SPD -6 * 3rds
+> CRIT Received Chance: -13%<br/>
+> DMG +13%<br/>
+> On Attack: Self: Inflict 3 DMG (13%)
 
 **Lore**
 
@@ -308,7 +310,7 @@ _Cannot be used with other dice trinkets_
 
 **Set Effect**
 
-> vs Marked: -50% DMG<br/>
+> vs Marked: -70% DMG<br/>
 > vs Marked: +100% CRIT<br/>
 > “In the end, we all fall down.”
 
