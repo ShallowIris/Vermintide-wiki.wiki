@@ -152,7 +152,7 @@ Nemesis나 Mistwalker같이 기존에 '어떤 몬스터를 처치했을 때' 기
 | 쥐 학살자 (Slayer of Rat)         | `atk +0.1 vs rat`<br/>`crit +0.05 vs rat`                                                                                       |                           | 0.75      | fear of rat                                             |      |
 | 의연함 (Determined)         | `death blow res +0.1`<br/>`prot +0.1 when marked`                                                                   |                           | 0.75       | weak_willed<br/>suicidal                                |      |
 | 땅굴쥐 (Tunnel Rat)         | `scouting chance +0.05`<br/>`trap resist +0.1`                                                                   |                           | 0<br/>`쥐 함정 해제시 5% 확률로 획득`<br/> |                                |      |
-| 야전 의료병 (Field Medic)         | `Heal amount +1`                                                                   |                           | 0<br/>`한 던전에서 일반 치료 키트를 4회 사용할 시 획득` |                                |      |
+| 야전 의료병 (Field Medic)         | `Heal amount +1`                                                                   |                           | 0<br/>`한 던전에서 일반 치료 키트를 3회 사용할 시 획득` |                                |      |
 
 # Negative Quirks
 
