@@ -235,9 +235,9 @@
 **DEVOTING**
 > |            | hp  | def    | prot | spd | stun_res | poison_res | bleed_res | debuff_res | move_res |
 > | :--------- | :-- | :----- | :--- | :-- | :------- | :--------- | :-------- | :--------- | :------- |
-> | apprentice | 100 | 0%     | 10%  | 0   | 225%     | 20%        | 20%       | 40%        | 50%      |
-> | veteran    | 160 | 8.75%  | 10%  | 1   | 245%     | 40%        | 40%       | 60%        | 70%      |
-> | champion   | 200 | 22.50% | 10%  | 2   | 265%     | 60%        | 60%       | 80%        | 90%      |
+> | apprentice | 100 | 0%     | 10%  | 0   | 225%     | 20%        | 20%       | 0%         | 50%      |
+> | veteran    | 160 | 8.75%  | 10%  | 1   | 245%     | 40%        | 40%       | 20%        | 70%      |
+> | champion   | 200 | 22.50% | 10%  | 2   | 265%     | 60%        | 60%       | 40%        | 90%      |
 
 **SACRIFICE**
 > |            | hp  | def    | prot | spd | stun_res | poison_res | bleed_res | debuff_res | move_res |
@@ -305,7 +305,7 @@
 
 **SACRIFICE**
 
-***Aura of Pestilence***: A malignant magic from the book of woes debuffs heroes dmg by -90/150/150%.
+***Aura of Pestilence***: A malignant magic from the book of woes debuffs heroes dmg by -90/110/130%.
 
 ---
 
