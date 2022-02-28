@@ -150,7 +150,7 @@ base chance 86.4
 | Slayer of Rat        | `atk +0.1 vs rat`<br/>`crit +0.05 vs rat`                                                                                       |                           | 0.75      | fear of rat                                             |      |
 | Determined         | `death blow res +0.1`<br/>`prot +0.1 when marked`                                                                   |                           | 0.75       | weak_willed<br/>suicidal                                |      |
 | Tunnel Rat         | `scouting chance +0.05`<br/>`trap resist +0.1`                                                                   |                           | 0<br/>`Disarm Rat Trap: 5% chance` |                                |      |
-| Field Medic         | `Heal amount +1`                                                                   |                           | 0<br/>`Use Basic Medicine Supplies 4 times in the same dungeon with the same hero` |                                |      |
+| Field Medic         | `Heal amount +1`                                                                   |                           | 0<br/>`Use Basic Medicine Supplies 3 times in the same dungeon with the same hero` |                                |      |
 
 # Negative Quirks
 
