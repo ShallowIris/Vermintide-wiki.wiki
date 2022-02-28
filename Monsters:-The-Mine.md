@@ -1019,7 +1019,7 @@ DM_running_death, DM_weeping_blade, and DM_deathsigil cannot be used more than o
 > | veteran  | 18  | 23.75%  | 0%   | 11   | 70%      | 70%        | 70%       | 50%        | 50%     |
 > | champion | 25 | 37.5% | 0%   | 12   | 90%      | 90%        | 90%       | 70%        | 70%     |
 
-`SPAWN: Stealth for 2 rds, if difficulty above or Veteran`
+`SPAWN: Stealth for 2 rds, if difficulty above or Veteran. +100 ACC if Stealthed`
 
 </details>
 
@@ -1027,24 +1027,20 @@ DM_running_death, DM_weeping_blade, and DM_deathsigil cannot be used more than o
 
 > | .id           | .type    | .atk    | .dmg | .crit | .launch | .target | .effect                                                                                                                                          | .misc                                               |
 > | :------------ | :------- | :------ | :--- | :---- | :------ | :------ | :----------------------------------------------------------------------------------------------------------------------------------------------- | :-------------------------------------------------- |
-> | "handle_the_witness" | "melee" | INF |  2 4  | 0%   | 4321    | 1234   | "GR HTW CRITvsMarked"<br/>"GR HTW Unmark"<br/>"GR HTW Stress Dot"<br/>"GR HTW DmgRecv Debuff 1"<br/>"GR HTW Deep Scar" |  .move 0 2                            |
-> | "handle_the_witness" | "melee" | INF |  3 5  | 0%   | 4321    | 1234   | "GR HTW CRITvsMarked"<br/>"GR HTW Unmark"<br/>"GR HTW Stress Dot"<br/>"GR HTW DmgRecv Debuff 3"<br/>"GR HTW Deep Scar" |  .move 0 2                            |
-> | "handle_the_witness" | "melee" | INF |  4 8  | 0%   | 4321    | 1234   | "GR HTW CRITvsMarked"<br/>"GR HTW Unmark"<br/>"GR HTW Stress Dot"<br/>"GR HTW DmgRecv Debuff 5"<br/>"GR HTW Deep Scar" |  .move 0 2                            |
-> | "gutter_marked_to_death" | "melee" | INF |  N/A  | 6%   | 4321    | 34   | "GR MTD Bleed 1"<br/>"GR MTD Mark"<br/>"GR MTD Stress Dot"<br/>"GR MTD DmgRecv Debuff 1"<br/>"GR MTD Deep Scar" |  .move 0 2                              |
-> | "gutter_marked_to_death" | "melee" | INF |  N/A  | 11%   | 4321    | 34   | "GR MTD Bleed 3"<br/>"GR MTD Mark"<br/>"GR MTD Stress Dot"<br/>"GR MTD DmgRecv Debuff 3"<br/>"GR MTD Deep Scar" |  .move 0 2                              |
-> | "gutter_marked_to_death" | "melee" | INF |  N/A  | 12%   | 4321    | 34   | "GR MTD Bleed 5"<br/>"GR MTD Mark"<br/>"GR MTD Stress Dot"<br/>"GR MTD DmgRecv Debuff 5"<br/>"GR MTD Deep Scar" |  .move 0 2                              |
+> | "handle_the_witness" | "melee" | 92.5% |  2 4  | 0%   | 4321    | 1234   | "GR HTW CRITvsMarked"<br/>"GR HTW Unmark"<br/>"GR HTW Stress Dot"<br/>"GR HTW DmgRecv Debuff 1"<br/>"GR HTW Deep Scar" |  .move 0 2                            |
+> | "handle_the_witness" | "melee" | 98.75% |  3 5  | 0%   | 4321    | 1234   | "GR HTW CRITvsMarked"<br/>"GR HTW Unmark"<br/>"GR HTW Stress Dot"<br/>"GR HTW DmgRecv Debuff 3"<br/>"GR HTW Deep Scar" |  .move 0 2                            |
+> | "handle_the_witness" | "melee" | 112.5% |  4 8  | 0%   | 4321    | 1234   | "GR HTW CRITvsMarked"<br/>"GR HTW Unmark"<br/>"GR HTW Stress Dot"<br/>"GR HTW DmgRecv Debuff 5"<br/>"GR HTW Deep Scar" |  .move 0 2                            |
+> | "gutter_marked_to_death" | "melee" | 92.5% |  N/A  | 6%   | 4321    | 34   | "GR MTD Bleed 1"<br/>"GR MTD Mark"<br/>"GR MTD Stress Dot"<br/>"GR MTD DmgRecv Debuff 1"<br/>"GR MTD Deep Scar" |  .move 0 2                              |
+> | "gutter_marked_to_death" | "melee" | 98.75% |  N/A  | 11%   | 4321    | 34   | "GR MTD Bleed 3"<br/>"GR MTD Mark"<br/>"GR MTD Stress Dot"<br/>"GR MTD DmgRecv Debuff 3"<br/>"GR MTD Deep Scar" |  .move 0 2                              |
+> | "gutter_marked_to_death" | "melee" | 112.5% |  N/A  | 12%   | 4321    | 34   | "GR MTD Bleed 5"<br/>"GR MTD Mark"<br/>"GR MTD Stress Dot"<br/>"GR MTD DmgRecv Debuff 5"<br/>"GR MTD Deep Scar" |  .move 0 2                              |
 > | "into_the_shadows" | "melee"  | 92.5%  | N/A  | 6%    | 4321    | 1234   | "GR ITS Stealth Perf"<br/>"GR ITS Stress"<br/>"GR ITS Torch Decrease"                                                                      | .starting_cooldown 3 |
 > | "into_the_shadows" | "melee"  | 98.75%  | N/A  | 11%    | 4321    | 1234   | "GR ITS Stealth Perf"<br/>"GR ITS Stress"<br/>"GR ITS Torch Decrease"                                                                      | .starting_cooldown 3 |
 > | "into_the_shadows" | "melee"  | 112.5%  | N/A  | 12%    | 4321    | 1234   | "GR ITS Stealth Perf"<br/>"GR ITS Stress"<br/>"GR ITS Torch Decrease"                                                                      | .starting_cooldown 3 |  
 
 `Bleed: 140% * 4 * 3rds in Champion`
-
 `Horror: 5 * 2 rds`
-
 `Buff vsMarked (handle the witness): 100% CRIT`
-
-`Debuff: +20% DMG Received`
-
+`Debuff: +20% DMG Received, 100 / 120 / 140% base`
 `Mark Duration: 3 rds`
 
 `Stress: 15, Torch Decrease: 35`
