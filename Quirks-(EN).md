@@ -57,7 +57,8 @@ If infected, start from Exposed (Stage 2)
 3) Upon interacting with Warpstone Ore curio
 
 ## How to Cure:
-1) Cures (a la CC) - Killing Plague Priest will give you 12 cures.
+1) Cures (a la CC) - Killing Plague Priest will give you 12 cures. 2nd Veteran Quest in Corrupted Hamlet too.
+2) Sanitarium - After defeating Champion Priest, it is possible to remove Addiction in the Sanitarium.
 
 ## Actout
 
