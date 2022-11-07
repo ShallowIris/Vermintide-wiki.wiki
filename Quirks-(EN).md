@@ -9,7 +9,7 @@ CoM Random Quirks: 22, Pos 11, Neg 9, Dis 2 (Base Chance 1)
 
 # Warpstone Addiction (WSA)
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/warpstone_addiction.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/warpstone_addiction.png]]
 
 If infected, start from Exposed (Stage 2)
 
