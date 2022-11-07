@@ -29,7 +29,6 @@ _Cannot be used with other dice trinkets_
 
 > ACC +3<br/>
 > Debuff Chance +10%<br/>
-> Torch Burn Rate +15%
 
 
 
@@ -61,7 +60,7 @@ _Cannot be used with other dice trinkets_
 
 > Heal Received from Food +25%<br/>
 > Food Consumed -100%<br/>
-> Party Surprised Chance +5%
+> Monsters Surprised Chance -10%
 
 ### 버그만의 술통 (Bugman’s Moonshine Keg)
 
@@ -216,8 +215,8 @@ _Cannot be used with other dice trinkets_
 
 [[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/panels/icons_equip/trinket/inv_trinket%2Bmini_doomwheel.png]]
 
-> CRIT Received Chance: -13%<br/>
-> DMG +13%<br/>
+> CRIT Received Chance: -20%<br/>
+> PROT +10%<br/>
 > On Attack: Self: Inflict 3 DMG (13%)
 
 **Lore**
@@ -249,7 +248,7 @@ _Cannot be used with other dice trinkets_
 
 > Permanent Blight, 1 DMG per round<br/>
 > DMG +20%<br/>
-> If Blighted: ACC +15, Debuff Chance +30%
+> If Blighted: ACC +10, All Skill Chance +20%
 
 **Lore**
 
@@ -261,7 +260,7 @@ _Cannot be used with other dice trinkets_
 
 > ACC -5<br/>
 > On Hit: If Target is Rat or Beast, Mark Target (only one target)<br/>
-> On Hit: If Target is Rat or Beast, Target Debuff: Dodge -10 (multiple targets)
+> On Hit: If Target is Rat or Beast, Target Debuff: Dodge -10 (only one target)
 
 **Lore**
 
@@ -310,7 +309,7 @@ _Cannot be used with other dice trinkets_
 
 **Set Effect**
 
-> vs Marked: -70% DMG<br/>
+> vs Marked: -60% DMG<br/>
 > vs Marked: +100% CRIT<br/>
 > “In the end, we all fall down.”
 
@@ -318,17 +317,20 @@ _Cannot be used with other dice trinkets_
 
 [[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/panels/icons_equip/trinket/inv_trinket%2Bgutterrunner_skull.png]]
 
+> SPD +2<br/>
+> DMG +20% if Stealthed<br/>
 > On Hit: 33% Chance to Stealth (apply_once true, 2rds)<br/>
 > Ignore Stealth<br/>
-> Stress +20%
+> Stress +10%
 
 ### 희생자들의 전리품 (Victims’ Trophy)
 
 [[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/panels/icons_equip/trinket/inv_trinket%2Bgutterrunner_victim.png]]
 
-> On Kill: Stress -3<br/>
-> On Attack: Self Buff: ACC +4 (5 rds)<br/>
-> Stress +20%
+> ACC +7<br/>
+> On Kill: Stress -5<br/>
+> Virtue Chance -25%<br/>
+> Stress +10%
 
 ## Ratogre
 
@@ -382,6 +384,12 @@ _Cannot be used with other dice trinkets_
 > On Action: Self: Restoration 1 * 3rds<br/>
 > Stress +10%
 
+### 흐느끼는 검 (Weeping Blade)
+
+[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/panels/icons_equip/trinket/inv_trinket%2Bboss_deathmaster.png]]
+
+> CRIT +100% if target HP below 40%<br/>
+> Deathblow Resist -13%
 
 # Ancestor
 
