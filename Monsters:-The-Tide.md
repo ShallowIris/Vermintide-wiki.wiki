@@ -6,7 +6,7 @@
 
 ## Plague Censer Keeper
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/plague_censer_keeper.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/plague_censer_keeper.png]]
 
 <details><summary>STAT</summary>
 
@@ -63,7 +63,7 @@
 
 ## Plague Crawler
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/plague_crawler.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/plague_crawler.png]]
 
 <details><summary>STAT</summary>
 
@@ -116,7 +116,7 @@
 
 ## Plague Monk Maceman
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/plague_monk_maceman.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/plague_monk_maceman.png]]
 
 <details><summary>STAT</summary>
 
@@ -169,7 +169,7 @@
 
 ## Plague Monk Swordsman
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/plague_monk_swordsman.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/plague_monk_swordsman.png]]
 
 <details><summary>STAT</summary>
 
@@ -222,7 +222,7 @@
 
 ## Plague Priest
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/plague_priest.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/plague_priest.png]]
 
 <details><summary>STAT</summary>
 
@@ -297,7 +297,7 @@
 
 ## Plague Censer
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/censer.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/censer.png]]
 
 <details><summary>STAT</summary>
 
