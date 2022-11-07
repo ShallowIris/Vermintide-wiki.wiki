@@ -47,7 +47,7 @@ Used by: Clanrat, Slave Rat, Stormvermin
 
 ## Barricade
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/p1.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/p1.png]]
 
 <details><summary>STAT</summary>
 
@@ -83,7 +83,7 @@ Used by: Clanrat, Slave Rat, Stormvermin
 
 ## Clan Rat Halberdier
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/clanrat_halberdier.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/clanrat_halberdier.png]]
 
 <details><summary>STAT</summary>
 
@@ -129,7 +129,7 @@ Used by: Clanrat, Slave Rat, Stormvermin
 
 ## Clan Rat Maceman
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/clanrat_maceman.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/clanrat_maceman.png]]
 
 <details><summary>STAT</summary>
 
@@ -183,7 +183,7 @@ Used by: Clanrat, Slave Rat, Stormvermin
 
 ## Clan Rat Warrior
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/clanrat_warrior.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/clanrat_warrior.png]]
 
 <details><summary>STAT</summary>
 
@@ -237,7 +237,7 @@ Used by: Clanrat, Slave Rat, Stormvermin
 
 ## Deathmaster
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/deathmaster_combat.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/deathmaster_combat.png]]
 
 <details><summary>STAT</summary>
 
@@ -340,7 +340,7 @@ DM_weeping_blade cannot be used more than once per round.
 
 ## Doomwheel
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/doomwheel.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/doomwheel.png]]
 
 <details><summary>STAT</summary>
 
@@ -527,7 +527,7 @@ DM_weeping_blade cannot be used more than once per round.
 
 ### Doomwheel Torchrat
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/doomwheel_torchrat.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/doomwheel_torchrat.png]]
 
 <details><summary>STAT</summary>
 
@@ -563,7 +563,7 @@ DM_weeping_blade cannot be used more than once per round.
 
 ## Globadier
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/globadier.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/globadier.png]]
 
 <details><summary>STAT</summary>
 
@@ -615,7 +615,7 @@ DM_weeping_blade cannot be used more than once per round.
 
 ## Grey Seer
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/grey_seer.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/grey_seer.png]]
 
 <details><summary>STAT</summary>
 
@@ -755,7 +755,7 @@ DM_weeping_blade cannot be used more than once per round.
 
 ### Rat Ogre Bonebreaker
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/rat_ogre_bonebreaker.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/rat_ogre_bonebreaker.png]]
 
 <details><summary>STAT</summary>
 
@@ -813,7 +813,7 @@ DM_weeping_blade cannot be used more than once per round.
 
 ### Council Guard
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/council_guard.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/council_guard.png]]
 
 <details><summary>STAT</summary>
 
@@ -853,7 +853,7 @@ DM_weeping_blade cannot be used more than once per round.
 
 ### Council Guard Captain
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/council_guard_captain.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/council_guard_captain.png]]
 
 <details><summary>STAT</summary>
 
@@ -897,7 +897,7 @@ DM_weeping_blade cannot be used more than once per round.
 
 ## Gutter Runner
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/gutterrunner.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/gutterrunner.png]]
 
 <details><summary>STAT</summary>
 
@@ -962,7 +962,7 @@ DM_weeping_blade cannot be used more than once per round.
 
 ## Hell Pit Abomination
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/hell_pit_abomination.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/hell_pit_abomination.png]]
 
 <details><summary>STAT</summary>
 
@@ -1027,7 +1027,7 @@ rib - 10 DMG to Hellpit Abom
 
 ### Hell Pit Heart
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/hell_pit_heart.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/hell_pit_heart.png]]
 
 <details><summary>STAT</summary>
 
@@ -1069,7 +1069,7 @@ rib - 10 DMG to Hellpit Abom
 
 ### Hell Pit Liver
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/hell_pit_liver.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/hell_pit_liver.png]]
 
 <details><summary>STAT</summary>
 
@@ -1107,7 +1107,7 @@ rib - 10 DMG to Hellpit Abom
 
 ### Hell Pit Rib
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/hell_pit_rib.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/hell_pit_rib.png]]
 
 <details><summary>STAT</summary>
 
@@ -1147,7 +1147,7 @@ rib - 10 DMG to Hellpit Abom
 
 ## Rat Ogre Rage
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/rat_ogre_rage.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/rat_ogre_rage.png]]
 
 <details><summary>STAT</summary>
 
@@ -1206,7 +1206,7 @@ c
 
 ## Rat Ogre Sly
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/rat_ogre_sly.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/rat_ogre_sly.png]]
 
 <details><summary>STAT</summary>
 
@@ -1255,7 +1255,7 @@ c
 
 ## Ratling Gunner
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/ratling_gunner.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/ratling_gunner.png]]
 
 <details><summary>STAT</summary>
 
@@ -1311,7 +1311,7 @@ c
 
 ## Sack Rat
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/sack_rat.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/sack_rat.png]]
 
 <details><summary>STAT</summary>
 
@@ -1375,7 +1375,7 @@ c
 
 ## Slave Rat Halberdier
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/slave_rat_halberdier.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/slave_rat_halberdier.png]]
 
 <details><summary>STAT</summary>
 
@@ -1417,7 +1417,7 @@ c
 
 ## Slave Rat Swordsman
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/slave_rat_swordsman.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/slave_rat_swordsman.png]]
 
 <details><summary>STAT</summary>
 
@@ -1459,7 +1459,7 @@ c
 
 ## Stormfiend
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/stormfiend.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/stormfiend.png]]
 
 <details><summary>STAT</summary>
 
@@ -1567,7 +1567,7 @@ c
 
 ### Stormfiend Stalactite
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/stormfiend_stalactite.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/stormfiend_stalactite.png]]
 
 <details><summary>STAT</summary>
 
@@ -1642,7 +1642,7 @@ c
 
 ## Stormvermin Halberdier
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/stormvermin_halberdier.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/stormvermin_halberdier.png]]
 
 <details><summary>STAT</summary>
 
@@ -1688,7 +1688,7 @@ c
 
 ## Stormvermin Warrior
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/stormvermin_warrior.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/stormvermin_warrior.png]]
 
 <details><summary>STAT</summary>
 
@@ -1740,7 +1740,7 @@ c
 
 ## Unclean Hybrid
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/unclean_hybrid.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/unclean_hybrid.png]]
 
 <details><summary>STAT</summary>
 
@@ -1854,7 +1854,7 @@ c
 
 ### Wolf Rat Mutated
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/wolf_rat_mutated.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/wolf_rat_mutated.png]]
 
 <details><summary>STAT</summary>
 
@@ -1897,7 +1897,7 @@ c
 
 ### Unclean Showcage
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/unclean_showcage_empty.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/unclean_showcage_empty.png]]
 
 <details><summary>STAT</summary>
 
@@ -1928,7 +1928,7 @@ c
 
 ## Warlock Engineer
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/warlock_engineer.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/warlock_engineer.png]]
 
 <details><summary>STAT</summary>
 
@@ -1989,7 +1989,7 @@ c
 
 ## Warpfire Thrower
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/warpfire_thrower.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/warpfire_thrower.png]]
 
 <details><summary>STAT</summary>
 
@@ -2047,7 +2047,7 @@ c
 
 ## Wolf Rat
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/wolf_rat.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/wolf_rat.png]]
 
 <details><summary>STAT</summary>
 
