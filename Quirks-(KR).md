@@ -9,7 +9,7 @@
 
 # Warpstone Addiction
 
-![](https://cdn.discordapp.com/attachments/876891269773787176/877562019291742318/unknown.png)
+[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/warpstone_addiction.png]]
 
 감염되었을 경우, 노출됨(2단계)부터 시작
 
@@ -17,7 +17,7 @@
 * 1'단계 - Warped (뒤틀림) - 마력이 충만해진 상태
 * 2단계 - Exposed (노출됨) - 기본, 감염될시 Exposed에서 시작
 * 2'단계 - Enlaced (뒤얽힘) - 워프스톤의 기운이 몸에 충만해진 상태, 영어로 'lace'는 하나의 약에 다른 약을 섞은 것을 뜻하기도 하기 때문에 이를 노린 네이밍
-* 3단계 - Corrupted (오염됨) - 기존의 Hazy와 같음
+* 3단계 - Corrupted (오염됨)
 * 치료제 사용 이후 - Tended (진정됨)
 
 ## 워프스톤
@@ -37,10 +37,10 @@
 * 3번 이상으로 사용시, 스트레스 +10 및 워프스톤 중독. 기절 및 중독 확률 버프는 받을 수 없음
 
 ### 뒤틀림 상태에서: 
-* 복용시 뒤틀림 상태의 지속시간 20턴 증가, 중독 및 기절 확률 +10% (20턴간)
+* 복용시 중독 및 기절 확률 +10% (3턴간), 체력 피해 3
 
 ### 뒤얽힘 상태에서: 
-* 복용시 뒤얽힘 상태의 지속시간 20턴 증가, 피해 +15% (20턴간)
+* 발현 상태로 진행
 
 ### 발현 상태에서: 
 * 뒤틀림 상태로 진행
@@ -52,9 +52,9 @@
 * 노출됨 상태로 진행
 
 ## 감염 시점: 
-1) 글로버디어, 파이어랫, 래틀링, 둠휠에게 피격시 (특정 기술만, 예를 들어 글로버디어의 평타, 파이어랫의 평타, 래틀링의 표식기, 둠휠의 Zzzap) 20% 확률로 감염
+1) 글로버디어, 파이어랫, 래틀링, 둠휠에게 피격시 (특정 기술만, 예를 들어 파이어랫의 평타, 래틀링의 표식기, 둠휠의 Zzzap) 20% 확률로 감염 (글로버디어의 경우 10%)
 2) 워프스톤 사용시 감염
-3) 워프스톤 Ore를 만질시 결과 중 20% 확률로 워프스톤 중독 감염 결과가 나옴
+3) 워프스톤 광맥을 만질시 결과 중 20% 확률로 워프스톤 중독 감염 결과가 나옴
 
 ## 치료 시점:
 1) 치료제가 드랍되는 방안 - 역병사제가 해독제를 대량으로 드랍. 오염된 영지 2번째 베테랑 퀘스트도 마찬가지.
@@ -75,7 +75,6 @@
 4) 턴 시작시 뽕 맞음 (스트레스 -10, 체력 피해 3) - 기반 확률 3
 5) 턴 시작시 파티원 공격 (최대 체력 5%, 기절 120%) - 기반 확률 2
 6) 턴 시작시 파티원 한 명에게 버프 (spd +3, atk +10) 및 워프스톤 중독 부여 - 기반 확률 2
-7) 15% 확률로 후퇴 거부
 
 ### 2. 노출됨 단계:
 1) 아무것도 없음 - 기반 확률 99
@@ -86,7 +85,6 @@
 2) 무작위 행동 - 기반 확률 4
 3) 턴 시작시 파티원을 팸 (최대 체력의 15%) - 기반 확률 4
 4) 턴 시작시 워프스톤의 기운이 넘침 (스트레스 -5, 체력 회복 3) - 기반 확률 8
-5) 15% 확률로 후퇴 거부
 
 ### 3. 오염됨 단계:
 1) 아무것도 없음 - 기반 확률 69
@@ -102,10 +100,10 @@
 ## 워프스톤 중독 단계별 효과
 | id                               | positive                                                                                      | negative                                                                                                                                                                                                                                                                            | imcompatible | duration   | 
 | :------------------------------- | :-------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------| :-------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 워프스톤 중독 - 발현 <br/> (WSA - Radiating) | `spd +1`<br/>`stun/blight chance +0.1`                                                                                      | `stress recv +0.15`<br/>`blight res -0.1`                                                                                                                                                                                                                                             |  핏빛 저주 모든 단계 <br/> 워프스톤 중독 다른 단계 <br/> Darkwraith, 대양인 질병  | 21 ~ 39 rds<br/>vmt_mine이 아닐시 지속시간 200rds 증가    |
-| 워프스톤 중독 - 뒤틀림<br/>(WSA - Warped)  | `spd +3`<br/>`stun +0.1`<br/>`blight +0.15`<br/>`bleed +0.15`<br/>`debuff +0.15` | `stress recv +0.15` <br/>`blight res -0.1`                                                                                                                                                                                                                                                                   |  핏빛 저주 모든 단계 <br/> 워프스톤 중독 다른 단계 <br/> Darkwraith, 대양인 질병   |  19 ~ 31 rds   |
-| 워프스톤 중독 - 노출됨<br/>(WSA - Exposed)   |  `max hp +0.1`                                                                                        | `stress recv +0.15`<br/>`blight res -0.1`                                                                                                                                                                                                                               | 핏빛 저주 모든 단계 <br/> 워프스톤 중독 다른 단계 <br/> Darkwraith, 대양인 질병  | 21 ~ 39 rds<br/>vmt_mine이 아닐시 지속시간 200rds 증가    |
-| 워프스톤 중독 - 뒤얽힘<br/>(WSA - Enlaced)   |  `max hp +0.15`<br/>`spd +2`<br/>`dmg +0.1`                                                                                         | `stress recv +0.15`<br/>`blight res -0.1`                                                                                                                                                                                                                               | 핏빛 저주 모든 단계 <br/> 워프스톤 중독 다른 단계 <br/> Darkwraith, 대양인 질병  |  19 ~ 31 rds    |
+| 워프스톤 중독 - 발현 <br/> (WSA - Radiating) | `spd +1`<br/>`stun/blight chance +0.1`                                                                                      | `stress recv +0.15`<br/>`blight res -0.1`                                                                                                                                                                                                                                             |  핏빛 저주 모든 단계 <br/> 워프스톤 중독 다른 단계 <br/> Darkwraith, 대양인 질병  | 31 ~ 49 rds    |
+| 워프스톤 중독 - 뒤틀림<br/>(WSA - Warped)  | `spd +3`<br/>`stun +0.1`<br/>`blight +0.15`<br/>`bleed +0.15`<br/>`debuff +0.15` | `stress recv +0.15` <br/>`blight res -0.1`                                                                                                                                                                                                                                                                   |  핏빛 저주 모든 단계 <br/> 워프스톤 중독 다른 단계 <br/> Darkwraith, 대양인 질병   |  12 ~ 15 rds   |
+| 워프스톤 중독 - 노출됨<br/>(WSA - Exposed)   |                                                                                        | `stress recv +0.1`<br/>`blight res -0.1`                                                                                                                                                                                                                               | 핏빛 저주 모든 단계 <br/> 워프스톤 중독 다른 단계 <br/> Darkwraith, 대양인 질병  | 41 ~ 59 rds<br/>vmt_mine이 아닐시 지속시간 200rds 증가    |
+| 워프스톤 중독 - 뒤얽힘<br/>(WSA - Enlaced)   |  `spd +2`<br/>`dmg +0.15`                                                                                         | `stress recv +0.1`<br/>`blight res -0.1`                                                                                                                                                                                                                               | 핏빛 저주 모든 단계 <br/> 워프스톤 중독 다른 단계 <br/> Darkwraith, 대양인 질병  |  12 ~ 15 rds    |
 | 워프스톤 중독 - 오염됨<br/>(WSA - Corrupted)    |                                                                                               | `stress recv p +0.5`<br/>`resolve check p -0.2`<br/>`blight res -0.3`<br/>`max_hp p -0.2`<br/>`spd -4`                                                                                                                                                                              | 핏빛 저주 모든 단계 <br/> 워프스톤 중독 다른 단계 <br/> Darkwraith, 대양인 질병 |  indefinite    |
 | 워프스톤 중독 - 진정됨<br/>(WSA - Tended)   | `spd +1`                                                                                      | `stress recv +0.15` <br/>`blight res -0.1`                                                                                                                                                                              | 핏빛 저주 모든 단계 <br/> 워프스톤 중독 다른 단계 <br/> Darkwraith, 대양인 질병 |  indefinite    |
 
@@ -125,12 +123,10 @@
 | 난청증(Tended Deafness)                  |                                                                                               | `이동 및 기절 저항 -10%`<br/>`격려의 선율 및 위험 경보로 받는 스트레스 해소 수치 -20%` | `돌발성 난청에서 60라운드 경과`     |  sudden_deafness                                                                                                                                                                                                                               |      |
 | 가연성 화농 (Inflammable Pyrogenesis)          | `torch increase p +0.4`                                                                       | `dmg recv p +0.33`                                                                                                                                                                                                                                                                  | 1      |                                                                                                                                                                                                                                 |      |
 | 안구진탕증 (Dancing Eyes)                       |                                                                                               | `on attack: random target 20%`                                                                                                                                                                                                                                                                    | 1       |                                                                                                                                                                                                                                 |      |
-| 황열병 (Yellow Skull Fever)                       |                                                                                               | `max hp p -0.7`<br/>`heal received p -0.9`<br/>`blight resist -0.7`                                                                                                                                                                                                                                                                   | `역병사제 스킬`       |                                                                                                                                                                                                                                 |      |
+
 # Positive Quirks
 
 총 기반 확률 86.4
-
-Nemesis나 Mistwalker같이 기존에 '어떤 몬스터를 처치했을 때' 기벽을 얻을 수 있는 것으로 기획안이 잡혔던 경우, 대신에 '해당 몬스터를 타격할 때' 기벽을 얻을 수 있는 것으로 구현할 수 있습니다. 실험 결과, 처치시 기벽을 주는 것도 가능합니다.
 
 | id                    | positive                                                                                                                        | negative                  | chance | imcompatible                                            | misc |
 | :-------------------- | :------------------------------------------------------------------------------------------------------------------------------ | :------------------------ | :----- | :------------------------------------------------------ | :--- |
@@ -139,16 +135,16 @@ Nemesis나 Mistwalker같이 기존에 '어떤 몬스터를 처치했을 때' 기
 | 전장의 기수 (Standard-bearer)<br/>`전투 및 응급 상황에서 아군을 위로합니다.`      | `10% 확률로 자신을 제외한 원정대 스트레스 3 회복`<br/>`아군이 적의 공격을 회피할시 대상 10% 확률로 스트레스 5 회복`<br/>`아군이 적에게 공격을 명중시킬시 대상 10% 확률로 스트레스 5 회복`<br/>`함정 해제 실패시 50% 확률로 대상 스트레스 5 회복`                                                                                        |                           | 0.5      |                                                  |      |
 | 카나리아 (Yellow Canary)              | `party surprise -0.1`<br/>`scouting +0.07`                                                                                      |                           | 0.4    |                                                         | 고유기벽     | 
 | 청결함 (Cleanly)               | `blight res +0.1`<br/>`blight res +0.1 if has holy water`<br/>`disease res +0.1`                                                                                        |                           | 0.75      | uncleanly                                               |      |
-| 주술 파훼꾼 (Counterspell)          | `debuff res +0.2`                                                                                                               |                           | 0.5<br/>`스케이븐 토템에서 드랍`      | hexer                                                        | `500라운드 지속`<br/>`마을에 있을시 10라운드 진행`<br/>`500라운드 이후:`<br/>`저주술사(Hexer)로 변경`<br/>`진화형 기벽 - 색상 다르게`     |
+| 주술 파훼꾼 (Counterspell)          | `debuff res +0.2`                                                                                                               |                           | 0.5<br/>`스케이븐 토템에서 드랍`      | hexer                                                        | `300라운드 지속`<br/>`마을에 있을시 10라운드 진행`<br/>`300라운드 이후:`<br/>`저주술사(Hexer)로 변경`<br/>`진화형 기벽 - 색상 다르게`     |
 | 저주술사 (Hexer)          | `debuff res +0.2`<br/>`debuff chance +0.2`                                                                                                                |                           | `주술 파훼꾼에서 진행`      |  counterspell                                                       |      |
-| 여명의 인도자 (Dawnbringer)           | `torch inc p +0.3`                                                                                                              |                           | 0.5      | "nocturnal"<br/>"sensitive_to_light"<br/>"phengophobia"<br/>"daybreaker" | `500라운드 지속`<br/>`마을에 있을시 10라운드 진행`<br/>`500라운드 이후:`<br/>`새벽을 여는 자(Daybreaker)로 변경`<br/>`진화형 기벽 - 색상 다르게`     |
+| 여명의 인도자 (Dawnbringer)           | `torch inc p +0.3`                                                                                                              |                           | 0.5      | "nocturnal"<br/>"sensitive_to_light"<br/>"phengophobia"<br/>"daybreaker" | `300라운드 지속`<br/>`마을에 있을시 10라운드 진행`<br/>`300라운드 이후:`<br/>`새벽을 여는 자(Daybreaker)로 변경`<br/>`진화형 기벽 - 색상 다르게`     |
 | 새벽을 여는 자 (Daybreaker)           | `torch inc p +0.3` `stun chance +0.1 if torch above 76`                                                                                                              |                           | `여명의 인도자에서 진행`      | "nocturnal"<br/>"sensitive_to_light"<br/>"phengophobia"<br/>"dawnbringer" |      |
 | 처형자 (Executioner)           | `atk +0.07 vs hp below 0.5`<br/>`crit +0.07 vs hpbelow 0.5`                                                                       |                           | 0.75<br/>`일반병종 처치시 1% 확률로 획득`      |                                                         |      |
 | 쥐 혐오 (Hatred of Rat)         | `dmg p +0.15 vs rat`<br/>`stress res p -0.15 vs rat`                                                                            |                           | 0.75      | fear_of_rat                                             |      |
 | 뿔난 쥐의 은총 (Horn Rats Gift)        | `bleed res +0.2`<br/>`blight res +0.2`<br/>`disease res +0.3`                                                                   | `stress recv p +0.13`      | 0.5    |                                                         | 고유기벽    |
 | 선천성 얼간이 (Natural Born Idiot)            | `stun res +0.2`                                                                                                                 | `resolve xp bonus p -0.5` | 0.75      |                                              |  고유기벽    |
 | 행운을 타고난 자 (Luckwearer)            | `def +0.025`<br/>`crit +0.025`<br/>`scouting 0.025`                                                                                |                           | 0.75      | unluckwearer                                            |      |
-| 안개걸음 (Mistwalker)            | `턴 시작시, 15% 확률로 스스로에게 은신 (2rds)`                                                                                                                                |                           | 0<br/>`거터러너류 처치시 2% 확률`     |                                                         |      |
+| 안개걸음 (Mistwalker)            | `턴 시작시, 12% 확률로 스스로에게 은신 (3rds)`                                                                                                                                |                           | 0<br/>`거터러너류 처치시 2% 확률`     |                                                         |      |
 | 징벌자 (Nemesis)               | `dmg p +0.15 vs sz2`<br/>`atk +0.05 vs sz2`                                                                                     |                           | 0<br/>`랫오거류 타격시 1% 확률`    |                                                         |      |
 | 쥐 학살자 (Slayer of Rat)         | `atk +0.1 vs rat`<br/>`crit +0.05 vs rat`                                                                                       |                           | 0.75      | fear of rat                                             |      |
 | 의연함 (Determined)         | `death blow res +0.1`<br/>`prot +0.1 when marked`                                                                   |                           | 0.75       | weak_willed<br/>suicidal                                |      |
@@ -166,7 +162,7 @@ Nemesis나 Mistwalker같이 기존에 '어떤 몬스터를 처치했을 때' 기
 | 유약함 (Wimpy)            |                                                  | `stress heal p -0.2`                                                                                               | 0.75      |                                                       |      |
 | 황소 걸음 (Bull-Step)             | `move res +0.3`                                  | `spd -3 in corridor` `spd -1 in room`                                                                                                          | 0.75      | Strider                                         |      |
 | 깊은 상처 (Deep Scar)                |                                                  | `max hp p -0.1`<br/>`death blow res -0.1`<br/>`bleed cure received chance -0.2`<br/>`blight cure received chance -0.2`                                                                          | 0<br/>`거터러너에게 피격시 5% 확률`      |                                                       |      |
-| 쥐새끼 (Dirty Rat)                | `속도 +2`                                                 | `stress recv p +1 in camping`<br/>`food consumption p +1`<br/>`stress recv p +1 in hunger`<br/>`starving dmg +0.2 (percentage of MAX HP)`<br/>`3% 확률로 턴 시작시 아군 공격 (체력 20% 피해)`<br/>                                                                                                                 | 0<br/>`마을 이벤트 용병만`      | "slayer_of_rat"<br/>"hatred_of_rat"<br/>"fear_of_rat" |      |
+| 쥐새끼 (Dirty Rat)                | `속도 +2`<br/>`scout +0.15 in mine`                                                 | `food consumption p +1`<br/>`3% 확률로 턴 시작시 아군 공격 (체력 20% 피해)`                                                                                                                 | 0<br/>`마을 이벤트 용병만`      | "slayer_of_rat"<br/>"hatred_of_rat"<br/>"fear_of_rat" |      |
 | 쥐 공포증 (Fear of Rat)              |                                                  | `stress recv p +0.15 vs rat`<br/>`atk -0.1 vs rat`                                                                 | 0.75      | "hatred_of_rat"<br/>"slayer_of_rat"                   |      |
 | 이단자 (Heretic)                  |                                                  | `worship 골동품 30% 확률로 강제 상호작용`<br/>`강제 상호작용 후 전리품 훔침`                                                                                                                   | 0.75      | "faithful"<br/>"god_fearing"                          |      |
 | 순교자 (Martyr)              |                                                  |  `턴 시작시 7.5% 확률로 임의 영웅 가드`<br/>`턴 시작시 7.5% 확률로 자신에게 표식`                                                                                                                 | 0.75      |                                                       |      |                      
