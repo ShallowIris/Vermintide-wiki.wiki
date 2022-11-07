@@ -9,7 +9,7 @@
 
 # Warpstone Addiction
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/warpstone_addiction.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/warpstone_addiction.png]]
 
 감염되었을 경우, 노출됨(2단계)부터 시작
 
