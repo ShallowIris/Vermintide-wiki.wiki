@@ -4,7 +4,7 @@ Every trinket is limited to 3 per estate unless stated otherwise.
 
 ### 라날드의 주사위 (Ranald's Dice)
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/panels/icons_equip/trinket/inv_trinket%2Branalds_dice.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/inv_trinket%2Branalds_dice.png]]
 
 _Cannot be used with other dice trinkets_
 
@@ -17,7 +17,7 @@ _Cannot be used with other dice trinkets_
 
 ### 스케이븐 고서 (Skaven Tome)
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/panels/icons_equip/trinket/inv_trinket%2Bvermintide_tome.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/inv_trinket%2Bvermintide_tome.png]]
 
 > Resolve Exp +25%<br/>
 > Scouting Chance +8%<br/>
@@ -25,7 +25,7 @@ _Cannot be used with other dice trinkets_
 
 ### 생체 인터페이스 (Bio Interface)
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/panels/icons_equip/trinket/inv_trinket%2Bbio_interface.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/inv_trinket%2Bbio_interface.png]]
 
 > ACC +3<br/>
 > Debuff Chance +10%<br/>
@@ -38,7 +38,7 @@ _Cannot be used with other dice trinkets_
 
 **Limit: 2 per estate**
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/panels/icons_equip/trinket/inv_trinket%2Bsomeones_catnip.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/inv_trinket%2Bsomeones_catnip.png]]
 
 > Horror Received -33%<br/>
 > Stress Heal Received +25%<br/>
@@ -48,7 +48,7 @@ _Cannot be used with other dice trinkets_
 
 **Limit: 2 per estate**
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/panels/icons_equip/trinket/inv_trinket%2Brack_of_vial.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/inv_trinket%2Brack_of_vial.png]]
 
 > Blight Duration +33%<br/>
 > Blight Resist +30%<br/>
@@ -56,7 +56,7 @@ _Cannot be used with other dice trinkets_
 
 ### 발효된 청어 (Fermented Herring)
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/panels/icons_equip/trinket/inv_trinket%2Bfermented_herring.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/inv_trinket%2Bfermented_herring.png]]
 
 > Heal Received from Food +25%<br/>
 > Food Consumed -100%<br/>
@@ -64,7 +64,7 @@ _Cannot be used with other dice trinkets_
 
 ### 버그만의 술통 (Bugman’s Moonshine Keg)
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/panels/icons_equip/trinket/inv_trinket%2Bbugman_moonshine.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/inv_trinket%2Bbugman_moonshine.png]]
 
 > Stress Skill Amount in camp +30%<br/>
 > Stress Skill Amount +20%<br/>
@@ -76,7 +76,7 @@ _Cannot be used with other dice trinkets_
 
 ### 워프스톤 총알 상자 (Warpstone Bullet Box)
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/panels/icons_equip/trinket/inv_trinket%2Bwarp_bullet_box.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/inv_trinket%2Bwarp_bullet_box.png]]
 
 > Ranged DMG +20%<br/>
 > Ignore PROT: 25% (vs Size 1)<br/>
@@ -87,7 +87,7 @@ _Cannot be used with other dice trinkets_
 
 ### 간이 박피기 (Handy Flayer)
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/panels/icons_equip/trinket/inv_trinket%2Bhandy_flayer.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/inv_trinket%2Bhandy_flayer.png]]
 
 **Limit: 2 per estate**
 
@@ -95,7 +95,7 @@ _Cannot be used with other dice trinkets_
 
 ### 사격학교 안내서 (Firearms Training Textbook)
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/panels/icons_equip/trinket/inv_trinket%2Bgunschool_book.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/inv_trinket%2Bgunschool_book.png]]
 
 > Ranged DMG +20%<br/>
 > Ranged ACC +5<br/>
@@ -104,7 +104,7 @@ _Cannot be used with other dice trinkets_
 
 ### 쥐눈알 조준경 (Ratscope Sight)
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/panels/icons_equip/trinket/inv_trinket%2Bratscope_sight.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/inv_trinket%2Bratscope_sight.png]]
 
 **Limit: 2 per estate**
 
@@ -115,7 +115,7 @@ _Cannot be used with other dice trinkets_
 
 ### 고든의 족쇄 (Gordon’s Fetter)
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/panels/icons_equip/trinket/inv_trinket%2Bgordons_fetter.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/inv_trinket%2Bgordons_fetter.png]]
 
 **Limit: 2 per estate**
 
@@ -133,7 +133,7 @@ _Cannot be used with other dice trinkets_
 
 ### 깨져버린 펜던트 (Broken Pendant)
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/panels/icons_equip/trinket/inv_trinket%2Bbroken_blue_pendant.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/inv_trinket%2Bbroken_blue_pendant.png]]
 
 > Stun Chance vs Rat +25%<br/>
 > Torch Burn Rate -20%<br/>
@@ -150,7 +150,7 @@ _Cannot be used with other dice trinkets_
 
 ### 샬리아의 인장 (Seal of Shallya)
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/panels/icons_equip/trinket/inv_trinket%2Bseal_of_shallya.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/inv_trinket%2Bseal_of_shallya.png]]
 
 > Heal Skill +20%<br/>
 > On Friendly Skill: Self HP Heal 2<br/>
@@ -167,7 +167,7 @@ _Cannot be used with other dice trinkets_
 
 ### 스케이븐 윤활유 (Skaven Grease)
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/panels/icons_equip/trinket/inv_trinket%2Bskaven_grease.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/inv_trinket%2Bskaven_grease.png]]
 
 > Stun Chance +60%<br/>
 > If Target is Stunned: Self: Stun Chance -60% (2 rds)<br/>
@@ -180,7 +180,7 @@ _Cannot be used with other dice trinkets_
 
 ### 워록 마스터의 걸작품 (Warlock Master’s Piece)
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/panels/icons_equip/trinket/inv_trinket%2Bwarlock_masterpiece.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/inv_trinket%2Bwarlock_masterpiece.png]]
 
 > DMG Received from Blight and Bleed -50%<br/>
 > Blight and Bleed Cure Received Chance -100%<br/>
@@ -193,7 +193,7 @@ _Cannot be used with other dice trinkets_
 
 ### 워프스톤 코담배 (Warpstone Snuff)
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/panels/icons_equip/trinket/inv_trinket%2Bwarpstone_snuff.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/inv_trinket%2Bwarpstone_snuff.png]]
 
 > Slowed Evolution of Warpstone Addiction<br/>
 > Warped, Enlaced: 1000 more rounds<br/>
@@ -204,7 +204,7 @@ _Cannot be used with other dice trinkets_
 
 ### 카나리아의 원통형 상자 (Canary’s Cylindrical Box)
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/panels/icons_equip/trinket/inv_trinket%2Bcanary_cylinder_box.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/inv_trinket%2Bcanary_cylinder_box.png]]
 
 > Party Surprised Chance -10%<br/>
 > Scouting Chance +10%<br/>
@@ -213,7 +213,7 @@ _Cannot be used with other dice trinkets_
 
 ### 둠휠 모형 (Miniature Doomwheel)
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/panels/icons_equip/trinket/inv_trinket%2Bmini_doomwheel.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/inv_trinket%2Bmini_doomwheel.png]]
 
 > CRIT Received Chance: -20%<br/>
 > PROT +10%<br/>
@@ -225,7 +225,7 @@ _Cannot be used with other dice trinkets_
 
 ### 스케이븐 주사위 (Skaven Dice)
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/panels/icons_equip/trinket/inv_trinket%2Bskaven_dice.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/inv_trinket%2Bskaven_dice.png]]
 
 > On Hit: (on only one target)<br/>
 > 1) 1/6 Chance to Self Heal 5<br/>
@@ -244,7 +244,7 @@ _Cannot be used with other dice trinkets_
 
 ### 워프스톤 반지 (Warpstone Ring)
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/panels/icons_equip/trinket/inv_trinket%2Bwarpstone_ring.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/inv_trinket%2Bwarpstone_ring.png]]
 
 > Permanent Blight, 1 DMG per round<br/>
 > DMG +20%<br/>
@@ -256,7 +256,7 @@ _Cannot be used with other dice trinkets_
 
 ### 한이 서린 스케치북 (Sketchbook of Hatred)
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/panels/icons_equip/trinket/inv_trinket%2Bartists_sketchbook.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/inv_trinket%2Bartists_sketchbook.png]]
 
 > ACC -5<br/>
 > On Hit: If Target is Rat or Beast, Mark Target (only one target)<br/>
@@ -283,7 +283,7 @@ _Cannot be used with other dice trinkets_
 
 ### 지배의 채찍 (Whip of Domination)
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/panels/icons_equip/trinket/inv_trinket%2Bwhip_of_domination.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/inv_trinket%2Bwhip_of_domination.png]]
 
 > DMG vs Bleeding +25%<br/>
 > Bleed Chance +30%, Bleed Duration +33%<br/>
@@ -292,7 +292,7 @@ _Cannot be used with other dice trinkets_
 
 ### 생물 살해자 (Creature Killer)
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/panels/icons_equip/trinket/inv_trinket%2Bcreature_killer.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/inv_trinket%2Bcreature_killer.png]]
 
 > Ignore Guard<br/>
 > Move Chance +40%<br/>
@@ -315,7 +315,7 @@ _Cannot be used with other dice trinkets_
 
 ### 거터러너의 두개골 (Gutter Runner’s Skull)
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/panels/icons_equip/trinket/inv_trinket%2Bgutterrunner_skull.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/inv_trinket%2Bgutterrunner_skull.png]]
 
 > SPD +2<br/>
 > DMG +20% if Stealthed<br/>
@@ -325,7 +325,7 @@ _Cannot be used with other dice trinkets_
 
 ### 희생자들의 전리품 (Victims’ Trophy)
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/panels/icons_equip/trinket/inv_trinket%2Bgutterrunner_victim.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/inv_trinket%2Bgutterrunner_victim.png]]
 
 > ACC +7<br/>
 > On Kill: Stress -5<br/>
@@ -340,7 +340,7 @@ _Cannot be used with other dice trinkets_
 
 ### 랫오거 이빨 목걸이 (Rat Ogre Teeth Necklace)
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/panels/icons_equip/trinket/inv_trinket%2Bratogre_teeth.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/inv_trinket%2Bratogre_teeth.png]]
 
 > Vs Size 2: DMG +20%, ACC +7, CRIT +5%<br/>
 > Stress -20% If One or More ‘Ratogre’ Monsters Exist<br/>
@@ -352,7 +352,7 @@ _Cannot be used with other dice trinkets_
 
 ### 선견자의 주술 목걸이 (Seer’s Ritual Necklace)
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/panels/icons_equip/trinket/inv_trinket%2Bboss_grey_seer.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/inv_trinket%2Bboss_grey_seer.png]]
 
 > DMG Received -20%<br/>
 > Debuff Chance +50%<br/>
@@ -360,7 +360,7 @@ _Cannot be used with other dice trinkets_
 
 ### 스톰핀드의 찌그러진 투구 (Stormfiend’s Crushed Helm)
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/panels/icons_equip/trinket/inv_trinket%2Bboss_stormfiend.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/inv_trinket%2Bboss_stormfiend.png]]
 
 > PROT +30%<br/>
 > Stun Resistance +50%<br/>
@@ -368,7 +368,7 @@ _Cannot be used with other dice trinkets_
 
 ### 소형 워프스톤 배터리 (Portable Warpstone Battery)
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/panels/icons_equip/trinket/inv_trinket%2Bboss_doomwheel.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/inv_trinket%2Bboss_doomwheel.png]]
 
 > Virtue Chance +25%<br/>
 > If Virtued: All Resistance -15% (Stun, Bleed, Blight, Move, Disease, Debuff)<br/>
@@ -377,7 +377,7 @@ _Cannot be used with other dice trinkets_
 
 ### 사악한 역병의 철퇴 (Mace of Insidious Plague)
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/panels/icons_equip/trinket/inv_trinket%2Bboss_hellpit.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/inv_trinket%2Bboss_hellpit.png]]
 
 > On Death Door Enter via Getting Hit: 33% Chance to Heal Max HP 15%<br/>
 > On Hit While on Death Door: 33% Chance to Heal Max HP 15%<br/>
@@ -386,7 +386,7 @@ _Cannot be used with other dice trinkets_
 
 ### 흐느끼는 검 (Weeping Blade)
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/panels/icons_equip/trinket/inv_trinket%2Bboss_deathmaster.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/inv_trinket%2Bboss_deathmaster.png]]
 
 > CRIT +100% if target HP below 40%<br/>
 > Deathblow Resist -13%
@@ -395,7 +395,7 @@ _Cannot be used with other dice trinkets_
 
 ### 금서 (Grimoire)
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/panels/icons_equip/trinket/inv_trinket%2Bvermintide_grimoire.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/inv_trinket%2Bvermintide_grimoire.png]]
 
 > Max HP -33%<br/>
 > CRIT +13%<br/>
