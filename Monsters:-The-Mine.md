@@ -81,13 +81,6 @@ Used by: Clanrat, Slave Rat, Stormvermin
 
 </details>
 
-**Internal Code & Files**: [Files](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/tree/dev/0_2_0_Skaven%20Mod%20Alpha/monsters/vmt_barricade),
-[Audio](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/audio/vermintide.campaign.guid_overrides.json#L64-L67),
-[Effect](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/effects/vermintide.effects.darkest#L176-L183),
-[AI](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/raid/ai/vermintide.monster_brains.json#L5-L15)
-
-**Comments & Change Log**: https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomment-950008468
-
 ## Clan Rat Halberdier
 
 [[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/clanrat_halberdier.png]]
@@ -133,14 +126,6 @@ Used by: Clanrat, Slave Rat, Stormvermin
 ---
 
 </details>
-
-**Internal Code & Files**: [Files](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/tree/dev/0_2_0_Skaven%20Mod%20Alpha/monsters/clanrat_halberdier),
-[Audio](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/audio/vermintide.campaign.guid_overrides.json#L33-L50),
-[Effect](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/effects/vermintide.effects.darkest#L92-L113),
-[AI](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/raid/ai/vermintide.monster_brains.json#L6-L24)
-
-**Comments & Change Log**: https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomment-823553691
-
 
 ## Clan Rat Maceman
 
@@ -196,13 +181,6 @@ Used by: Clanrat, Slave Rat, Stormvermin
 
 </details>
 
-**Internal Code & Files**: [Files](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/tree/dev/0_2_0_Skaven%20Mod%20Alpha/monsters/clanrat_maceman),
-[Audio](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/audio/vermintide.campaign.guid_overrides.json#L52-L69),
-[Effect](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/effects/vermintide.effects.darkest#L118-L139),
-[AI](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/raid/ai/vermintide.monster_brains.json#L26-L103)
-
-**Comments & Change Log**: https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomment-823553824
-
 ## Clan Rat Warrior
 
 [[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/clanrat_warrior.png]]
@@ -256,13 +234,6 @@ Used by: Clanrat, Slave Rat, Stormvermin
 ---
 
 </details>
-
-**Internal Code & Files**: [Files](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/tree/dev/0_2_0_Skaven%20Mod%20Alpha/monsters/clanrat_warrior),
-[Audio](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/audio/vermintide.campaign.guid_overrides.json#L71-L90),
-[Effect](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/effects/vermintide.effects.darkest#L144-L170),
-[AI](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/raid/ai/vermintide.monster_brains.json#L104-L143)
-
-**Comments & Change Log**: https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomment-823553926
 
 ## Deathmaster
 
@@ -364,13 +335,6 @@ DM_weeping_blade cannot be used more than once per round.
 ***Beyond Time***: Upon action, heroes will get 10 HP healed, while being stressed out by 10 because the time is flowing in reverse. Deathmaster and his clones will get 20 HP healed upon action.
 
 </details>
-
-**Internal Code & Files**: [Files](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/tree/dev/0_2_0_Skaven%20Mod%20Alpha/monsters/deathmaster),
-[Audio](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/audio/vermintide.campaign.guid_overrides.json#L149-L186),
-[Effect](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/effects/vermintide.effects.darkest#L237-L272),
-[AI](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/raid/ai/vermintide.monster_brains.json#L139-L234)
-
-**Comments & Change Log**: https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomment-945326902
 
 ---
 
@@ -561,13 +525,6 @@ DM_weeping_blade cannot be used more than once per round.
 
 </details>
 
-**Internal Code & Files**: [Files](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/tree/dev/0_2_0_Skaven%20Mod%20Alpha/monsters/doomwheel),
-[Audio](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/audio/vermintide.campaign.guid_overrides.json#L113-L478),
-[Effect](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/effects/vermintide.effects.darkest#L191-L277),
-[AI](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/raid/ai/vermintide.monster_brains.json#L179-L481)
-
-**Comments & Change Log**: https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomment-827087619
-
 ### Doomwheel Torchrat
 
 [[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/doomwheel_torchrat.png]]
@@ -603,13 +560,6 @@ DM_weeping_blade cannot be used more than once per round.
 ---
 
 </details>
-
-**Internal Code & Files**: [Files](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/tree/dev/0_2_0_Skaven%20Mod%20Alpha/monsters/doomwheel_torchrat),
-[Audio](),
-[Effect](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/effects/vermintide.effects.darkest#L282),
-[AI](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/raid/ai/vermintide.monster_brains.json#L482-L492)
-
-**Comments & Change Log**: 
 
 ## Globadier
 
@@ -662,13 +612,6 @@ DM_weeping_blade cannot be used more than once per round.
 ---
 
 </details>
-
-**Internal Code & Files**: [Files](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/tree/dev/0_2_0_Skaven%20Mod%20Alpha/monsters/globadier),
-[Audio](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/audio/vermintide.campaign.guid_overrides.json#L480-L493),
-[Effect](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/effects/vermintide.effects.darkest#L287-L318),
-[AI](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/raid/ai/vermintide.monster_brains.json#L494-L506)
-
-**Comments & Change Log**: https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomment-823554950
 
 ## Grey Seer
 
@@ -810,13 +753,6 @@ DM_weeping_blade cannot be used more than once per round.
 
 </details>
 
-**Internal Code & Files**: [Files](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/tree/dev/0_2_0_Skaven%20Mod%20Alpha/monsters/grey_seer),
-[Audio](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/audio/vermintide.campaign.guid_overrides.json#L495-L519),
-[Effect](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/effects/vermintide.effects.darkest#L323-L358),
-[AI](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/raid/ai/vermintide.monster_brains.json#L508-L639)
-
-**Comments & Change Log**: https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomment-823555052
-
 ### Rat Ogre Bonebreaker
 
 [[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/rat_ogre_bonebreaker.png]]
@@ -875,13 +811,6 @@ DM_weeping_blade cannot be used more than once per round.
 
 </details>
 
-**Internal Code & Files**: [Files](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/tree/dev/0_2_0_Skaven%20Mod%20Alpha/monsters/rat_ogre_bonebreaker),
-[Audio](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/audio/vermintide.campaign.guid_overrides.json#L579-L594),
-[Effect](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/effects/vermintide.effects.darkest#L455-L477),
-[AI](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/raid/ai/vermintide.monster_brains.json#L811-L831)
-
-**Comments & Change Log**: https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomment-823555873
-
 ### Council Guard
 
 [[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/council_guard.png]]
@@ -921,13 +850,6 @@ DM_weeping_blade cannot be used more than once per round.
 ---
 
 </details>
-
-**Internal Code & Files**: [Files](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/tree/dev/0_2_0_Skaven%20Mod%20Alpha/monsters/council_guard),
-[Audio](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/audio/vermintide.campaign.guid_overrides.json#L92-L101),
-[Effect](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/effects/vermintide.effects.darkest#L175-L176),
-[AI](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/raid/ai/vermintide.monster_brains.json#L145-L155)
-
-**Comments & Change Log**: https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomment-827087619
 
 ### Council Guard Captain
 
@@ -972,13 +894,6 @@ DM_weeping_blade cannot be used more than once per round.
 ---
 
 </details>
-
-**Internal Code & Files**: [Files](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/tree/dev/0_2_0_Skaven%20Mod%20Alpha/monsters/council_guard_captain),
-[Audio](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/audio/vermintide.campaign.guid_overrides.json#L103-L111),
-[Effect](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/effects/vermintide.effects.darkest#L181-L186),
-[AI](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/raid/ai/vermintide.monster_brains.json#L157-L177)
-
-**Comments & Change Log**: https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomment-827087619
 
 ## Gutter Runner
 
@@ -1042,15 +957,6 @@ DM_weeping_blade cannot be used more than once per round.
 
 ***Stress Target Preference***: into_the_shadows has 4 base chance to target the most stressed hero.
 </details>
-
-**Internal Code & Files**: 
-
-[Files](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/tree/dev/0_2_0_Skaven%20Mod%20Alpha/monsters/gutter_runner),
-[Audio](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/audio/vermintide.campaign.guid_overrides.json#L521-L528),
-[Effect](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/effects/vermintide.effects.darkest#L358-L383),
-[AI](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/raid/ai/vermintide.monster_brains.json#L641-L663)
-
-**Comments & Change Log**: https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomment-823555134
 
 ---
 
@@ -1119,13 +1025,6 @@ rib - 10 DMG to Hellpit Abom
 
 </details>
 
-**Internal Code & Files**: [Files](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/tree/dev/0_2_0_Skaven%20Mod%20Alpha/monsters/hell_pit_abomination),
-[Audio](),
-[Effect](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/effects/vermintide.effects.darkest#L425-L481),
-[AI](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/raid/ai/vermintide.monster_brains.json#L665-L694)
-
-**Comments & Change Log**: https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomment-858588892
-
 ### Hell Pit Heart
 
 [[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/hell_pit_heart.png]]
@@ -1168,13 +1067,6 @@ rib - 10 DMG to Hellpit Abom
 
 </details>
 
-**Internal Code & Files**: [Files](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/tree/dev/0_2_0_Skaven%20Mod%20Alpha/monsters/hell_pit_heart),
-[Audio](),
-[Effect](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/effects/vermintide.effects.darkest#L487-L489),
-[AI](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/raid/ai/vermintide.monster_brains.json#L696-L706)
-
-**Comments & Change Log**: https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomment-858588892
-
 ### Hell Pit Liver
 
 [[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/hell_pit_liver.png]]
@@ -1213,13 +1105,6 @@ rib - 10 DMG to Hellpit Abom
 
 </details>
 
-**Internal Code & Files**: [Files](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/tree/dev/0_2_0_Skaven%20Mod%20Alpha/monsters/hell_pit_liver),
-[Audio](),
-[Effect](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/effects/vermintide.effects.darkest#L491),
-[AI](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/raid/ai/vermintide.monster_brains.json#L708-L720)
-
-**Comments & Change Log**: https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomment-858588892
-
 ### Hell Pit Rib
 
 [[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/hell_pit_rib.png]]
@@ -1257,13 +1142,6 @@ rib - 10 DMG to Hellpit Abom
 ---
 
 </details>
-
-**Internal Code & Files**: [Files](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/tree/dev/0_2_0_Skaven%20Mod%20Alpha/monsters/hell_pit_rib),
-[Audio](),
-[Effect](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/effects/vermintide.effects.darkest#L493),
-[AI](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/raid/ai/vermintide.monster_brains.json#L722-L732)
-
-**Comments & Change Log**: https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomment-858588892
 
 ---
 
@@ -1326,13 +1204,6 @@ c
 
 </details>
 
-**Internal Code & Files**: [Files](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/tree/dev/0_2_0_Skaven%20Mod%20Alpha/monsters/rat_ogre_rage),
-[Audio](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/audio/vermintide.campaign.guid_overrides.json#L596-L609),
-[Effect](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/effects/vermintide.effects.darkest#L482-L493),
-[AI](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/raid/ai/vermintide.monster_brains.json#L833-L852)
-
-**Comments & Change Log**: https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomment-823555805
-
 ## Rat Ogre Sly
 
 [[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/rat_ogre_sly.png]]
@@ -1381,13 +1252,6 @@ c
 ---
 
 </details>
-
-**Internal Code & Files**: [Files](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/tree/dev/0_2_0_Skaven%20Mod%20Alpha/monsters/rat_ogre_sly),
-[Audio](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/audio/vermintide.campaign.guid_overrides.json#L611-L620),
-[Effect](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/effects/vermintide.effects.darkest#L498-L514),
-[AI](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/raid/ai/vermintide.monster_brains.json#L854-L871)
-
-**Comments & Change Log**: https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomment-823555742
 
 ## Ratling Gunner
 
@@ -1444,13 +1308,6 @@ c
 ---
 
 </details>
-
-**Internal Code & Files**: [Files](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/tree/dev/0_2_0_Skaven%20Mod%20Alpha/monsters/ratling_gunner),
-[Audio](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/audio/vermintide.campaign.guid_overrides.json#L622-L633),
-[Effect](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/effects/vermintide.effects.darkest#L519-L531),
-[AI](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/raid/ai/vermintide.monster_brains.json#L873-L891)
-
-**Comments & Change Log**: https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomment-823556215
 
 ## Sack Rat
 
@@ -1516,13 +1373,6 @@ c
 
 </details>
 
-**Internal Code & Files**: [Files](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/tree/dev/0_2_0_Skaven%20Mod%20Alpha/monsters/sack_rat),
-[!Audio](),
-[Effect](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/effects/vermintide.effects.darkest#L536-L545),
-[AI](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/raid/ai/vermintide.monster_brains.json#L893-L905)
-
-**Comments & Change Log**: https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomment-823556529
-
 ## Slave Rat Halberdier
 
 [[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/slave_rat_halberdier.png]]
@@ -1565,13 +1415,6 @@ c
 
 </details>
 
-**Internal Code & Files**: [Files](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/tree/dev/0_2_0_Skaven%20Mod%20Alpha/monsters/slave_rat_halberdier),
-[Audio](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/audio/vermintide.campaign.guid_overrides.json#L635-L652),
-[Effect](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/effects/vermintide.effects.darkest#L550-L565),
-[AI](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/raid/ai/vermintide.monster_brains.json#L907-L927)
-
-**Comments & Change Log**: https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomment-823556676
-
 ## Slave Rat Swordsman
 
 [[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/slave_rat_swordsman.png]]
@@ -1613,18 +1456,6 @@ c
 ---
 
 </details>
-
-**Internal Code & Files**
-
-[Files](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/tree/dev/0_2_0_Skaven%20Mod%20Alpha/monsters/slave_rat_swordsman),
-[Audio](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/audio/vermintide.campaign.guid_overrides.json#L654-L671),
-[Effect](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/effects/vermintide.effects.darkest#L570-L585),
-[AI](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/raid/ai/vermintide.monster_brains.json#L928-L948)
-
-**Comments & Change Log**
-
-https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomment-823556676
-
 
 ## Stormfiend
 
@@ -1734,13 +1565,6 @@ https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomm
 
 </details>
 
-**Internal Code & Files**: [Files](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/tree/dev/0_2_0_Skaven%20Mod%20Alpha/monsters/stormfiend_stalactite),
-[Audio](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/audio/vermintide.campaign.guid_overrides.json#L673-L688),
-[Effect](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/effects/vermintide.effects.darkest#L590-L631),
-[AI](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/raid/ai/vermintide.monster_brains.json#L950-L997)
-
-**Comments & Change Log**: https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomment-823557266
-
 ### Stormfiend Stalactite
 
 [[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/stormfiend_stalactite.png]]
@@ -1816,22 +1640,6 @@ https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomm
 
 </details>
 
-**STABLE**
-
-> **Internal Code & Files**: [Files](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/tree/dev/0_2_0_Skaven%20Mod%20Alpha/monsters/stormfiend_stalactite),
-> [Audio](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/audio/vermintide.campaign.guid_overrides.json#L690-L695),
-> [Effect](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/effects/vermintide.effects.darkest#L636-L643),
-> [AI](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/raid/ai/vermintide.monster_brains.json#L999-L1020)
-
-**UNSTABLE**
-
-> **Internal Code & Files**: [Files](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/tree/dev/0_2_0_Skaven%20Mod%20Alpha/monsters/stormfiend_stalactite_u),
-> [Audio](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/tree/dev/0_2_0_Skaven%20Mod%20Alpha/monsters/stormfiend_stalactite_u),
-> [Effect](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/effects/vermintide.effects.darkest#L648-L651),
-> [AI](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/raid/ai/vermintide.monster_brains.json#L1022-L1031)
-
-**Comments & Change Log**: https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomment-823554175
-
 ## Stormvermin Halberdier
 
 [[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/stormvermin_halberdier.png]]
@@ -1877,13 +1685,6 @@ https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomm
 ---
 
 </details>
-
-**Internal Code & Files**: [Files](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/tree/dev/0_2_0_Skaven%20Mod%20Alpha/monsters/stormvermin_halberdier),
-[Audio](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/audio/vermintide.campaign.guid_overrides.json#L702-L723),
-[Effect](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/effects/vermintide.effects.darkest#L656-L670),
-[AI](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/raid/ai/vermintide.monster_brains.json#L1033-L1055)
-
-**Comments & Change Log**: https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomment-823557447
 
 ## Stormvermin Warrior
 
@@ -1936,13 +1737,6 @@ https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomm
 ---
 
 </details>
-
-**Internal Code & Files**: [Files](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/tree/dev/0_2_0_Skaven%20Mod%20Alpha/monsters/stormvermin_warrior),
-[Audio](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/audio/vermintide.campaign.guid_overrides.json#L725-L744),
-[Effect](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/effects/vermintide.effects.darkest#L675-L694),
-[AI](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/raid/ai/vermintide.monster_brains.json#L1056-L1094)
-
-**Comments & Change Log**: https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomment-823557548
 
 ## Unclean Hybrid
 
@@ -2058,13 +1852,6 @@ https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomm
 
 </details>
 
-**Internal Code & Files**: [Files](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/tree/dev/0_2_0_Skaven%20Mod%20Alpha/monsters/unclean_hybrid),
-[Audio](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/audio/vermintide.campaign.guid_overrides.json#L746-L761),
-[Effect](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/effects/vermintide.effects.darkest#L699-L726),
-[AI](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/raid/ai/vermintide.monster_brains.json#L1096-L1137)
-
-**Comments & Change Log**: https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomment-823557687
-
 ### Wolf Rat Mutated
 
 [[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/wolf_rat_mutated.png]]
@@ -2108,13 +1895,6 @@ https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomm
 
 </details>
 
-**Internal Code & Files**: [Files](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/tree/dev/0_2_0_Skaven%20Mod%20Alpha/monsters/wolf_rat_mutated),
-[Audio](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/audio/vermintide.campaign.guid_overrides.json#L815-L822),
-[Effect](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/effects/vermintide.effects.darkest#L779-L785),
-[AI](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/raid/ai/vermintide.monster_brains.json#L1208-L1219)
-
-**Comments & Change Log**: https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomment-823556405
-
 ### Unclean Showcage
 
 [[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/unclean_showcage_empty.png]]
@@ -2145,18 +1925,6 @@ https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomm
 
 ---
 </details>
-
-**EMPTY**
-> **Internal Code & Files**: [Files](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/tree/dev/0_2_0_Skaven%20Mod%20Alpha/monsters/unclean_showcage_empty),
-> [Audio](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/audio/vermintide.campaign.guid_overrides.json#L767-L770),
-> [Effect](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/effects/vermintide.effects.darkest#L731),
-> [AI](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/raid/ai/vermintide.monster_brains.json#L3)
-
-**FULL**
-> **Internal Code & Files**: [Files](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/tree/dev/0_2_0_Skaven%20Mod%20Alpha/monsters/unclean_showcage_full),
-> [Audio](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/audio/vermintide.campaign.guid_overrides.json#L772-L774),
-> [Effect](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/effects/vermintide.effects.darkest#L731),
-> [AI](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/raid/ai/vermintide.monster_brains.json#L3)
 
 ## Warlock Engineer
 
@@ -2219,13 +1987,6 @@ https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomm
 ---
 </details>
 
-**Internal Code & Files**: [Files](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/tree/dev/0_2_0_Skaven%20Mod%20Alpha/monsters/warlock_engineer),
-[Audio](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/audio/vermintide.campaign.guid_overrides.json#L776-L789),
-[Effect](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/effects/vermintide.effects.darkest#L736-L751),
-[AI](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/raid/ai/vermintide.monster_brains.json#L1140-L1160)
-
-**Comments & Change Log**: https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomment-823557895
-
 ## Warpfire Thrower
 
 [[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/warpfire_thrower.png]]
@@ -2284,13 +2045,6 @@ https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomm
 
 </details>
 
-**Internal Code & Files**:[Files](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/tree/dev/0_2_0_Skaven%20Mod%20Alpha/monsters/warpfire_thrower),
-[Audio](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/audio/vermintide.campaign.guid_overrides.json#L791-L804),
-[Effect](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/effects/vermintide.effects.darkest#L756-L764),
-[AI](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/raid/ai/vermintide.monster_brains.json#L1162-L1193)
-
-**Comments & Change Log**: https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomment-823554766
-
 ## Wolf Rat
 
 [[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/wolf_rat.png]]
@@ -2332,10 +2086,3 @@ https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomm
 > | "wr_claw" | 1       |
 
 </details>
-
-**Internal Code & Files**: [Files](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/tree/dev/0_2_0_Skaven%20Mod%20Alpha/monsters/wolf_rat),
-[Audio](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/audio/vermintide.campaign.guid_overrides.json#L806-L813),
-[Effect](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/effects/vermintide.effects.darkest#L769-L774),
-[AI](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/raid/ai/vermintide.monster_brains.json#L1195-L1206)
-
-**Comments & Change Log**: https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomment-823556305
