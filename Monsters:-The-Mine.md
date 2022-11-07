@@ -39,9 +39,9 @@ Long fight(hp under 70%) make certain monsters to enter frenzy and binge on what
 > |      |      | apprentice | veteran  |  champion  |                           |
 > | :--- | :--- | :---------- | :-------- | :---------- | :------------------------ |
 > | size | heal | dot heal    | dot heal  | dot heal    | buffs                     |
-> | 1    | 30%  | 2\*3rds     | 3\*3rds   | 4\*3rds     | spd +3, DMG +20%, ACC +10 | 
-> | 2    | 45%  | 3\*3rds     | 4\*3rds   | 5\*3rds     | spd +4, DMG +25%, ACC +15 | 
-> | 3    | 60%  | 4\*3rds     | 5\*3rds   | 6\*3rds     | spd +5, DMG +30%, ACC +20 | 
+> | 1    | 30%  | 2\*3rds     | 3\*3rds   | 4\*3rds     | spd +3, DMG +20%, ACC +10, Stun res +50% | 
+> | 2    | 45%  | 3\*3rds     | 4\*3rds   | 5\*3rds     | spd +4, DMG +25%, ACC +15, Stun res +50% | 
+> | 3    | 60%  | 4\*3rds     | 5\*3rds   | 6\*3rds     | spd +5, DMG +30%, ACC +20, Stun res +50% | 
 
 Used by: Clanrat, Slave Rat, Stormvermin
 
@@ -55,11 +55,10 @@ Used by: Clanrat, Slave Rat, Stormvermin
 
 > |            | hp  | def    | prot | spd | stun_res | poison_res | bleed_res | debuff_res | move_res |
 > | :--------- | :-- | :----- | :--- | :-- | :------- | :--------- | :-------- | :--------- | :------- |
-> | veteran    | 58  | -      | 0    | 0   | 500%     | 60%        | 500%      | 500%       | 500%     |
-> | champion   | 78  | -      | 0    | 0   | 500%     | 80%        | 500%      | 500%       | 500%     |
+> | veteran    | 25  | -      | 0    | 0   | 500%     | 60%        | 500%      | 500%       | 500%     |
+> | champion   | 35  | -      | 0    | 0   | 500%     | 80%        | 500%      | 500%       | 500%     |
 
-> SPAWN: guard certain monsters, reflects 30% of DMG taken
-> hp_reaction: if HP 50% or below, it cannot guard monsters anymore.
+> SPAWN: guard certain monsters, riposte with bleed 2/3 * 3 rds (130/150% base) on an attacking hero
 
 </details>
 
@@ -76,7 +75,7 @@ Used by: Clanrat, Slave Rat, Stormvermin
 
 <details><summary>AI & ATTRIBUTES</summary>
 
-***Reinforcements!***: At the start of round 7, will call reinforcements and disappear.
+***Reinforcements!***: At the start of round 5, if there are 2 or less monsters, will call reinforcements and disappear.
 
 ---
 
@@ -99,9 +98,9 @@ Used by: Clanrat, Slave Rat, Stormvermin
 
 > |            | hp  | def    | prot | spd | stun_res | poison_res | bleed_res | debuff_res | move_res |
 > | :--------- | :-- | :----- | :--- | :-- | :------- | :--------- | :-------- | :--------- | :------- |
-> | apprentice | 10  | 7.50%  | 0    | 5   | 25%      | 10%        | 10%       | 10%        | 10%      |
-> | veteran    | 15  | 16.25% | 0    | 6   | 45%      | 30%        | 30%       | 30%        | 30%      |
-> | champion   | 21  | 30.00% | 0    | 7   | 65%      | 50%        | 50%       | 50%        | 50%      |
+> | apprentice | 10  | 7.50%  | 0    | 5   | 25%      | 25%        | 25%       | 10%        | 10%      |
+> | veteran    | 15  | 16.25% | 0    | 6   | 45%      | 45%        | 45%       | 30%        | 30%      |
+> | champion   | 21  | 30.00% | 0    | 7   | 65%      | 65%        | 65%       | 50%        | 50%      |
 
 </details>
 
@@ -153,9 +152,9 @@ Used by: Clanrat, Slave Rat, Stormvermin
 
 > |            | hp  | def    | prot | spd | stun_res | poison_res | bleed_res | debuff_res | move_res |
 > | :--------- | :-- | :----- | :--- | :-- | :------- | :--------- | :-------- | :--------- | :------- |
-> | apprentice | 12  | 7.50%  | 0    | 4   | 25%      | 10%        | 10%       | 10%        | 10%      |
-> | veteran    | 17  | 16.25% | 0    | 5   | 45%      | 30%        | 30%       | 30%        | 30%      |
-> | champion   | 25  | 30.00% | 0    | 6   | 65%      | 50%        | 50%       | 50%        | 50%      |
+> | apprentice | 12  | 7.50%  | 0    | 4   | 25%      | 25%        | 25%       | 10%        | 10%      |
+> | veteran    | 17  | 16.25% | 0    | 5   | 45%      | 45%        | 45%       | 30%        | 30%      |
+> | champion   | 25  | 30.00% | 0    | 6   | 65%      | 65%        | 65%       | 50%        | 50%      |
 
 </details>
 
@@ -214,9 +213,9 @@ Used by: Clanrat, Slave Rat, Stormvermin
 
 > |            | hp  | def    | prot | spd | stun_res | poison_res | bleed_res | debuff_res | move_res |
 > | :--------- | :-- | :----- | :--- | :-- | :------- | :--------- | :-------- | :--------- | :------- |
-> | apprentice | 18  | 0%     | 0.1  | 0   | 25%      | 10%        | 10%       | 10%        | 10%      |
-> | veteran    | 27  | 8.75%  | 0.2  | 1   | 45%      | 30%        | 30%       | 30%        | 30%      |
-> | champion   | 36  | 22.50% | 0.2  | 2   | 65%      | 50%        | 50%       | 50%        | 50%      |
+> | apprentice | 15  | 0%     | 0.1  | 0   | 25%      | 25%        | 25%       | 10%        | 10%      |
+> | veteran    | 22  | 8.75%  | 0.2  | 1   | 45%      | 45%        | 45%       | 30%        | 30%      |
+> | champion   | 31  | 22.50% | 0.2  | 2   | 65%      | 65%        | 65%       | 50%        | 50%      |
 
 </details>
 
@@ -271,26 +270,18 @@ Used by: Clanrat, Slave Rat, Stormvermin
 
 <details><summary>STAT</summary>
 
->**TYPE**: RAT, HUSK, ELDRITCH
->**SPAWN**: -50% DMG RECEIVED
+>**TYPE**: RAT
 
-**PHASE 1**
 > |         | hp  | def | prot | spd | stun_res | poison_res | bleed_res | debuff_res | move_res |
 > | :------ | :-- | :-- | :--- | :-- | :------- | :--------- | :-------- | :--------- | :------- |
-> | darkest | 135 | 63% | 0%   | -13 | 500%     | 70%        | 70%       | 70%        | 70%      |
+> | darkest | 140 | 30% | 0%   | 10  | 65%      | 70%        | 70%       | 40%        | 70%      |
 
->**SPAWN**: Restoration 5, until the phase changes
-
-**PHASE 2**
+** CLONE **
 > |         | hp  | def | prot | spd | stun_res | poison_res | bleed_res | debuff_res | move_res |
 > | :------ | :-- | :-- | :--- | :-- | :------- | :--------- | :-------- | :--------- | :------- |
-> | darkest | 135 | 63% | 0%   | 5   | 500%     | 70%        | 70%       | 70%        | 70%      |
+> | darkest | 140 | 30% | 0%   | 10  | 65%      | 70%        | 70%       | 40%        | 70%      |
 
-**PAHSE 3**
-> |         | hp  | def | prot | spd | stun_res | poison_res | bleed_res | debuff_res | move_res |
-> | :------ | :-- | :-- | :--- | :-- | :------- | :--------- | :-------- | :--------- | :------- |
-> | darkest | 135 | 23% | 0%   | 13  | 70%      | 70%        | 70%       | 70%        | 70%      |
-
+> On death: Deals 15 damage to companions, and buffs them for +100% DMG on DM_running_death, +20% DMG on DM_weeping_blade
 
 </details>
 
@@ -299,94 +290,78 @@ Used by: Clanrat, Slave Rat, Stormvermin
 **PHASE 1**
 > | .id                     | .type    | .atk    | .dmg | .crit | .launch | .target | .effect                                | .misc                                                            |
 > | :---------------------- | :------- | :------ | :--- | :---- | :------ | :------ | :--------------------------------------| :--------------------------------------------------------------- |
-> | "DM_reinforcement"      |          |         |      |       | 4321    |         | "DM Summon Reinforcements"             |                                                                  |
-> | "DM_reveal"             |          |         |      |       | 4321    |         | "To DM E"                              |                                                                  |
-> | "DM_execute"            | "melee"  | INF     | 5    | 13%   | 4321    | 1234    | "DM WB Bleed"<br/>"DM WB Blight"       | .ignore_protection true .ignore_stealth true .ignore_guard true  |
+> | "DM_summon"             |          |         |      |       | 4321    |         | "DM Summon Clone"                      |                                                                  | 
 
-`DM_reinforcement: Summons 2 Stormvermins, Limit: 1 for Warrior, 2 for Halberdier`
-
-`DM_execute: 150% * 7 * 1 rd Blight and Bleed`
+`DM Summon Clone: Summon 3 Deathmaster Clones, and shuffle them (like shell game)
 
 **PHASE 2**
 
 > | .id                 | .type    | .atk    | .dmg | .crit | .launch | .target | .effect                                                                                 | .misc                                                            |
 > | :------------------ | :------- | :------ | :--- | :---- | :------ | :------ | :-------------------------------------------------------------------------------------- | :--------------------------------------------------------------- |
-> | "DM_conceal"        |          |         |      |       | 4321    |         | "dm_heal_over_time"                                                                     |                                                                  |
-> | "DM_running_death"  | "melee"  | 117.5%  | 2    | 13%   | 4321    | ~1234   | "DM RD Shuffle Party"                                                                   | .ignore_protection true .ignore_stealth true                     |
-> | "DM_weeping_blade"  | "melee"  | INF     | 5    | 6.5%   | 4321    | 1234    | "DM WB Bleed"<br/>"DM WB Blight"                                                        | .ignore_protection true .ignore_stealth true .ignore_guard true  |
-> | "DM_deathsigil"     | "ranged" | INF     |      | 0%    | 4321    | 1234    | "DM DS Mark"<br/>"DM DS Stress"<br/>"DM DS Summon Stormvermin"  | .ignore_stealth true .ignore_guard true                          |
-> | "DM_execute"        | "melee"  | INF     | 5    | 6.5%   | 4321    | 1234    | "DM WB Bleed"<br/>"DM WB Blight"                                                        | .ignore_protection true .ignore_stealth true .ignore_guard true  |
-> | "DM_anotherplan"    |          |         |      |       | 4321    |         | "To DM G"                                                                               |                                                                  |
+> | "DM_running_death"  | "melee"  | 160%    | 2    | 10%   | 4321    | ~1234   | "DM RD Bleed"<br/>"Clear Guard Target"                                                                   | Forward 3, .ignore_stealth true |
+> | "DM_weeping_blade"  | "melee"  | 160%    | 11-19 | -    | 4321    | 1234    | "DM WB Buff DmgVsMarked"<br/>"DM WB Blight"                                                       | .ignore_stealth true  |
+> | "DM_deathsigil"     | "ranged" | INF     |       |      | 4321    | 1234    | "DM DS Stress"<br/>"DM DS Mark" | .ignore_stealth true .ignore_guard true   |
+> | "DM_inversion"      | "teleport" | INF   |       |      | 4321    | 1234    | "To DM E" | .ignore_guard true .ignore_stealth true |
 
-`DM_running_death: 100% chance to shuffle party`
+`DM_running_death: 130% * 2 * 3rds of Bleed`
 
-`DM_deathsigil: Summons 1 Stormvermin, Limit: 1 for Warrior, 1 for Halberdier, Stress +10
+`DM_weeping_blade: 140% * 3 * 3 rds of Blight`
 
-`DM_execute, DM_weeping_blade: 150% * 7 * 1 rd Blight and Bleed`
+`DM_deathsigil: Stress +20, Mark for 1 round`
+
+`DM_inversion: Opens the portal, proceeds to the next phase`
 
 **PHASE 3**
 
-> | .id                       | .type    | .atk   | .dmg  | .crit | .launch | .target | .effect               | .misc                                        |
-> | :------------------------ | :------- | :----- | :---- | :---- | :------ | :------ | :-------------------- | :------------------------------------------- |
-> | "DM_scurryaway"           |          |        |       |       | 4321    |         | "DM SA Buff Def Perf" |                                              |
-> | "DM_running_death"        | "melee"  | 117.5% | 13    | 13%   | 4321    | ~1234   | "DM RD Shuffle Party" | .ignore_protection true .ignore_stealth true |
-> | "DM_runaway"              |          |        |       |       | 4321    |         | "kill_self_queued"    |                                              |
+> | .id                 | .type    | .atk    | .dmg | .crit | .launch | .target | .effect                                                                                 | .misc                                                            |
+> | :------------------ | :------- | :------ | :--- | :---- | :------ | :------ | :-------------------------------------------------------------------------------------- | :--------------------------------------------------------------- |
+> | "DM_running_death"  | "melee"  | 160%    | 2    | 10%   | 4321    | ~1234   | "DM RD Bleed"<br/>"Clear Guard Target"                                                                   | Forward 3, .ignore_stealth true |
+> | "DM_weeping_blade"  | "melee"  | 160%    | 11-19 | -    | 4321    | 1234    | "DM WB Buff DmgVsMarked"<br/>"DM WB Blight"                                                       | .ignore_stealth true  |
+> | "DM_deathsigil"     | "ranged" | INF     |       |      | 4321    | 1234    | "DM DS Stress"<br/>"DM DS Mark" | .ignore_stealth true .ignore_guard true     |
 
-`DM_scurryaway: `dodge +100 until combat end`
+`DM_running_death: 130% * 2 * 3rds of Bleed`
 
-`DM_running_death: 100% chance to shuffle party`
+`DM_weeping_blade: 140% * 3 * 3 rds of Blight`
+
+`DM_deathsigil: Stress +20, Mark for 1 round`
 
 </details>
 
 <details><summary>AI & ATTRIBUTES</summary>
 
-***Death from Above***: Most of Deathmaster's attacks ignore stealth, guard, and PROT.
-
-***Executioner***: Deathmaster will go for those who are on the verge of death, dealing the killing blow.
+***Death from Above***: Deathmaster's attacks ignore stealth.
 
 **Phase 1**
 
 > | .id                  | .chance |
 > | :------------------- | :------ |
-> | "DM_reinforcement"   | 1       |
-> | "DM_execute"         | 65535   |
-> | "DM_reveal"          | INF     |
-
-***Attack from Shadows***: Deathmaster will only become targetable if torch level is below or 25. DM_conceal and DM_reveal has a shared cooldown of 2 initiatives.
-
-***Lamb to the Slaughter***: If one or more heroes are at death's door, Deathmaster will go for the kill instead of summoning Stormvermins from the portal.
+> | "DM_Summon"          | 1       |
 
 **Phase 2**
 
-> | .id                | .chance  |
-> | :----------------- | :------  |
-> | "DM_execute"       | INF      |
-> | "DM_conceal"       | 67108863 |
-> | "DM_running_death" | 1        |
-> | "DM_weeping_blade" | 1        |
-> | "DM_deathsigil"    | 1        |
+> | .id                | .chance  | cond                 |
+> | :----------------- | :------  | :------------------  |
+> | "DM_running_death" | 2        |                      |
+> | "DM_weeping_blade" | 7        |                      |
+> | "DM_deathsigil"    | 1        | INF, if first action of the round |
 
-***Lamb to the Slaughter***: If one or more heroes are at death's door, Deathmaster will go for the kill instead of using any other skills.
+***Lamb to the Slaughter***: Deathmaster and his clones will use their most devastating skill, Weeping Blade, against marked heroes. Before using it, they will try to set the target with their own Sigil.
 
-***Shadow Fade***: If the torch is too bright (26 or above), Deathmaster will return back to the shadows. DM_conceal and DM_reveal has a shared cooldown of 2 initiatives.
+***Mr. Rager***: If only Deathmaster is left, he will go for the jugular and will not use Deathmaster's Sigil.
 
-***Spot the weak link***: If one or more heroes are guarded, Deathmaster will try to break the guard by marking low HP heroes with his own sigil. 
-
-DM_running_death, DM_weeping_blade, and DM_deathsigil cannot be used more than once in a round, and the order in which skills are used will vary from round to round.
-
-***Dishonour before Death***: If his HP drops below 33%, Deathmaster will try to save his life and run away. His dodge, and stun resist will be greatly decreased.
+DM_weeping_blade cannot be used more than once per round.
 
 **Phase 3**
 
-> | .id                  | .chance |
-> | :------------------- | :------ |
-> | "DM_scurryaway"      | 1677215 |
-> | "DM_runningdeath"    | 1       |
-> | "DM_runaway"         | INF     |
+> | .id                | .chance  | cond                  |
+> | :----------------- | :------  | :-------------------  |
+> | "DM_running_death" | 2        |                       |
+> | "DM_weeping_blade" | 7        |                       |
+> | "DM_deathsigil"    | 1        | 8 if no heroes marked |
 
-***One Last Bite***: Deathmaster will increase his dodge as his first action in Phase 3. DM_running_death as second, and DM_runaway as third.
+***Mr. Rager***: If only Deathmaster is left, he will go for the jugular and use only Weeping Blade.
 
-> He will use DM_runaway if three or more rounds have passed after using DM_anotherplan.
+***Beyond Time***: Upon action, heroes will get 10 HP healed, while being stressed out by 10 because the time is flowing in reverse. Deathmaster and his clones will get 20 HP healed upon action.
 
 </details>
 
@@ -410,23 +385,23 @@ DM_running_death, DM_weeping_blade, and DM_deathsigil cannot be used more than o
 **standard**
 > |            | hp  | def    | prot | spd | stun_res | poison_res | bleed_res | debuff_res | move_res |
 > | :--------- | :-- | :----- | :--- | :-- | :------- | :--------- | :-------- | :--------- | :------- |
-> | apprentice | 95  | 0%     | 20%  | 4   | 70%      | 40%        | 200%      | 100%       | 90%      |
-> | veteran    | 143 | 8.75%  | 20%  | 5   | 90%      | 60%        | 220%      | 120%       | 110%     |
-> | champion   | 195 | 22.50% | 30%  | 6   | 110%     | 80%        | 240%      | 140%       | 130%     |
+> | apprentice | 95  | 0%     | 20%  | 4   | 70%      | 40%        | 200%      | 40%        | 90%      |
+> | veteran    | 143 | 8.75%  | 20%  | 5   | 90%      | 60%        | 220%      | 60%        | 110%     |
+> | champion   | 175 | 22.50% | 30%  | 6   | 110%     | 80%        | 240%      | 80%        | 130%     |
 
 **overheat**
 > |            | hp  | def    | prot | spd | stun_res | poison_res | bleed_res | debuff_res | move_res |
 > | :--------- | :-- | :----- | :--- | :-- | :------- | :--------- | :-------- | :--------- | :------- |
 > | apprentice | 95  | 0%     | 20%  | 4   | 40%      | 40%        | 200%      | 20%        | 70%      |
 > | veteran    | 143 | 8.75%  | 20%  | 5   | 60%      | 60%        | 220%      | 40%        | 90%      |
-> | champion   | 195 | 22.50% | 30%  | 6   | 80%      | 80%        | 240%      | 60%        | 110%     |
+> | champion   | 175 | 22.50% | 30%  | 6   | 80%      | 80%        | 240%      | 60%        | 110%     |
 
 **relax**
 > |            | hp  | def    | prot | spd | stun_res | poison_res | bleed_res | debuff_res | move_res |
 > | :--------- | :-- | :----- | :--- | :-- | :------- | :--------- | :-------- | :--------- | :------- |
-> | apprentice | 95  | 0%     | 20%  | 4   | 100%     | 40%        | 200%      | 100%       | 50%      |
-> | veteran    | 143 | 8.75%  | 20%  | 5   | 120%     | 60%        | 220%      | 120%       | 70%      |
-> | champion   | 195 | 22.50% | 30%  | 6   | 140%     | 80%        | 240%      | 140%       | 90%      |
+> | apprentice | 95  | 0%     | 20%  | 4   | 100%     | 40%        | 200%      | 40%        | 50%      |
+> | veteran    | 143 | 8.75%  | 20%  | 5   | 120%     | 60%        | 220%      | 60%        | 70%      |
+> | champion   | 175 | 22.50% | 30%  | 6   | 140%     | 80%        | 240%      | 80%        | 90%      |
 
 </details>
 
@@ -603,9 +578,9 @@ DM_running_death, DM_weeping_blade, and DM_deathsigil cannot be used more than o
 
 > |            | hp  | def    | prot | spd | stun_res | poison_res | bleed_res | debuff_res | move_res |
 > | :--------- | :-- | :----- | :--- | :-- | :------- | :--------- | :-------- | :--------- | :------- |
-> | apprentice | 8   | 0%     | 0%   | 4   | 50%      | 50%        | 50%       | 50%        | 50%      |
-> | veteran    | 12  | 8.75%  | 0%   | 5   | 70%      | 70%        | 70%       | 70%        | 70%      |
-> | champion   | 16  | 22.5%  | 0%   | 6   | 90%      | 90%        | 90%       | 90%        | 90%      |
+> | apprentice | 8   | 0%     | 0%   | 4   | 50%      | 50%        | 50%       | 50%        | 20%      |
+> | veteran    | 12  | 8.75%  | 0%   | 5   | 70%      | 70%        | 70%       | 70%        | 40%      |
+> | champion   | 16  | 22.5%  | 0%   | 6   | 90%      | 90%        | 90%       | 90%        | 60%      |
 
 </details>
 
@@ -666,9 +641,9 @@ DM_running_death, DM_weeping_blade, and DM_deathsigil cannot be used more than o
 > | "spread_rot_n_decay" | "ranged" | 98.75% | 3 3  | 0%    | 4321    | ~1234   | "GD RnD Blight 3"<br/>"GD RnD Blight PerfGrp 3"<br/>"GD RnD WSA Infection"                                           |       |
 > | "spread_rot_n_decay" | "ranged" | 112.5% | 5 5  | 0%    | 4321    | ~1234   | "GD RnD Blight 5"<br/>"GD RnD Blight PerfGrp 5"<br/>"GD RnD WSA Infection"                                           |       |
 
-` Globes to Behind: Blight - 100/120/140% * 2/3/4 * 3rds, Buff - dmg +50% * vs Mark, Stress - 2/4/5, Disease - 20% * warp_stone_addiction_exposed, Pull - 80/100/120% * 2`
+` Globes to Behind: Blight - 100/120/140% * 2/3/4 * 3rds, Buff - dmg +50% * vs Mark, Stress - 5, Disease - 20% * warp_stone_addiction_exposed, Pull - 80/100/120% * 2`
 
-` Globes to Front: Blight - 100/120/140% * 2/3/4 * 3rds, Buff - dmg +50% * vs Mark, Stress - 2/4/5, Disease - 20% * warp_stone_addiction_exposed`
+` Globes to Front: Blight - 100/120/140% * 2/3/4 * 3rds, Buff - dmg +50% * vs Mark, Stress - 5, Disease - 20% * warp_stone_addiction_exposed`
 
 ` Spread Rot N Decay: Blight - 100/120/140% * 2/3/4 * 3rds, Blight performer group - 150%/170%/190% * 4/5/6 * 3rds, Disease - 20%  * warp_stone_addiction_exposed`
 
@@ -750,7 +725,7 @@ DM_running_death, DM_weeping_blade, and DM_deathsigil cannot be used more than o
 
 `Face the one: Health damage - 100 pts * type poison, Stress - 500 pts, Kill - performer group other, Kill - type corpse, Steal Buff - performer * type item`
 
-`Skitter Leap: Stealth - performer group * 1 rds, Buff - spd +5 * def +20% * 3 rds`
+`Skitter Leap: Stealth - performer group * 1 rds, Buff - def +10% * 3 rds`
 
 `Warp Lightning: Unstealth, Stun - 150% * 1 rds`
 
@@ -929,7 +904,7 @@ DM_running_death, DM_weeping_blade, and DM_deathsigil cannot be used more than o
 > | "rend_off"      | "melee" | 92.5%  | 4 8  | 7%    | 1       | 12      | "CG Buff" "CG Push" | .move 1 0 |
 > | "sturdy_cleave" | "melee" | 102.5% | 8 16 | 12%   | 4       | 34      | "CG Buff"           | .move 0 1 |
 
-`Buff: atk +10% / crit +1% / dmg +20% * combat end`
+`Buff: atk +10% / dmg +20% * combat end`
 
 `Push: 140% * 1`
 
@@ -978,7 +953,7 @@ DM_running_death, DM_weeping_blade, and DM_deathsigil cannot be used more than o
 
 `Bleed: 140% * 4 * 3rds`
 
-`Buff(sneaky chop, sneaky swipe): atk 10% / crit 1% / dmg 20% * combat end`
+`Buff(sneaky chop, sneaky swipe): atk 10% / dmg 20% * combat end`
 
 `Buff(verminous guard): prot 25% * 2rds`
 
@@ -1015,9 +990,9 @@ DM_running_death, DM_weeping_blade, and DM_deathsigil cannot be used more than o
 
 > |         | hp  | def    | prot | spd | stun_res | poison_res | bleed_res | debuff_res | move_res |
 > | :------ | :-- | :----- | :--- | :-- | :------- | :--------- | :-------- | :--------- | :------- |
-> | apprentice | 12  | 15%  | 0%   | 10   | 50%      | 50%        | 50%       | 30%        | 30%     |
-> | veteran  | 18  | 23.75%  | 0%   | 11   | 70%      | 70%        | 70%       | 50%        | 50%     |
-> | champion | 25 | 37.5% | 0%   | 12   | 90%      | 90%        | 90%       | 70%        | 70%     |
+> | apprentice | 10  | 15%  | 0%   | 8   | 50%      | 50%        | 50%       | 30%        | 30%     |
+> | veteran  | 15  | 23.75%  | 0%   | 9   | 70%      | 70%        | 70%       | 50%        | 50%     |
+> | champion | 21 | 37.5% | 0%   | 10   | 90%      | 90%        | 90%       | 70%        | 70%     |
 
 `SPAWN: Stealth for 2 rds, if difficulty above or Veteran. +100 ACC if Stealthed`
 
@@ -1067,15 +1042,6 @@ DM_running_death, DM_weeping_blade, and DM_deathsigil cannot be used more than o
 
 ***Stress Target Preference***: into_the_shadows has 4 base chance to target the most stressed hero.
 </details>
-
-**Internal Code & Files**: [Files](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/tree/dev/0_2_0_Skaven%20Mod%20Alpha/monsters/council_guard_captain),
-[Audio](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/audio/vermintide.campaign.guid_overrides.json#L103-L111),
-[Effect](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/effects/vermintide.effects.darkest#L181-L186),
-[AI](https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/raid/ai/vermintide.monster_brains.json#L157-L177)
-
-**Comments & Change Log**: https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomment-827087619
-
----
 
 **Internal Code & Files**: 
 
@@ -1322,20 +1288,20 @@ rib - 10 DMG to Hellpit Abom
 > | :-------------- | :------ | :----- | :---- | :---- | :------ | :------ | :------------------------------------------------------------ | :------------------- |
 > | "battlecry"     |         | INF    |       |       | 4321    | ~1234   | "ROR BTC Debuff DmgRecv"<br/>"ROR BTC Debuff DmgRecv PerfGrp" | .ignore_stealth true |
 > | "battlecry"     |         | INF    |       |       | 4321    | ~1234   | "ROR BTC Debuff DmgRecv"<br/>"ROR BTC Debuff DmgRecv PerfGrp" | .ignore_stealth true |
-> | "cowered_blow"  | "melee" | 88.75% | 6 10  | 4%    | 43      | 1       | "ROR BLO Push 3"<br/>"ROR BLO Bleed 3"                        | .move 0 2            |
-> | "cowered_blow"  | "melee" | 102.5% | 7 15  | 5%    | 43      | 1       | "ROR BLO Push 5"<br/>"ROR BLO Bleed 5"                        | .move 0 2            |
-> | "powerful_blow" | "melee" | 88.75% | 8 15  | 11%   | 43      | 1       | "ROR BLO Push 3"<br/>"ROR BLO Bleed 3"                        | .move 0 2            |
-> | "powerful_blow" | "melee" | 102.5% | 11 20 | 12%   | 43      | 1       | "ROR BLO Push 5"<br/>"ROR BLO Bleed 5"                        | .move 0 2            |
-> | "ttaapp"        | "melee" | 98.75% | 3 7   | 6%    | 1       | 12      | "ROR TMP Stun 3"<br/>"ROR TMP Bleed 3"                        |                      |
-> | "ttaapp"        | "melee" | 112.5% | 6 11  | 7%    | 1       | 12      | "ROR TMP Stun 5"<br/>"ROR TMP Bleed 5"                        |                      |
-> | "tthhuummpp"    | "melee" | 98.75% | 5 11  | 16%   | 1       | 12      | "ROR TMP Stun 3"<br/>"ROR TMP Bleed 3"                        |                      |
-> | "tthhuummpp"    | "melee" | 112.5% | 8 16  | 17%   | 1       | 12      | "ROR TMP Stun 5"<br/>"ROR TMP Bleed 5"                        |                      |
-
+> | "cowered_blow"  | "melee" | 98.75% | 6 10  | 4%    | 43      | 1       | "ROR Armor Piercing 30p"<br/>"ROR BLO Push 3"<br/>"ROR BLO Bleed 3"                        | .move 0 2            |
+> | "cowered_blow"  | "melee" | 112.5% | 7 15  | 5%    | 43      | 1       | "ROR Armor Piercing 30p"<br/>"ROR BLO Push 5"<br/>"ROR BLO Bleed 5"                        | .move 0 2            |
+> | "powerful_blow" | "melee" | 98.75% | 8 15  | 11%   | 43      | 1       | "ROR Armor Piercing 30p"<br/>"ROR BLO Push 3"<br/>"ROR BLO Bleed 3"                        | .move 0 2            |
+> | "powerful_blow" | "melee" | 112.5% | 11 20 | 12%   | 43      | 1       | "ROR Armor Piercing 30p"<br/>"ROR BLO Push 5"<br/>"ROR BLO Bleed 5"                        | .move 0 2            |
+> | "ttaapp"        | "melee" | 98.75% | 4 9   | 6%    | 1       | 12      | "ROR Armor Piercing 30p"<br/>"ROR TMP Stun 3"                              
+> | "ttaapp"        | "melee" | 112.5% | 8 15  | 7%    | 1       | 12      | "ROR Armor Piercing 30p"<br/>"ROR TMP Stun 5"                              |                      |
+> | "tthhuummpp"    | "melee" | 98.75% | 6 14  | 16%   | 1       | 12      | "ROR Armor Piercing 30p"<br/>"ROR TMP Stun 3"                              |                      |
+> | "tthhuummpp"    | "melee" | 112.5% | 12 24 | 17%   | 1       | 12      | "ROR Armor Piercing 30p"<br/>"ROR TMP Stun 5"                              |                      |
+c
 `battle cry: Debuff - 200% * damage received percent 10% * combat end * not removable * on miss true, Debuff - performer group * 200% * damage received percent 10% * combat end * not removable * on miss true`
 
-`powerful blow/cowered blow: Push - 120/140% * 3, Bleed - 120/140% * 2/3 * 3rds`
+`powerful blow/cowered blow: Push - 120/140% * 3, Bleed - 120/140% * 2/3 * 3rds, Ignores 30% of PROT`
 
-`tthhuummpp/ttaapp: Stun - 120/140% * 1, Bleed - 120/140% * 2/3 * 3rds`
+`tthhuummpp/ttaapp: Stun - 120/140% * 1, Ignores 30% of PROT`
 
 </details>
 
@@ -1344,9 +1310,9 @@ rib - 10 DMG to Hellpit Abom
 > | .id             | .chance | cond                 |
 > | :-------------- | :------ | :------------------- |
 > | "powerful_blow" | 1       |                      |
-> | "cowered_blow"  | 1       | in bleeding/poisoned |
+> | "cowered_blow"  | 1       | if below 40% HP      |
 > | "tthhuummpp"    | 1       |                      |
-> | "ttaapp"        | 1       | in bleeding/poisoned |
+> | "ttaapp"        | 1       | if below 40% HP      |
 
 ***Battle Cry***: At first round, if not stunned then this unit uses battle cry which both heroes and monsters get more damage. If stunned, nothing happens.
 
@@ -1443,37 +1409,37 @@ rib - 10 DMG to Hellpit Abom
 
 > | .id                | .type    | .atk   | .dmg | .crit | .launch | .target | .effect                                         			| .misc                  |
 > | :----------------- | :------- | :----- | :--- | :---- | :------ | :------ | :-------------------------------------------------------- 	| :--------------------- |
-> | "focusing_fire"    | "ranged" | 82.5%  | 3 7  | 12%   | 43      | 123     | "RG FCF Buff DmgVsMarked"                       			| .can_be_riposted false |
-> | "focusing_fire"    | "ranged" | 88.75% | 4 9  | 16%   | 43      | 123     | "RG FCF Buff DmgVsMarked"                       			| .can_be_riposted false |
-> | "focusing_fire"    | "ranged" | 102.5% | 7 13 | 17%   | 43      | 123     | "RG FCF Buff DmgVsMarked"                       			| .can_be_riposted false |
-> | "shoot_that_thing" | "ranged" | 92.5%  | 2 4  | 6%    | 21      | 1234    | "RG Buff Spd Perf 1"<br/>"RG Mark"<br/>"RG WSA Infection" 	| .can_be_riposted false |
-> | "shoot_that_thing" | "ranged" | 98.75% | 3 5  | 11%   | 21      | 1234    | "RG Buff Spd Perf 3"<br/>"RG Mark"<br/>"RG WSA Infection" 	| .can_be_riposted false |
-> | "shoot_that_thing" | "ranged" | 112.5% | 4 8  | 12%   | 21      | 1234    | "RG Buff Spd Perf 5"<br/>"RG Mark"<br/>"RG WSA Infection" 	| .can_be_riposted false |
-> | "shoot_this_thing" | "ranged" | 92.5%  | 2 4  | 6%    | 43      | 12      | "RG Buff Spd Perf 1"<br/>"RG Mark"<br/>"RG WSA Infection" 	| .can_be_riposted false |
-> | "shoot_this_thing" | "ranged" | 98.75% | 3 5  | 11%   | 43      | 12      | "RG Buff Spd Perf 3"<br/>"RG Mark"<br/>"RG WSA Infection" 	| .can_be_riposted false |
-> | "shoot_this_thing" | "ranged" | 112.5% | 4 8  | 12%   | 43      | 12      | "RG Buff Spd Perf 5"<br/>"RG Mark"<br/>"RG WSA Infection" 	| .can_be_riposted false |
-> | "suppression_fire" | "ranged" | 92.5%  | 2 2  | -10%  | 43      | ~12     | "RG SPR Stress 1"<br/>"RG SPR Debuff AccCrit 1" 			| .can_be_riposted false |
-> | "suppression_fire" | "ranged" | 98.75% | 3 3  | -8%   | 43      | ~12     | "RG SPR Stress 3"<br/>"RG SPR Debuff AccCrit 3" 			| .can_be_riposted false |
-> | "suppression_fire" | "ranged" | 112.5% | 5 5  | -6%   | 43      | ~12     | "RG SPR Stress 5"<br/>"RG SPR Debuff AccCrit 5" 			| .can_be_riposted false |
+> | "focusing_fire"    | "ranged" | 82.5%  | 3 7  | 12%   | 43      | 123     | "RG FCF Buff DmgVsMarked"                       			| |
+> | "focusing_fire"    | "ranged" | 88.75% | 4 9  | 16%   | 43      | 123     | "RG FCF Buff DmgVsMarked"                       			| |
+> | "focusing_fire"    | "ranged" | 102.5% | 7 13 | 17%   | 43      | 123     | "RG FCF Buff DmgVsMarked"                       			| |
+> | "shoot_that_thing" | "ranged" | 92.5%  | 2 4  | 6%    | 21      | 1234    | "RG Buff Spd Perf 1"<br/>"RG Mark"<br/>"RG WSA Infection" 	|  |
+> | "shoot_that_thing" | "ranged" | 98.75% | 3 5  | 11%   | 21      | 1234    | "RG Buff Spd Perf 3"<br/>"RG Mark"<br/>"RG WSA Infection" 	|  |
+> | "shoot_that_thing" | "ranged" | 112.5% | 4 8  | 12%   | 21      | 1234    | "RG Buff Spd Perf 5"<br/>"RG Mark"<br/>"RG WSA Infection" 	|  |
+> | "shoot_this_thing" | "ranged" | 92.5%  | 2 4  | 6%    | 43      | 12      | "RG Buff Spd Perf 1"<br/>"RG Mark"<br/>"RG WSA Infection" 	|  |
+> | "shoot_this_thing" | "ranged" | 98.75% | 3 5  | 11%   | 43      | 12      | "RG Buff Spd Perf 3"<br/>"RG Mark"<br/>"RG WSA Infection" 	|  |
+> | "shoot_this_thing" | "ranged" | 112.5% | 4 8  | 12%   | 43      | 12      | "RG Buff Spd Perf 5"<br/>"RG Mark"<br/>"RG WSA Infection" 	|  |
+> | "suppression_fire" | "ranged" | 92.5%  | 2 2  | -10%  | 43      | ~12     | "RG SPR Stress 1"<br/>"RG SPR Debuff AccCrit 1" 			|  |
+> | "suppression_fire" | "ranged" | 98.75% | 3 3  | -8%   | 43      | ~12     | "RG SPR Stress 3"<br/>"RG SPR Debuff AccCrit 3" 			|  |
+> | "suppression_fire" | "ranged" | 112.5% | 5 5  | -6%   | 43      | ~12     | "RG SPR Stress 5"<br/>"RG SPR Debuff AccCrit 5" 			|  |
 
 `Focusing Fire: Buff - tagged * dmg +100% `
 
 `Shoot That/This Thing: Buff - performer * spd +3/4/5 * 2rds * on_miss true, Mark - 3rds, Disease - 20%  * warp_stone_addiction_exposed`
 
-`Suppression Fire - Stress -2/3/5, Debuff - 100/120/140% * crit -8/12/15 * atk -8/12/15 * 2rds`
+`Suppression Fire - Stress 5, Debuff - 100/120/140% * crit -8/12/15 * atk -8/12/15 * 2rds`
 
 </details>
 
 <details><summary>AI & ATTRIBUTES</summary>
 
-> | .id                | .chance |
-> | :----------------- | :------ |
-> | "focusing_fire"    | 1       |
-> | "shoot_that_thing" | 4       |
-> | "shoot_this_thing" | 4       |
-> | "suppression_fire" | 1       |
+> | .id                | .chance | cond                                |
+> | :----------------- | :------ | :---------------------------------- |
+> | "focusing_fire"    | 80000   | at least one marked hero exists     |
+> | "shoot_that_thing" | 1       | no more than two marked hero exists |
+> | "shoot_this_thing" | 1       | no more than two marked hero exists |
+> | "suppression_fire" | 20000   | at least one marked hero exists     |
 
-***Fire Control System, FCS***: If there exist marked hero, base chances of focusing fire and suppression fire will increase by 50, chance for targeting marked heroes will increase by 100 for focusing fire. Also, shoot this/that thing target chance decrease by 1 to marked heroes.
+***Fire Control System, FCS***: If there exists at least one marked hero, Ratling Gunner will use Focusing Fire and Suppression Fire with 8:2 ratio (Of course, he cannot use Focusing Fire in the front row, so he will only use Suppression Fire in that case). A chance to target marked heroes will increase by 100 for focusing fire. Also, shoot this/that thing target chances decrease by 1 against marked heroes.
 
 ---
 
@@ -1616,9 +1582,9 @@ rib - 10 DMG to Hellpit Abom
 
 > |            | hp  | def    | prot | spd | stun_res | poison_res | bleed_res | debuff_res | move_res |
 > | :--------- | :-- | :----- | :--- | :-- | :------- | :--------- | :-------- | :--------- | :------- |
-> | apprentice | 15  | 0%     | 0%   | 2   | 10%      | 10%        | 10%       | 10%        | 10%      |
-> | veteran    | 23  | 8.75%  | 0%   | 3   | 30%      | 30%        | 30%       | 30%        | 30%      |
-> | champion   | 30  | 22.50% | 0%   | 4   | 50%      | 50%        | 50%       | 50%        | 50%      |
+> | apprentice | 10  | 0%     | 0%   | 2   | 10%      | 10%        | 10%       | 10%        | 10%      |
+> | veteran    | 15  | 8.75%  | 0%   | 3   | 30%      | 30%        | 30%       | 30%        | 30%      |
+> | champion   | 21  | 22.50% | 0%   | 4   | 50%      | 50%        | 50%       | 50%        | 50%      |
 
 </details>
 
@@ -1626,9 +1592,9 @@ rib - 10 DMG to Hellpit Abom
 
 > | .id                   | .type   | .atk   | .dmg | .crit | .launch | .target | .effect | .misc     |
 > | :-------------------- | :------ | :----- | :--- | :---- | :------ | :------ | :------ | :-------- |
-> | "pricky_swing"        | "melee" | 82.5%  | 3 5  | 6%    | 21      | 12      |         |           |
-> | "pricky_swing"        | "melee" | 88.75% | 3 7  | 11%   | 21      | 12      |         |           |
-> | "pricky_swing"        | "melee" | 102.5% | 5 11 | 12%   | 21      | 12      |         |           |
+> | "pricky_swing"        | "melee" | 82.5%  | 4 6  | 6%    | 21      | 12      |         |           |
+> | "pricky_swing"        | "melee" | 88.75% | 6 8  | 11%   | 21      | 12      |         |           |
+> | "pricky_swing"        | "melee" | 102.5% | 8 11 | 12%   | 21      | 12      |         |           |
 > | "wound_gashing_slash" | "melee" | 82.5%  | 2 5  | 0%    | 43      | 12      |         | .move 0 1 |
 > | "wound_gashing_slash" | "melee" | 88.75% | 2 6  | 0%    | 43      | 12      |         | .move 0 1 |
 > | "wound_gashing_slash" | "melee" | 102.5% | 3 9  | 0%    | 43      | 12      |         | .move 0 1 |
@@ -1674,7 +1640,7 @@ https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomm
 > | :--------- | :-- | :----- | :--- | :-- | :------- | :--------- | :-------- | :--------- | :------- |
 > | apprentice | 210 | 8.75%  | 60%  | 5   | 180%     | 50%        | 50%       | 180%       | 300%     |
 > | veteran    | 316 | 17.50% | 60%  | 6   | 200%     | 70%        | 70%       | 200%       | 320%     |
-> | champion   | 430 | 31.25% | 60%  | 7   | 220%     | 90%        | 90%       | 220%       | 340%     |
+> | champion   | 366 | 31.25% | 60%  | 7   | 220%     | 90%        | 90%       | 220%       | 340%     |
 
 **OUT CONTROL**
 
@@ -1682,7 +1648,7 @@ https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomm
 > | :--------- | :-- | :-- | :--- | :-- | :------- | :--------- | :-------- | :--------- | :------- |
 > | apprentice | 210 | 0%  | 0%   | 5   | 180%     | 20%        | 20%       | 20%        | 300%     |
 > | veteran    | 316 | 0%  | 0%   | 6   | 200%     | 40%        | 40%       | 40%        | 320%     |
-> | champion   | 430 | 0%  | 0%   | 7   | 220%     | 60%        | 60%       | 60%        | 340%     |
+> | champion   | 366 | 0%  | 0%   | 7   | 220%     | 60%        | 60%       | 60%        | 340%     |
 
 </details>
 
@@ -1787,9 +1753,9 @@ https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomm
 
 > |            | hp  | def | prot | spd | stun_res | poison_res | bleed_res | debuff_res | move_res |
 > | :--------- | :-- | :-- | :--- | :-- | :------- | :--------- | :-------- | :--------- | :------- |
-> | apprentice | 74  | 0%  | 0.5  | 0   | 300%     | 300%       | 300%      | 300%       | 300%     |
-> | veteran    | 116 | 0%  | 0.5  | 0   | 320%     | 320%       | 320%      | 320%       | 320%     |
-> | champion   | 149 | 0%  | 0.5  | 0   | 340%     | 340%       | 340%      | 340%       | 340%     |
+> | apprentice | 74  | 0%  | 0.5  | 0   | 300%     | 20%        | 300%      | 300%       | 300%     |
+> | veteran    | 116 | 0%  | 0.5  | 0   | 320%     | 40%        | 320%      | 320%       | 320%     |
+> | champion   | 149 | 0%  | 0.5  | 0   | 340%     | 60%        | 340%      | 340%       | 340%     |
 
 **UNSTABLE**
 
@@ -1797,9 +1763,9 @@ https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomm
 
 > |            | hp  | def | prot | spd | stun_res | poison_res | bleed_res | debuff_res | move_res |
 > | :--------- | :-- | :-- | :--- | :-- | :------- | :--------- | :-------- | :--------- | :------- |
-> | apprentice | 25  | 0%  | 0    | 0   | 300%     | 300%       | 300%      | 300%       | 300%     |
-> | veteran    | 37  | 0%  | 0    | 0   | 320%     | 320%       | 320%      | 320%       | 320%     |
-> | champion   | 50  | 0%  | 0    | 0   | 340%     | 340%       | 340%      | 340%       | 340%     |
+> | apprentice | 25  | 0%  | 0    | 0   | 300%     | 20%        | 300%      | 300%       | 300%     |
+> | veteran    | 37  | 0%  | 0    | 0   | 320%     | 40%        | 320%      | 320%       | 320%     |
+> | champion   | 50  | 0%  | 0    | 0   | 340%     | 60%        | 340%      | 340%       | 340%     |
 
 </details>
 
@@ -1876,8 +1842,8 @@ https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomm
 
 > |          | hp  | def    | prot | spd | stun_res | poison_res | bleed_res | debuff_res | move_res |
 > | :------- | :-- | :----- | :--- | :-- | :------- | :--------- | :-------- | :--------- | :------- |
-> | veteran  | 20  | 13.75% | 0.1  | 7   | 70%      | 40%        | 40%       | 40%        | 45%      |
-> | champion | 29  | 27.50% | 0.1  | 8   | 90%      | 60%        | 60%       | 60%        | 65%      |
+> | veteran  | 20  | 13.75% | 0.1  | 7   | 70%      | 50%        | 50%       | 40%        | 45%      |
+> | champion | 29  | 27.50% | 0.1  | 8   | 90%      | 70%        | 70%       | 60%        | 65%      |
 
 </details>
 
@@ -1929,8 +1895,8 @@ https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomm
 
 > |          | hp  | def    | prot | spd | stun_res | poison_res | bleed_res | debuff_res | move_res |
 > | :------- | :-- | :----- | :--- | :-- | :------- | :--------- | :-------- | :--------- | :------- |
-> | veteran  | 30  | 8.75%  | 0.33 | 1   | 70%      | 40%        | 40%       | 40%        | 45%      |
-> | champion | 40  | 22.50% | 0.33 | 2   | 90%      | 60%        | 60%       | 60%        | 65%      |
+> | veteran  | 30  | 8.75%  | 0.33 | 1   | 70%      | 50%        | 50%       | 40%        | 45%      |
+> | champion | 40  | 22.50% | 0.33 | 2   | 90%      | 70%        | 70%       | 60%        | 65%      |
 
 </details>
 
@@ -2155,7 +2121,7 @@ https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomm
 
 <details><summary>STAT</summary>
 
->**TYPE**: CAGE<br/>**INITIATIVE**: 0 per rds
+>**TYPE**: CAGE, IRONWORK<br/>**INITIATIVE**: 0 per rds
 
 **EMPTY**
 > |            | hp  | def | prot | spd | stun_res | poison_res | bleed_res | debuff_res | move_res |
@@ -2202,8 +2168,8 @@ https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomm
 
 > |          | hp  | def    | prot | spd | stun_res | poison_res | bleed_res | debuff_res | move_res |
 > | :------- | :-- | :----- | :--- | :-- | :------- | :--------- | :-------- | :--------- | :------- |
-> | veteran  | 33  | 21.50% | 10%  | 9   | 70%      | 60%        | 20%       | 65%        | 50%      |
-> | champion | 45  | 33.75% | 25%  | 10  | 90%      | 80%        | 40%       | 85%        | 70%      |
+> | veteran  | 30  | 21.50% | 10%  | 9   | 70%      | 60%        | 20%       | 65%        | 50%      |
+> | champion | 42  | 33.75% | 25%  | 10  | 90%      | 80%        | 40%       | 85%        | 70%      |
 
 </details>
 
@@ -2213,8 +2179,8 @@ https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomm
 > | :--------------- | :------- | :------ | :---- | :---- | :------ | :------ | :---------------------------------------------------------------- | :--------------------------------------------------- |
 > | "death_frenzy"   |          |         |       |       | 4321    | ~@1234  | "WE DTF Buff Atk Cri 3"                                           |                                                      |
 > | "death_frenzy"   |          |         |       |       | 4321    | ~@1234  | "WE DTF Buff Atk Cri 5"                                           |                                                      |
-> | "doom_rocket"    | "ranged" | 218.75% | 20 20 | N/A   | 4321    | ~1234   |                                                                   | .ignore_stealth true                                 |
-> | "doom_rocket"    | "ranged" | 232.5%  | 30 30 | N/A   | 4321    | ~1234   |                                                                   | .ignore_stealth true                                 |
+> | "doom_rocket"    | "ranged" | 218.75% | 17 17 | N/A   | 4321    | ~1234   |                                                                   | .ignore_stealth true                                 |
+> | "doom_rocket"    | "ranged" | 232.5%  | 25 25 | N/A   | 4321    | ~1234   |                                                                   | .ignore_stealth true                                 |
 > | "to_the_dark"    | "ranged" | 98.75%  |       | N/A   | 43      | 1234    | "WE TTD Mark"<br/>"WE TTD Torch Decrease"<br/>"WE TTD Stress Dot" | .extra_targets_count 1<br/>.extra_targets_chance 0.6 |
 > | "to_the_dark"    | "ranged" | 112.5%  |       | N/A   | 43      | 1234    | "WE TTD Mark"<br/>"WE TTD Torch Decrease"<br/>"WE TTD Stress Dot" | .extra_targets_count 1<br/>.extra_targets_chance 0.7 |
 > | "warp_lightning" | "ranged" | 98.75%  | 5 11  | 13%   | 43      | 34      | "WE WPL Stun 3"                                                   | .can_be_riposted false                               |
@@ -2270,9 +2236,9 @@ https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomm
 
 > |            | hp  | def    | prot | spd | stun_res | poison_res | bleed_res | debuff_res | move_res |
 > | :--------- | :-- | :----- | :--- | :-- | :------- | :--------- | :-------- | :--------- | :------- |
-> | apprentice | 14  | 0%     | 10%  | 2   | 50%      | 50%        | 20%       | 10%        | 10%      |
-> | veteran    | 20  | 8.75%  | 10%  | 3   | 70%      | 70%        | 40%       | 30%        | 30%      |
-> | champion   | 29  | 22.50% | 10%  | 4   | 90%      | 90%        | 60%       | 50%        | 50%      |
+> | apprentice | 14  | 0%     | 10%  | 2   | 50%      | 35%        | 20%       | 10%        | 10%      |
+> | veteran    | 20  | 8.75%  | 10%  | 3   | 70%      | 55%        | 40%       | 30%        | 30%      |
+> | champion   | 29  | 22.50% | 10%  | 4   | 90%      | 75%        | 60%       | 50%        | 50%      |
 
 </details>
 
@@ -2280,9 +2246,9 @@ https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomm
 
 > | .id                    | .type    | .atk    | .dmg  | .crit | .launch | .target | .effect                                                        | .misc                                           |
 > | :--------------------- | :------- | :------ | :---- | :---- | :------ | :------ | :------------------------------------------------------------- | :---------------------------------------------- |
-> | "die_die_flame_flame"  | "ranged" | 82.5%   | 5 7   | 6%    | 4321    | 1234    | "WT Blight 1"<br/>"WT Buff DmgVsMarked"<br/>"WT WSA Infection" | .can_be_riposted false                          |
-> | "die_die_flame_flame"  | "ranged" | 88.75%  | 7 9  | 11%   | 4321    | 1234    | "WT Blight 3"<br/>"WT Buff DmgVsMarked"<br/>"WT WSA Infection" | .can_be_riposted false                          |
-> | "die_die_flame_flame"  | "ranged" | 102.5%  | 8 12  | 12%   | 4321    | 1234    | "WT Blight 5"<br/>"WT Buff DmgVsMarked"<br/>"WT WSA Infection" | .can_be_riposted false                          |
+> | "die_die_flame_flame"  | "ranged" | 82.5%   | 5 7   | 6%    | 4321    | 1234    | "WT Blight 1"<br/>"WT Buff DmgVsMarked"<br/>"WT WSA Infection" |                          |
+> | "die_die_flame_flame"  | "ranged" | 88.75%  | 7 9  | 11%   | 4321    | 1234    | "WT Blight 3"<br/>"WT Buff DmgVsMarked"<br/>"WT WSA Infection" |                           |
+> | "die_die_flame_flame"  | "ranged" | 102.5%  | 8 12  | 12%   | 4321    | 1234    | "WT Blight 5"<br/>"WT Buff DmgVsMarked"<br/>"WT WSA Infection" |                           |
 > | "unstable_explosion_1" | "ranged" | 242.5%  | 6 6   | N/A   | 1       | ~123    | "WT Suicide Queued"<br/>"WT PerfGrpOther Damage 1"             | .can_be_riposted false<br/>.ignore_stealth true |
 > | "unstable_explosion_1" | "ranged" | 248.75% | 9 9   | N/A   | 1       | ~123    | "WT Suicide Queued"<br/>"WT PerfGrpOther Damage 3"             | .can_be_riposted false<br/>.ignore_stealth true |
 > | "unstable_explosion_1" | "ranged" | 262.5%  | 12 12 | N/A   | 1       | ~123    | "WT Suicide Queued"<br/>"WT PerfGrpOther Damage 5"             | .can_be_riposted false<br/>.ignore_stealth true |
@@ -2335,9 +2301,9 @@ https://github.com/115dkk/darkest_dungeon_skaven_mod_project/issues/31#issuecomm
 
 > |            | hp  | def    | prot | spd | stun_res | poison_res | bleed_res | debuff_res | move_res |
 > | :--------- | :-- | :----- | :--- | :-- | :------- | :--------- | :-------- | :--------- | :------- |
-> | apprentice | 11  | 15%    | 0%   | 8   | 10%      | 60%        | 20%       | 10%        | 10%      |
-> | veteran    | 16  | 23.75% | 0%   | 9   | 30%      | 80%        | 40%       | 30%        | 30%      |
-> | champion   | 22  | 37.50% | 0%   | 10  | 50%      | 100%       | 60%       | 50%        | 50%      |
+> | apprentice | 10  | 15%    | 0%   | 8   | 10%      | 60%        | 20%       | 10%        | 10%      |
+> | veteran    | 15  | 23.75% | 0%   | 9   | 30%      | 80%        | 40%       | 30%        | 30%      |
+> | champion   | 21  | 37.50% | 0%   | 10  | 50%      | 100%       | 60%       | 50%        | 50%      |
 
 </details>
 
