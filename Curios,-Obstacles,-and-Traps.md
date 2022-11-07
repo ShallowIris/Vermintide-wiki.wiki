@@ -21,7 +21,7 @@ Tags: Knowledge, Worship, Reflective, Unholy, All
 ### Expected Number per Mission
 | Short     | Medium       | Long   | 
 | :------------- |  :----------- | :---------------- |
-| 0.76 | 1.23 | 1.52 |
+| 0.74 | 1.21 | 1.49 |
 
 ### Barehand:
 
@@ -58,7 +58,7 @@ Tags: Treasure, Food, Scrounging, All
 ### Expected Number per Mission
 | Short     | Medium       | Long   | 
 | :------------- |  :----------- | :---------------- |
-| 1.53 | 2.38 | 3.06 |
+| 1.32 | 2.08 | 2.65 |
 
 ### Barehand:
 
@@ -96,7 +96,7 @@ Tags: Drink, Knowledge, Treasure, All
 ### Expected Number per Mission
 | Short     | Medium       | Long   | 
 | :------------- |  :----------- | :---------------- |
-| 0.77 | 1.15 | 1.54 |
+| 0.65 | 0.98 | 1.31 |
 
 ### Barehand:
 
@@ -132,7 +132,7 @@ Tags: Treasure, All, Warpstone
 ### Expected Number per Mission
 | Short     | Medium       | Long   | 
 | :------------- |  :----------- | :---------------- |
-| 1.35 | 2.02 | 2.69 |
+| 1.22 | 1.82 | 2.43 |
 
 ### Barehand:
 
@@ -169,7 +169,7 @@ Tags: Scrounging, All
 ### Expected Number per Mission
 | Short     | Medium       | Long   | 
 | :------------- |  :----------- | :---------------- |
-| 1.14 | 1.81 | 2.29 |
+| 1.00 | 1.59 | 1.99 |
 
 ### Barehand:
 
@@ -207,7 +207,7 @@ Tags: Torture, All
 ### Expected Number per Mission
 | Short     | Medium       | Long   | 
 | :------------- |  :----------- | :---------------- |
-| 0.19 | 0.29 | 0.38 |
+| 0.20 | 0.31 | 0.41 |
 
 ### Barehand:
 
@@ -241,7 +241,7 @@ Tags: Knowledge, All, Warpstone
 ### Expected Number per Mission
 | Short     | Medium       | Long   | 
 | :------------- |  :----------- | :---------------- |
-| 0.48 | 0.76 | 0.95 |
+| 0.49 | 0.78 | 0.98 |
 
 ### Barehand:
 
@@ -291,7 +291,7 @@ Let's open the chest.
 
 | effect type     | effect       | Provision, Chance  | String | 
 | :--------- |  :--------------------------------- | :---------------- | :---------------------------- |
-| Loot | 1 Rare or above trinket + 1 'C' Table | Key, 100% | `열쇠가 맞아들어갑니다! 매우 희귀한 장신구를 발견했습니다!`<br/>`The key works! A very rare trinket retrieved!` |
+| Loot | 2 Rare or above trinket + 5 Rubies | Key, 100% | `열쇠가 맞아들어갑니다! 매우 희귀한 장신구를 발견했습니다!`<br/>`The key works! A very rare trinket retrieved!` |
 
 ## Noisy Repair - 상호작용할 때 이름 및 설명이 뜨지 않음
 
@@ -321,7 +321,7 @@ Hallway Curios: Discarded Pack and Crates will be added as a filler material, wi
 ### Expected Number per Mission of Pack and Crates
 | Short     | Medium       | Long   | 
 | :------------- |  :----------- | :---------------- |
-| 4.42 | 6.63 | 8.85 |
+| 5.01 | 7.51 | 10.02 |
 
 
 # Obstacles
@@ -374,4 +374,4 @@ Proc: DMG Max HP 20 / 23 / 25%, Hero debuff: PROT -25% / -40% / -55% (120 / 140 
 
 Success: Stress -8, 5% chance to gain 'Tunnel Rat' quirk
 
-Proc: Party Surprised by rats, Party debuff: SPD -3 (500% base chance)
+Proc: Party Surprised by rats (65% chance), Party debuff: SPD -3 (500% base chance)
