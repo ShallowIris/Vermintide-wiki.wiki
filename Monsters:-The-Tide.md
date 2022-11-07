@@ -287,6 +287,8 @@
 
 ***Blessings of the Horned Rat***: While this unit devoting to the great horned one, each hit by heroes will heal this unit 30/60. However, this will only last until you destroy the Censer.
 
+***Last Will***: For Book of Woes, Plague Priest will always target the hero who has destroyed the Censer.
+
 **SACRIFICE**
 
 ***Aura of Pestilence***: At the end of the turn, Plague Priest will use Poisonous Fumes once more, blighting the heroes with his poison and heal received debuff.
@@ -295,7 +297,7 @@
 
 </details>
 
-## Plague Censer
+### Plague Censer
 
 [[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/censer.png]]
 
@@ -312,7 +314,9 @@
 
 <details><summary>ATTRIBUTES</summary>
 
-***Altar of Sacrifice***: Will give power to Plague Priest. If destroyed, Plague Priest will enter Sacrifice mode.
+***Altar of Sacrifice***: Will give power to Plague Priest. If destroyed, Plague Priest will enter Sacrifice mode. 
+
+***Last Will***: For Book of Woes, Plague Priest will always target the hero who has destroyed the Censer.
 
 ---
 
