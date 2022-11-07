@@ -72,7 +72,7 @@ Base chance: https://docs.google.com/spreadsheets/d/1zDJH1WkPzHUwLlQ9_yjdnOm6ufp
 
 | base_chance<br/>(calculated chance)   | priority | per_not_rolled | effect | is_unique |  minimum_week | cooldown  |
 | :------- | :------ | :---- | :--------------------- | :---- | :---- | :---- |
-| 5.0<br/>(2.8%) | - | 1.0<br/>(about 0.6%) | provision item type cost change -50%<br/>provision item amount change +50% | N | 12 | 2  
+| 5.0<br/>(2.6%) | - | 1.0<br/>(about 0.5%) | provision item type cost change -50%<br/>provision item amount change +50% | N | 12 | 2  
 
 ### SCRIPT
 >"Scouters of the hamlet located a supply depot of Skaven! Seems like it will be enough resource for a week."<br/>
@@ -87,7 +87,7 @@ Base chance: https://docs.google.com/spreadsheets/d/1zDJH1WkPzHUwLlQ9_yjdnOm6ufp
 
 | base_chance<br/>(calculated chance)   | priority | per_not_rolled | effect | is_unique |  minimum_week | cooldown  |
 | :------- | :------ | :---- | :--------------------- | :---- | :---- | :---- |
-| 3.0<br/>(1.7%) | - | 0.0 | A hero<br/>Level: 2, with 'Dirty Rat' quirk | N | 18 | 10  
+| 15.0<br/>(7.9%) | - | 0.0 | A hero<br/>Level: 2, with 'Dirty Rat' quirk | N | 18 | 10  
 
 ### SCRIPT
 >"A squeaking hunchback visited our hamlet, asking whether they can lend us a helping hand. No, this hero does not seem suspicious at all."<br/>
@@ -101,7 +101,7 @@ Base chance: https://docs.google.com/spreadsheets/d/1zDJH1WkPzHUwLlQ9_yjdnOm6ufp
 
 | base_chance<br/>(calculated chance)   | priority | per_not_rolled | effect | is_unique |  minimum_week | cooldown  |
 | :------- | :------ | :---- | :--------------------- | :---- | :---- | :---- |
-| 2.0<br/>(1.1%) | - | 1.0<br/>(about 0.6%) | Debuff chance: +30%<br/>Debuff resist: -30% | N | 18 | 6  
+| 2.0<br/>(1.1%) | - | 1.0<br/>(about 0.5%) | Debuff chance: +30%<br/>Debuff resist: -30% | N | 18 | 6  
 
 ### SCRIPT
 >"스케이븐 주술의 영향으로 마법의 바람이 거세게 불어옵니다! 조심하지 않으면 크게 당할 수도 있지만, 이 상황을 유리하게 써먹을 수도 있을 것 같습니다."<br/>
@@ -117,7 +117,7 @@ Base chance: https://docs.google.com/spreadsheets/d/1zDJH1WkPzHUwLlQ9_yjdnOm6ufp
 
 | base_chance<br/>(calculated chance)   | priority | per_not_rolled | effect | is_unique |  minimum_week | cooldown  |
 | :------- | :------ | :---- | :--------------------- | :---- | :---- | :---- |
-| 2.0<br/>10.0 if vmt_sewer mission activated<br/>(1.1%, 5.1%) | - | 1.0<br/>(about 0.6%) | Stage Coach: 2 less recruits | N | 18 | 12<br/>No cooltime if vmt_sewer mission activated
+| 2.0<br/>10.0 if vmt_sewer mission activated<br/>(1.1%, 4.8%) | - | 1.0<br/>(about 0.5%) | Stage Coach: 2 less recruits | N | 18 | 12<br/>No cooltime if vmt_sewer mission activated
 
 ### SCRIPT
 >"새로 고용한 영웅 중 한 명이 피로 물든 서명만을 남긴채 어딘가로 사라져버렸습니다. 고단한 노력에도 불구하고, 사건 해결의 실마리가 보이지 않습니다."<br/>
@@ -131,7 +131,7 @@ Base chance: https://docs.google.com/spreadsheets/d/1zDJH1WkPzHUwLlQ9_yjdnOm6ufp
 
 | base_chance<br/>(calculated chance)   | priority | per_not_rolled | effect | is_unique |  minimum_week | cooldown  |
 | :------- | :------ | :---- | :--------------------- | :---- | :---- | :---- |
-| 1.0<br/>10.0 if vmt_sewer mission activated<br/>(0.6%, 5.1%) | - | 1.0<br/>(about 0.6%) | Every Stress Building Deactivated | N | 22 | 12<br/>No cooltime if vmt_sewer mission activated
+| 1.0<br/>10.0 if vmt_sewer mission activated<br/>(0.5%, 4.8%) | - | 1.0<br/>(about 0.5%) | Every Stress Building Deactivated | N | 22 | 12<br/>No cooltime if vmt_sewer mission activated
 
 ### SCRIPT
 >"던전 속 여정으로 지친 심신을 마을에서 편히 달래기엔, 보는 눈이 너무 많습니다."<br/>
