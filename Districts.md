@@ -1,6 +1,6 @@
 # Warpstone Refinery (워프스톤 정제소)
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/warp_refinery.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/warp_refinery.png]]
 
 **Cost:**
 ```
@@ -15,7 +15,7 @@ Create 4 Warpstones per week
 
 # Rat Culture Labratory (괴수 배양액 연구소)
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/rat_culture_labratory.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/rat_culture_labratory.png]]
 
 **Cost:**
 ```
@@ -31,7 +31,7 @@ Vermintide Potions will affect every hero in the party.
 
 # Skaven Supply Depot (스케이븐 병참 기지)
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/warmachine_arsenal.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/warmachine_arsenal.png]]
 
 **Cost:**
 ```
