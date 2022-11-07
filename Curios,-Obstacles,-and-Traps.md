@@ -9,7 +9,7 @@ Room Curio: 1 for short, 1-2 for medium, 2-3 for long
 
 ## Skaven Altar (스케이븐 토템)
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/props/shared/curios/vermintide_altar/vermintide_altar.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/vermintide_altar.png]]
 
 ```
 쥐의 상징으로 저주받은 돌기둥.
@@ -46,7 +46,7 @@ Lay your hand on this wretched stone...
 
 ## Stolen Supplies (도둑맞은 물자)
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/props/shared/curios/vermintide_crates/vermintide_crates.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/vermintide_crates.png]]
 
 ```
 제각기 소유자가 다른 것처럼 보이는 상자들이 어지러이 쌓여있습니다. 이제는 스케이븐의 것인가보죠.
@@ -84,7 +84,7 @@ Let's look for something to take.
 
 ## Abandoned Potion Table (버려진 포션 테이블)
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/props/shared/curios/vermintide_alchemy_table/vermintide_alchemy_table.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/vermintide_alchemy_table.png]]
 
 ```
 지저분하고 오염된 테이블입니다. 쓸만한 물약이 남아있을 수도 있을까요?
@@ -120,7 +120,7 @@ Handle paraphernalias with bare hands...
 
 ## Huge Warpstone Ore (대형 워프스톤 광맥)
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/props/shared/curios/vermintide_warp_stone/vermintide_warp_stone.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/vermintide_warp_stone.png]]
 
 ```
 매혹적인 초록빛으로 빛나는 광맥. 보는 사람을 유혹하는 듯 합니다.
@@ -157,7 +157,7 @@ Dig into the ore with bare hands.
 
 ## Weapon Stand (무기 거치대)
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/props/shared/curios/vermintide_weapon_holder/vermintide_weapon_holder.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/vermintide_weapon_holder.png]]
 
 ```
 곰팡이가 슬고 조잡한 무기 보관대. 아직 덜 마른 피가 묻어있습니다.
@@ -195,7 +195,7 @@ Look through bladeware with care.
 
 ## Furless Thing Cage (민머리 전시 철장)
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/cage_full.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/cage_full.png]]
 
 ```
 누군가가 철장 안에 갇혀 있습니다. 꺼내려면 난리가 날 것 같군요. 
@@ -229,7 +229,7 @@ Forcefully open the cage.
 
 ## Unfinished Doomwheel (미완성된 둠휠)
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/props/shared/curios/doom_production/doom_production.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/doom_production.png]]
 
 ```
 정교한 공학 설계가 돋보이는 기계. 사람이 타기에는 좁아보입니다.
@@ -267,7 +267,7 @@ Mess around with this machine.
 
 ## Sack Rat's Stash (주머니쥐의 상자): Secret Room
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/sackrats_stash.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/bandits_trapped_chest.png]]
 
 ```
 주머니쥐가 숨겨둔 상자입니다. 도둑의 집을 한 번 도둑질해볼까요?
@@ -295,7 +295,7 @@ Let's open the chest.
 
 ## Noisy Repair - 상호작용할 때 이름 및 설명이 뜨지 않음
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/props/shared/curios/noisy_repairs/noisy_repairs.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/noisy_repairs.png]]
 
 Tags: Treasure, All
 
@@ -332,7 +332,7 @@ Obstacles: 1-3 for short, 1-4 for medium, 1-5 for long
 
 ### Collapsed Shaft (갱도 잔해)
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/townrubble.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/townrubble.png]]
 
 ```
 천장이 무너져 목재와 석재가 길을 막고 있습니다.
@@ -343,7 +343,7 @@ Shovel needed, 1/2 chance
 
 ### Obsolete Scaffold (버려진 비계)
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/0_2_0_Skaven%20Mod%20Alpha/props/shared/obstacles/obstacle_noisyrepair/obstacle_noisyrepair.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/noisy_repairs.png]]
 
 ```
 갱도 공사에 쓰였던 비계처럼 보이지만, 지금은 길을 막는 장애물일 뿐입니다.
@@ -360,7 +360,7 @@ Obstacles: 1-2 for short, 2-4 for medium, 3-5 for long
 
 ### Spikes
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/spikes.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/spikes.png]]
 
 1/2 chance
 
@@ -368,7 +368,7 @@ Proc: DMG Max HP 20 / 23 / 25%, Hero debuff: PROT -25% / -40% / -55% (120 / 140 
 
 ### Rat Trap
 
-[[https://github.com/115dkk/darkest_dungeon_skaven_mod_project/blob/dev/wiki/image/trap.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/trap.png]]
 
 1/2 chance
 
