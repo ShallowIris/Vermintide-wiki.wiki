@@ -63,10 +63,9 @@
 ## Actout
 
 ### 1. 발현 단계:
-1) 아무것도 없음 - 기반 확률 91
+1) 아무것도 없음 - 기반 확률 93
 2) 턴 시작시 환각을 봐서 헛소리 - 파티원 전체 스트레스 ("BarkStress") - 기반 확률 3
 3) 턴 시작시 파티원들에게 워프스톤의 기운을 부여함 (파티원 전체 버프 - spd +1, 중독 확률 -15%) - 기반 확률 4
-4) 턴 시작시 워프스톤 소모 (consume_item actout + 워프스톤의 매우 높은 consume priority를 통해 구현) - 기반 확률 2
 
 ### 1'. 뒤틀림 단계:
 1) 아무것도 없음 - 기반 확률 87
@@ -77,8 +76,7 @@
 6) 턴 시작시 파티원 한 명에게 버프 (spd +3, atk +10) 및 워프스톤 중독 부여 - 기반 확률 2
 
 ### 2. 노출됨 단계:
-1) 아무것도 없음 - 기반 확률 99
-2) 턴 시작시 워프스톤 소모 - 기반 확률 1
+1) 아무것도 없음 - 기반 확률 100
 
 ### 2'. 뒤얽힘 단계:
 1) 아무것도 없음 - 기반 확률 84
@@ -87,13 +85,12 @@
 4) 턴 시작시 워프스톤의 기운이 넘침 (스트레스 -5, 체력 회복 3) - 기반 확률 8
 
 ### 3. 오염됨 단계:
-1) 아무것도 없음 - 기반 확률 69
+1) 아무것도 없음 - 기반 확률 72
 2) 턴 시작시 헛소리 - 파티원 스트레스- 기반 확률 9
 3) 턴 넘김 - 기반 확률 3
 4) 무작위 행동 - 기반 확률 6
-5) 턴 시작시 자해 (감각이 무뎌져간다! 이런 식으로?) - 최대 체력의 10% - 기반 확률 4
-6) 턴 시작시 파티원을 팸 (최대 체력의 15%) - 기반 확률 4
-7) 턴 시작시 워프스톤 소모 - 기반 확률 5
+5) 턴 시작시 자해 (감각이 무뎌져간다! 이런 식으로?) - 최대 체력의 10% - 기반 확률 5
+6) 턴 시작시 파티원을 팸 (최대 체력의 15%) - 기반 확률 5
 8) 힐, 버프, 캠핑시 식사, 캠핑시 기술 사용 혹은 효과 받기 거부 - 33% 확률
 9) 광산에 있는 워프스톤 관련 골동품 (워프스톤 덩어리, 둠휠) 17% 확률로 강제 상호작용
 
@@ -123,6 +120,7 @@
 | 난청증(Tended Deafness)                  |                                                                                               | `이동 및 기절 저항 -10%`<br/>`격려의 선율 및 위험 경보로 받는 스트레스 해소 수치 -20%` | `돌발성 난청에서 60라운드 경과`     |  sudden_deafness                                                                                                                                                                                                                               |      |
 | 가연성 화농 (Inflammable Pyrogenesis)          | `torch increase p +0.4`                                                                       | `dmg recv p +0.33`                                                                                                                                                                                                                                                                  | 1      |                                                                                                                                                                                                                                 |      |
 | 안구진탕증 (Dancing Eyes)                       |                                                                                               | `on attack: random target 20%`                                                                                                                                                                                                                                                                    | 1       |                                                                                                                                                                                                                                 |      |
+| 깊은 상처 (Deep Scar)                |                                                  | `max hp p -0.1`<br/>`death blow res -0.1`<br/>`bleed cure received chance -0.2`<br/>`blight cure received chance -0.2`                                                                          | 0<br/>`거터러너에게 피격시 5% 확률`      |                                                       |      |
 
 # Positive Quirks
 
@@ -161,7 +159,6 @@
 | 배신자 (Betrayer)                 |                                                  |  `턴 시작시 5% 확률로 아군 공격 (체력 10%)`<br/>`5% 확률로 임의 행동`                                                                                                                  | 0.75      |                                                       |      |
 | 유약함 (Wimpy)            |                                                  | `stress heal p -0.2`                                                                                               | 0.75      |                                                       |      |
 | 황소 걸음 (Bull-Step)             | `move res +0.3`                                  | `spd -3 in corridor` `spd -1 in room`                                                                                                          | 0.75      | Strider                                         |      |
-| 깊은 상처 (Deep Scar)                |                                                  | `max hp p -0.1`<br/>`death blow res -0.1`<br/>`bleed cure received chance -0.2`<br/>`blight cure received chance -0.2`                                                                          | 0<br/>`거터러너에게 피격시 5% 확률`      |                                                       |      |
 | 쥐새끼 (Dirty Rat)                | `속도 +2`<br/>`scout +0.15 in mine`                                                 | `food consumption p +1`<br/>`3% 확률로 턴 시작시 아군 공격 (체력 20% 피해)`                                                                                                                 | 0<br/>`마을 이벤트 용병만`      | "slayer_of_rat"<br/>"hatred_of_rat"<br/>"fear_of_rat" |      |
 | 쥐 공포증 (Fear of Rat)              |                                                  | `stress recv p +0.15 vs rat`<br/>`atk -0.1 vs rat`                                                                 | 0.75      | "hatred_of_rat"<br/>"slayer_of_rat"                   |      |
 | 이단자 (Heretic)                  |                                                  | `worship 골동품 30% 확률로 강제 상호작용`<br/>`강제 상호작용 후 전리품 훔침`                                                                                                                   | 0.75      | "faithful"<br/>"god_fearing"                          |      |
