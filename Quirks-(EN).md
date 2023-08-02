@@ -63,10 +63,9 @@ If infected, start from Exposed (Stage 2)
 ## Actout
 
 ### 1. Radiating:
-1) Nothing - base chance 91
+1) Nothing - base chance 93
 2) Upon turn start - party wide stress ("BarkStress") - base chance 3
 3) Upon turn start - buff party (spd +1, blight resist -15%) - base chance 4
-4) Upon turn start - consume warpstone (consume_item actout + highest consume priority of warpstone) - base chance 2
 
 ### 1'. Warped:
 1) nothing - base chance 87
@@ -77,8 +76,7 @@ If infected, start from Exposed (Stage 2)
 6) Upon turn start - buff one companion (spd +3, Acc +10) and afflict them with WSA - base chance 2
 
 ### 2. Exposed:
-1) nothing - base chance 99
-2) Upon turn start - consume warpstone - base chance 1
+1) nothing - base chance 100
 
 ### 2'. Enlaced:
 1) nothing - base chance 84
@@ -87,13 +85,12 @@ If infected, start from Exposed (Stage 2)
 4) Upon turn start - buff self (stress -5, HP heal 3) - base chance 8
 
 ### 3. Corrupted:
-1) nothing - base chance 69
+1) nothing - base chance 72
 2) Upon turn start - party wide stress - base chance 9
 3) ignore command - base chance 3
 4) random command - base chance 6
-5) Upon turn start - self damage (Max HP 10%) - base chance 4
-6) Upon turn start - attack ally (Max HP 15%) - base chance 4
-7) Upon turn start - consume warpstone - base chance 5
+5) Upon turn start - self damage (Max HP 10%) - base chance 5
+6) Upon turn start - attack ally (Max HP 15%) - base chance 5
 8) Reject Heal, Buff, Camping Meal, Camp skill usage/receiving buff from camp skills - 33% chance
 9) Forced interaction with Warpstone Ore and Doomwheel Curio - 17% chance
 
@@ -123,6 +120,8 @@ base chance 31
 | Inflammable Pyrogenesis          | `torch increase p +0.4`                                                                       | `dmg recv p +0.33`                                                                                                                                                                                                                                                                  | 1      |                                                                                                                                                                                                                                 |      |
 | Dancing Eyes                       |                                                                                               | `on attack: random target 20%`                                                                                                                                                                                                                                                                    | 1       |                                                                                                                                                                                                                                 |      |
 | Yellow Skull Fever                       |                                                                                               | `max hp p -0.65`<br/>`heal received p -0.9`<br/>`blight resist -0.7`                                                                                                                                                                                                                                                                   | `catch from Plague Priest`       |                                                                                                                                                                                                                                 |      |
+| Deep Scar                |                                                  | `max hp p -0.1`<br/>`death blow res -0.1`<br/>`bleed cure received chance -0.2`<br/>`blight cure received chance -0.2`                                                                          | 0<br/>`5% chance if hit by Gutterrunner`      |                                                       |      |
+
 # Positive Quirks
 
 base chance 86.4
@@ -161,7 +160,6 @@ base chance 95.5
 | Betrayer                 |                                                  |  `upon turn start - attack ally (5%, Max HP 10%)`<br/>`upon turn start - randon command (5%)`                                                                                                                  | 0.75      |                                                       |      |
 | Wimpy           |                                                  | `stress heal p -0.2`                                                                                               | 0.75      |                                                       |      |
 | Bull-Step             | `move res +0.3`                                  | `spd -3 in corridor` `spd -1 in room`                                                                                                          | 0.75      | Strider                                         |      |
-| Deep Scar                |                                                  | `max hp p -0.1`<br/>`death blow res -0.1`<br/>`bleed cure received chance -0.2`<br/>`blight cure received chance -0.2`                                                                          | 0<br/>`5% chance if hit by Gutterrunner`      |                                                       |      |
 | Dirty Rat                | `SPD +2`<br/>`scout +0.15 in mine`                                                 | `food consumption p +1`<br/>`Upon turn start - attack ally (3%, Max HP 20%)`                                                                                                                 | 0<br/>`Heroes from town event`      | "slayer_of_rat"<br/>"hatred_of_rat"<br/>"fear_of_rat" |      |
 | Fear of Rat              |                                                  | `stress recv p +0.15 vs rat`<br/>`atk -0.1 vs rat`                                                                 | 0.75      | "hatred_of_rat"<br/>"slayer_of_rat"                   |      |
 | Heretic                  |                                                  | `worship curio - 30% forced interaction`<br/>`steals loot afterwards`                                                                                                                   | 0.75      | "faithful"<br/>"god_fearing"                          |      |
