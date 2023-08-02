@@ -185,7 +185,7 @@ _Cannot be used with other dice trinkets_
 > DMG Received from Blight and Bleed -50%<br/>
 > Blight and Bleed Cure Received Chance -100%<br/>
 > On Action: Transfer Blight & Bleed from Companions to Self<br/>
-> +50% Healing Received in rank 4
+> +33% Healing Received
 
 **Lore**
 
