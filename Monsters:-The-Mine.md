@@ -749,6 +749,8 @@ DM_weeping_blade cannot be used more than once per round.
 
 ***Yet Addicted***: Warp Lightning cannot target the stunned one.
 
+***Fear Not the Strife***: Heroes will always CRIT the allured hero, thereby always unalluring them with a single attack.
+
 ---
 
 </details>
@@ -1224,9 +1226,9 @@ c
 
 > | .id           | .type    | .atk    | .dmg | .crit | .launch | .target | .effect                                                                                                                                          | .misc                                               |
 > | :------------ | :------- | :------ | :--- | :---- | :------ | :------ | :----------------------------------------------------------------------------------------------------------------------------------------------- | :-------------------------------------------------- |
-> | "beasts_roar" | "ranged" | 133.25% |      | N/A   | 4321    | ~1234   | "ROS BRO Debuff Dmg 1"<br/>"ROS BRO Debuff Stress Recv 1"<br/>"ROS BRO Stress Dot"<br/>"ROS BRO Buff Spd Perf"<br/>"ROS BRO Debuff StunRes Perf" | .starting_cooldown 2                                |
-> | "beasts_roar" | "ranged" | 148.75% |      | N/A   | 4321    | ~1234   | "ROS BRO Debuff Dmg 3"<br/>"ROS BRO Debuff Stress Recv 3"<br/>"ROS BRO Stress Dot"<br/>"ROS BRO Buff Spd Perf"<br/>"ROS BRO Debuff StunRes Perf" | .starting_cooldown 2                                |
-> | "beasts_roar" | "ranged" | 162.5%  |      | N/A   | 4321    | ~1234   | "ROS BRO Debuff Dmg 5"<br/>"ROS BRO Debuff Stress Recv 5"<br/>"ROS BRO Stress Dot"<br/>"ROS BRO Buff Spd Perf"<br/>"ROS BRO Debuff StunRes Perf" | .starting_cooldown 2                                |
+> | "beasts_roar" | "ranged" | 92.5% |      | N/A   | 4321    | ~1234   | "ROS BRO Debuff Dmg 1"<br/>"ROS BRO Debuff Stress Recv 1"<br/>"ROS BRO Stress Dot"<br/>"ROS BRO Buff Spd Perf"<br/>"ROS BRO Debuff StunRes Perf" | .starting_cooldown 2                                |
+> | "beasts_roar" | "ranged" | 98.75% |      | N/A   | 4321    | ~1234   | "ROS BRO Debuff Dmg 3"<br/>"ROS BRO Debuff Stress Recv 3"<br/>"ROS BRO Stress Dot"<br/>"ROS BRO Buff Spd Perf"<br/>"ROS BRO Debuff StunRes Perf" | .starting_cooldown 2                                |
+> | "beasts_roar" | "ranged" | 112.5%  |      | N/A   | 4321    | ~1234   | "ROS BRO Debuff Dmg 5"<br/>"ROS BRO Debuff Stress Recv 5"<br/>"ROS BRO Stress Dot"<br/>"ROS BRO Buff Spd Perf"<br/>"ROS BRO Debuff StunRes Perf" | .starting_cooldown 2                                |
 > | "beasts_rush" | "melee"  | 82.5%   | 1 1  | 5%    | 4321    | ~1234   | "ROS BRU Shuffle Party 1"                                                                      | .move 0 2 .starting_cooldown 1 .ignore_stealth true |
 > | "beasts_rush" | "melee"  | 88.75%  | 2 2  | 7%    | 4321    | ~1234   | "ROS BRU Shuffle Party 3"                                                                      | .move 0 2 .starting_cooldown 1 .ignore_stealth true |
 > | "beasts_rush" | "melee"  | 102.5%  | 4 4  | 9%    | 4321    | ~1234   | "ROS BRU Shuffle Party 5"                                                                      | .move 0 2 .starting_cooldown 1 .ignore_stealth true |
