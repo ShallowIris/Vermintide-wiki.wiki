@@ -323,6 +323,87 @@ Hallway Curios: Discarded Pack and Crates will be added as a filler material, wi
 | :------------- |  :----------- | :---------------- |
 | 5.01 | 7.51 | 10.02 |
 
+# Plague Priest Curios
+
+## Victims of Incantation (주술의 희생자들)
+
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/glowsrats.png]]
+
+```
+주술의 재료가 된 스케이븐들의 유해입니다. 아무리 적의 시체라고 해도, 몸서리가 쳐지는군요.
+Sacrificed by spells of Plague Priest. It shudders to witness this... Even as an enemy.
+```
+
+Tags: All, Worship, Knowledge, Unholy
+
+### Barehand:
+
+```
+정말로 시체를 더럽힐 생각인가요?
+Do we really risk defiling their corpses?
+```
+
+| effect type     | effect       | Chance  | String | 
+| :--------- |  :--------------------------------- | :------ | :---------------------------- | 
+| Effect | Stress +15 | 100% | `영웅이 죽은 이들을 추모합니다.`<br/>`Hero sorrows for the dead.` |
+
+### Interacted with Provisions:
+
+| effect type     | effect       | Provision, Chance  | String | 
+| :--------- |  :--------------------------------- | :---------------- | :---------------------------- | 
+| Quirk | Gain a Random Positive Quirk | Warpstone, 100% | `의식의 잔재를 끌어모아 다시 한 번 의식을 벌입니다.`<br/>`Ritual begins once again, using the remnants.` |
+| Effect | Stress -20 | Holy Water, 100% | `시체들을 정화해 원한을 풀어줍니다.`<br/>`Anointed the corpse for the dead.` |
+
+## Sacrificed Rat (희생된 쥐)
+
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/3.png]]
+
+```
+소름 끼치는 시체입니다... 아마 주술의 잔해일테지요. 조사를 해볼까요?
+A jarring remnant of... presumably some sorcery. Should we investigate it?
+```
+
+Tags: All, Worship, Knowledge, Unholy
+
+### Barehand:
+
+```
+정말로 시체를 더럽힐 생각인가요?
+Do we really risk defiling their corpses?
+```
+
+| effect type     | effect       | Chance  | String | 
+| :--------- |  :--------------------------------- | :------ | :---------------------------- | 
+| Effect | Stress +10 | 100% | `영웅이 죽은 이들을 추모합니다.`<br/>`Hero sorrows for the dead.` |
+
+### Interacted with Provisions:
+
+| effect type     | effect       | Provision, Chance  | String | 
+| :--------- |  :--------------------------------- | :---------------- | :---------------------------- | 
+| Effect | Stress -10 | Warpstone, 100% | `의식의 잔재를 끌어모아 다시 한 번 의식을 벌입니다.`<br/>`Ritual begins once again, using the remnants.` |
+| Effect | Stress -10 | Holy Water, 100% | `시체들을 정화해 원한을 풀어줍니다.`<br/>`Anointed the corpse for the dead.` |
+
+## Warpstone Altar (워프스톤 제단)
+
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/warpstone_altar.png]]
+
+```
+기이한 힘이 감도는 제단입니다. 만지면 강력한 힘을 얻을 수 있을 것 같습니다.
+An altar haunted with unnamed power. Feels like it will grant strength when you touch it.
+```
+
+Tags: All, Worship, Knowledge
+
+### Barehand:
+
+```
+제단을 만져봅시다…
+Lay your hands on the altar…
+```
+
+| effect type     | effect       | Chance  | String | 
+| :--------- |  :--------------------------------- | :------ | :---------------------------- | 
+| Effect | Party Blight Resist +20% | 100% | `아주 밝은 힘이 원정대원들을 감쌉니다!`<br/>`An effervescent power surrounds the heroes!` |
 
 # Obstacles
 
