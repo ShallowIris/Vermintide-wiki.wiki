@@ -226,16 +226,16 @@ _Cannot be used with other dice trinkets_
 
 [[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/inv_trinket%2Bskaven_dice.png]]
 
+> ACC +3, CRIT +3%<br/>
+> Base chance to earn trinkets from Gambling: +3<br/>
+> Base chance to earn money from Gambling: +3<br/>
 > On Hit:<br/>
 > 1) About 1/6 Chance to Party Heal for 5%<br/>
 > 2) About 1/6 Chance to Party SPD +3<br/>
 > 3) About 1/6 Chance to Stun Target Regardless of Resistance<br/>
 > 4) About 1/6 Chance to Party CRIT +4%<br/>
 > 5) About 1/6 Chance to Party DMG +13%<br/>
-> 6) About 1/6 Chance to Party PROT -20%, DMGRECV +20%<br/>
-> ACC +3, CRIT +3%<br/>
-> Base chance to earn trinkets from Gambling: +3<br/>
-> Base chance to earn money from Gambling: +3
+> 6) About 1/6 Chance to Party PROT -20%, DMGRECV +20%
 
 ### 워프스톤 반지 (Warpstone Ring)
 
