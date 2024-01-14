@@ -1,4 +1,4 @@
-Every trinket is limited to 3 per estate unless stated otherwise.
+Every trinket is limited to 2 per estate unless stated otherwise.
 
 # Common
 
@@ -35,8 +35,6 @@ _Cannot be used with other dice trinkets_
 
 ### 누군가의 캣닢 (Someone's Catnip)
 
-**Limit: 2 per estate**
-
 [[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/inv_trinket%2Bsomeones_catnip.png]]
 
 > Horror Received -33%<br/>
@@ -45,8 +43,6 @@ _Cannot be used with other dice trinkets_
 
 ### 유리병 받침대 (Rack of Glass Vials)
 
-**Limit: 2 per estate**
-
 [[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/inv_trinket%2Brack_of_vial.png]]
 
 > Blight Duration +33%<br/>
@@ -54,6 +50,8 @@ _Cannot be used with other dice trinkets_
 > Heal Skill -25%
 
 ### 발효된 청어 (Fermented Herring)
+
+**Limit: 3 per estate**
 
 [[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/inv_trinket%2Bfermented_herring.png]]
 
@@ -88,8 +86,6 @@ _Cannot be used with other dice trinkets_
 
 [[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/inv_trinket%2Bhandy_flayer.png]]
 
-**Limit: 2 per estate**
-
 > CRIT +10%
 
 ### 사격학교 안내서 (Firearms Training Textbook)
@@ -105,8 +101,6 @@ _Cannot be used with other dice trinkets_
 
 [[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/inv_trinket%2Bratscope_sight.png]]
 
-**Limit: 2 per estate**
-
 > Torch Above or 51: DMG -10%, ACC -25<br/>
 > Torch Below or 50: ACC +15<br/>
 > Torch Below or 25: CRIT +10%, Scouting Chance +10%<br/>
@@ -115,8 +109,6 @@ _Cannot be used with other dice trinkets_
 ### 고든의 족쇄 (Gordon’s Fetter)
 
 [[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/inv_trinket%2Bgordons_fetter.png]]
-
-**Limit: 2 per estate**
 
 > SPD -2<br/>
 > Dodge -5<br/>
