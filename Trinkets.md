@@ -11,8 +11,9 @@ _Cannot be used with other dice trinkets_
 > Base chance to earn trinkets from Gambling: +3<br/>
 > Base chance to earn money from Gambling: +3<br/>
 > On Attack, one of three buffs is applied to the party:
->> SPD +1 (1/2 chance)<br/>
->> DMG +5% (1/2 chance)<br/>
+>> SPD +2 (1/3 chance)<br/>
+>> DMG +10% (1/3 chance)<br/>
+>> CRT +3% (1/3 chance)
 
 ### 스케이븐 고서 (Skaven Tome)
 
@@ -222,12 +223,12 @@ _Cannot be used with other dice trinkets_
 > Base chance to earn trinkets from Gambling: +3<br/>
 > Base chance to earn money from Gambling: +3<br/>
 > On Hit:<br/>
-> 1) About 1/6 Chance to Party Heal for 5%<br/>
-> 2) About 1/6 Chance to Party SPD +3<br/>
-> 3) About 1/6 Chance to Stun Target Regardless of Resistance<br/>
-> 4) About 1/6 Chance to Party CRIT +4%<br/>
-> 5) About 1/6 Chance to Party DMG +13%<br/>
-> 6) About 1/6 Chance to Party PROT -20%, DMGRECV +20%
+> 1) 1/6 Chance to Self Heal 5
+> 2) 1/6 Chance to Self SPD +5 until next turn
+> 3) 1/6 Chance to Stun Target Regardless of Resistance
+> 4) 1/6 Chance to Self CRIT +5% until next turn
+> 5) 1/6 Chance to Self DMG +20% until next turn
+> 6) 1/6 Chance to Self PROT -20%, DMGRECV +20% until next turn
 
 ### 워프스톤 반지 (Warpstone Ring)
 
