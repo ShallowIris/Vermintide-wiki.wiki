@@ -9,15 +9,8 @@ CoM Random Quirks: 22, Pos 11, Neg 9, Dis 2 (Base Chance 1)
 
 # Warpstone Addiction (WSA)
 
-[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/warpstone_addiction.png]]
-
-If infected, start from Exposed (Stage 2)
-
-* Stage 1 - Radiating
-* Stage 1' - Warped
-* Stage 2 - Exposed
-* Stage 2' - Enlaced
-* Stage 3 - Corrupted
+* Stage 1 - Exposed
+* Stage 2 - Radiating
 * Upon using a cure - Tended
 
 ## Warpstone
@@ -32,77 +25,40 @@ If infected, start from Exposed (Stage 2)
 
 ### Effect without Warpstone Addiction:
  
-* Blight / Stun Chance +10% (3 rds), Stress +5
-* No chance to catch WSA in 1st usage. If used for 2nd time in the same quest, 100% chance to catch WSA.
-* From 3rd usage and onward, +10 Stress, with 100% chance to catch WSA and without buffs.
-
-### Warped Effect: 
-* Blight / Stun Chance +10% (3 rds), 3 HP Damage
-
-### Enlaced Effect: 
-* Evolve to Radiating
+* Warpstone will give your hero Warpstone Addiction, ignoring their disease resist. Using Warpstone is the only way to contact Addiction.
+* Your hero's stress will be increased by 7.
 
 ### Radiating Effect: 
-* Evolve to Warped
+* Increase the duration of Radiating by 4 rounds. You can only increase this duration once per combat.
 
 ### Exposed Effect: 
-* Evolve to Enlaced
+* Evolve to Radiating
 
-### Corrupted Effect: 
-* Evolve to Exposed
-
-## How to get infected: 
-1) Globadier, Warpfire Thrower, Ratling Gunner, Doomwheel Skills - 20% chance (Globadier: 10%)
-2) Effect from Warpstone
-3) Upon interacting with Warpstone Ore curio
+### Tended Effect:
+* Increase SPD by 1 for 3 rounds.
 
 ## How to Cure:
-1) Cures (a la CC) - Killing Plague Priest will give you 12 cures. 2nd Veteran Quest in Corrupted Hamlet too.
-2) Sanitarium - After defeating Champion Priest, it is possible to remove Addiction in the Sanitarium.
+1) Cures (a la CC) - Killing Plague Priest will give you 3 cures. 2nd Veteran Quest in Corrupted Hamlet too.
+2) Time - In Exposed state, Addiction will last 12~14 rounds.
 
 ## Actout
 
 ### 1. Radiating:
-1) Nothing - base chance 93
-2) Upon turn start - party wide stress ("BarkStress") - base chance 3
-3) Upon turn start - buff party (spd +1, blight resist -15%) - base chance 4
+1) nothing - base chance 65
+2) Upon turn start - party wide stress ("BarkStress") - base chance 5
+3) Upon turn start - buff party (spd +1, blight resist -15%) - base chance 10
+4) Upon turn start - buff self (Stress -10, HP DMG 3) - base chance 10
+6) Upon turn start - buff one companion (spd +3, Acc +10) and afflict them with WSA - base chance 10
 
-### 1'. Warped:
-1) nothing - base chance 87
-2) Upon turn start - party wide stress ("BarkStress") - base chance 3
-3) Upon turn start - buff party (spd +2, blight 1 * 3rds (500% base)) - base chance 3
-4) Upon turn start - buff self (Stress -10, HP DMG 3) - base chance 3
-5) Upon turn start - attack ally (Max HP 5%, Stun 120%) - base chance 2
-6) Upon turn start - buff one companion (spd +3, Acc +10) and afflict them with WSA - base chance 2
-
-### 2. Exposed:
+### 2. Exposed, Tended:
 1) nothing - base chance 100
-
-### 2'. Enlaced:
-1) nothing - base chance 84
-2) random command - base chance 4
-3) Upon turn start - attack ally (Max HP 15%) - base chance 4
-4) Upon turn start - buff self (stress -5, HP heal 3) - base chance 8
-
-### 3. Corrupted:
-1) nothing - base chance 72
-2) Upon turn start - party wide stress - base chance 9
-3) ignore command - base chance 3
-4) random command - base chance 6
-5) Upon turn start - self damage (Max HP 10%) - base chance 5
-6) Upon turn start - attack ally (Max HP 15%) - base chance 5
-8) Reject Heal, Buff, Camping Meal, Camp skill usage/receiving buff from camp skills - 33% chance
-9) Forced interaction with Warpstone Ore and Doomwheel Curio - 17% chance
 
 ## Effects according to stage
 | id                               | positive                                                                                      | negative                                                                                                                                                                                                                                                                            | imcompatible | duration   | 
 | :------------------------------- | :-------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------| :-------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| WSA - Radiating | `spd +1`<br/>`stun/blight chance +0.1`                                                                                      | `stress recv +0.15`<br/>`blight res -0.1`                                                                                                                                                                                                                                             |  CC <br/> Other WSAs <br/> Darkwraith, Pelagic <br/> Shivering (Mountain)  | 31 ~ 49 rds   |
-| WSA - Warped  | `spd +3`<br/>`stun +0.1`<br/>`blight +0.15`<br/>`bleed +0.15`<br/>`debuff +0.15` | `stress recv +0.15` <br/>`blight res -0.1`                                                                                                                                                                                                                                                                   |  CC <br/> Other WSAs <br/> Darkwraith, Pelagic <br/> Shivering (Mountain)   |  12 ~ 15 rds   |
-| WSA - Exposed   |  | `stress recv +0.1`<br/>`blight res -0.1`                                                                                                                                                                                                                               | CC <br/> Other WSAs <br/> Darkwraith, Pelagic <br/> Shivering (Mountain)  | 41 ~ 59 rds<br/>+200rds if not in vmt_mine    |
-| WSA - Enlaced   |  `spd +2`<br/>`dmg +0.15`                                                                                         | `stress recv +0.1`<br/>`blight res -0.1`                                                                                                                                                                                                                               | CC <br/> Other WSAs <br/> Darkwraith, Pelagic <br/> Shivering (Mountain)  |  12 ~ 15 rds    |
-| WSA - Corrupted    |                                                                                               | `stress recv p +0.5`<br/>`resolve check p -0.2`<br/>`blight res -0.3`<br/>`max_hp p -0.2`<br/>`spd -4`                                                                                                                                                                              | CC <br/> Other WSAs <br/> Darkwraith, Pelagic <br/> Shivering (Mountain) |  indefinite    |
-| WSA - Tended    |   | `blight res -0.1`                                                                                                                                                                              | Other WSAs |  indefinite    |
+| WSA - Radiating | `spd +3`<br/>`ALL Skill chance +0.1`<br/>`DMG +20%`                                                                                      |                                                                                                                                                                                                                                |  CC <br/> Other WSAs <br/> Darkwraith, Pelagic <br/> Shivering (Mountain)  | 12 ~ 14 rds   |
+| WSA - Exposed   | `spd +1`<br/>`DMG +15%` | `stress recv +0.15`                                                                                                                                                                                                                              | CC <br/> Other WSAs <br/> Darkwraith, Pelagic <br/> Shivering (Mountain)  | 41 ~ 59 rds<br/>+200rds if not in vmt_mine    |
+| WSA - Tended    |  `spd +1`<br/>`DMG +10%` |                                                                                                                                                                            | Other WSAs |  indefinite    |
 
 * 20 rds passes when in hamlet
 
