@@ -403,7 +403,7 @@ DM_weeping_blade cannot be used more than once per round.
 
 `Thoughtless Rolling Doom: Kill - type man`
 
-`Zzzzap: Blight - 100%/120%/140% * 3/4/5/ * 3rds, Disease - warp_stone_addiction_exposed * 20%`
+`Zzzzap: Blight - 100%/120%/140% * 3/4/5/ * 3rds`
 
 `Overheat: Torch Increase - 50`
 
@@ -433,7 +433,7 @@ DM_weeping_blade cannot be used more than once per round.
 
 `Thoughtless Rolling Doom: Health Damage - 10/14/18 * performer, Kill - type man`
 
-`Zzzap Zzzap: Blight - 100%/120%/140% * 3/4/5 * 3rds, Damage - performer * 5/7/9, Disease - warp_stone_addiction_exposed * 20%`
+`Zzzap Zzzap: Blight - 100%/120%/140% * 3/4/5 * 3rds, Damage - performer * 5/7/9`
 
 `Relax: Heal - performer * 10/15/20`
 
@@ -591,11 +591,11 @@ DM_weeping_blade cannot be used more than once per round.
 > | "spread_rot_n_decay" | "ranged" | 98.75% | 3 3  | 0%    | 4321    | ~1234   | "GD RnD Blight 3"<br/>"GD RnD Blight PerfGrp 3"<br/>"GD RnD WSA Infection"                                           |       |
 > | "spread_rot_n_decay" | "ranged" | 112.5% | 5 5  | 0%    | 4321    | ~1234   | "GD RnD Blight 5"<br/>"GD RnD Blight PerfGrp 5"<br/>"GD RnD WSA Infection"                                           |       |
 
-` Globes to Behind: Blight - 100/120/140% * 2/3/4 * 3rds, Buff - dmg +50% * vs Mark, Stress - 5, Disease - 20% * warp_stone_addiction_exposed, Pull - 80/100/120% * 2`
+` Globes to Behind: Blight - 100/120/140% * 2/3/4 * 3rds, Buff - dmg +50% * vs Mark, Stress - 8 Pull - 80/100/120% * 2`
 
-` Globes to Front: Blight - 100/120/140% * 2/3/4 * 3rds, Buff - dmg +50% * vs Mark, Stress - 5, Disease - 20% * warp_stone_addiction_exposed`
+` Globes to Front: Blight - 100/120/140% * 2/3/4 * 3rds, Buff - dmg +50% * vs Mark, Stress - 8
 
-` Spread Rot N Decay: Blight - 100/120/140% * 2/3/4 * 3rds, Blight performer group - 150%/170%/190% * 4/5/6 * 3rds, Disease - 20%  * warp_stone_addiction_exposed`
+` Spread Rot N Decay: Blight - 100/120/140% * 2/3/4 * 3rds, Blight performer group - 150%/170%/190% * 4/5/6 * 3rds
 
 </details>
 
@@ -678,14 +678,8 @@ DM_weeping_blade cannot be used more than once per round.
 
 > | .id                       | .type    | .atk   | .dmg  | .crit | .launch | .target | .effect                                  | .misc                                     |
 > | :------------------------ | :------- | :----- | :---- | :---- | :------ | :------ | :--------------------------------------- | :---------------------------------------- |
-> | "bless_of_regeneration"   |          |        |       |       | 4321    | @1234   | "GS PH3 BoR Cure"<br/> "GS PH3 BoR Buff" | .heal 15 15<br/> .self_target_valid false |
-> | "the_horned_rat_want_you" | "ranged" | INF    |       | N/A   | 4321    | 12      | "GS HRB Control"                         | .ignore_stealth true                      |
 > | "warp_lightning"          | "ranged" | 122.5% | 8 16  | 15%   | 4321    | 1234    | "GS WPL Destealth"<br/> "GS WPL Stun"    | .ignore_stealth true                      |
-> | "wither"                  | "ranged" | 122.5% | 15 15 | 5%    | 4321    | 1234    | "GS Wither Debuff Dmg"                   | .ignore_stealth true                      |
-
-`Bless of Regeneration: Cure - on miss true, Buff - atk 10% * crit 3% * combat end`
-
-`The Horned Rat Want You You: Control - inf rds(unless get critical hit, or dead) * on miss true`
+> | "wither"                  | "ranged" | 122.5% | 12 12 | 5%    | 4321    | 1234    | "GS Wither Debuff Dmg"                   | .ignore_stealth true                      |
 
 `Warp Lightning: Unstealth, Stun - 150% * 1 rds`
 
@@ -696,8 +690,6 @@ DM_weeping_blade cannot be used more than once per round.
 <details><summary>AI & ATTRIBUTES</summary>
 
 ***Warpfire Projectors***: *No one is skilled with warp stone like grey seer*. Wither and Warp lightning ignore stealth. Futhermore warp lightning unstealth target.
-
-***Envoy of the Great Horned Rat***: *As envoy of the great horned rat, he carries out the great will. As he known...* When skavenblights unit get useless(when rat ogre bone breaker is dead & council guards are dead or remain just one unit while over 5 rounds), he takes power of the great one or *someone who mimic himslef as the great one*(100 damgage unguardable with 500 stress to target).
 
 > `the one is waiting & face the one: If all heroes are afflicted - the most stressed, else - the least stressed`
 
@@ -737,19 +729,12 @@ DM_weeping_blade cannot be used more than once per round.
 
 > | .id                     | .chance |
 > | :---------------------- | :------ |
-> | "bless_of_regeneration" | 5       |
 > | "warp_lightning"        | 1       |
 > | "wither"                | 2       |
-
-***MAGIC: MADNESS***: At 1st round in 3rd Phase, he allure one hero if there are more than 4 heroes. If he is alone and there are 4 heroes on other side, he case another discords. However this magic take a lot of essense of warp stone, so it targets just heroes in 1st and 2nd rank and who has lower debuff resistance.
-
-> `If all heroes afflicted: the one who has least debuff resistance +10, else one +1 target chance. Else if, the one who has least debuff resistance +7, the least stressed +2, random +1`
 
 ***Warp-amulet***: To keep discord around heroes, he uses his warp-amulet for allured one not for himself.
 
 ***Yet Addicted***: Warp Lightning cannot target the stunned one.
-
-***Fear Not the Strife***: Heroes will always CRIT the allured hero, thereby always unalluring them with a single attack.
 
 ---
 
@@ -972,7 +957,7 @@ DM_weeping_blade cannot be used more than once per round.
 
 > |         | hp  | def    | prot | spd | stun_res | poison_res | bleed_res | debuff_res | move_res |
 > | :------ | :-- | :----- | :--- | :-- | :------- | :--------- | :-------- | :--------- | :------- |
-> | darkest | 400  | 0%  | 10%   | -13   | 125%      | 40%        | 40%       | 90%        | 500%     |
+> | darkest | 400  | 0%  | 0%   | -13   | 125%      | 60%        | 60%       | 90%        | 500%     |
 
 </details>
 
@@ -980,30 +965,29 @@ DM_weeping_blade cannot be used more than once per round.
 
 > | .id           | .type    | .atk    | .dmg | .crit | .launch | .target | .effect                                                                                                                                          | .misc                                               |
 > | :------------ | :------- | :------ | :--- | :---- | :------ | :------ | :----------------------------------------------------------------------------------------------------------------------------------------------- | :-------------------------------------------------- |
-> | "hyperfast_metabolism" | - | - |  -  | -  | 4321    | Self   | "HPA Metabolism Bleed Res Buff"<br/>"HPA Metabolism Blight Res Buff"<br/>"HPA Metabolism PROT Buff" | Only one of three buffs is applied per round |
-> | "avalanche_of_flesh" | - | - |  -  | -  | 4321    | Self   | "HPA Avalanche Summon"<br/>"HPA Avalanche DMG Perf"<br/>"HPA False Attr Daze"<br/>"HPA Disable Daze" | Shared cooldown of 3rds with ravenous_feast, via fake effect + disable_attribute  |
-> | "ravenous_feast_heart" | - | - |  -  | -  | 4321    | @1234   | "HPA Feast Heart Transfer Bleed"<br/>"HPA Feast Heart Transfer Blight"<br/>"HPA Feast Kill Target"<br/>"HPA Feast Heart Heal"<br/>"HPA False Attr Daze"<br/>"HPA Disable Daze"  |  .self_target_valid false<br/>.is_knowledgeable false<br/>Shared cooldown       |
-> | "ravenous_feast_liver" | - | - |  -  | -  | 4321    | @1234   | "HPA Feast Kill Target"<br/>"HPA Feast Liver Heal Cure"<br/>"HPA False Attr Daze"<br/>"HPA Disable Daze"  |  .self_target_valid false<br/>.is_knowledgeable false<br/>Shared cooldown         |
-> | "ravenous_feast_rib" | - | - |  -  | -  | 4321    | @1234   | "HPA Feast Kill Target"<br/>"HPA Feast Rib DMG Perf"<br/>"HPA False Attr Daze"<br/>"HPA Disable Daze"  |  .self_target_valid false<br/>.is_knowledgeable false<br/>Shared cooldown     | 
-> | "hpa_terrifying" | "ranged" | INF |  N/A  | N/A   | 4321    | 1234   | "HPA Terrifying Stress DoT"<br/>"HPA Perf DoT Heal" |  .ignore_stealth true   |
-> | "hpa_flailing_fist" | "melee" | 105% |  6 9  | 12%   | 4321    | 1234   | "HPA Flail Stun"<br/>"HPA Flail DoT Shuffle"<br/>"HPA Perf DoT Heal" |  .ignore_protection true    |
-> | "hpa_trample" | "melee" | 105% |  6 9  | 12%   | 4321    | 1234   | "HPA Trample Stun"<br/>"HPA Perf DoT Heal" |  .ignore_protection true    |
-> | "hpa_too_horrible_to_die_alive" | -  | -  | -  | -    | 4321   | Self   | "HPA False Attr Tag"<br/>"HPA Horrible Refresh"<br/>"HPA Horrible Healp"     | .is_knowledgeable false<br/>blocked after using once |
+> | "avalanche_of_flesh" | - | - |  -  | -  | 4321    | Self   | "HPA Avalanche Summon"<br/>"HPA Avalanche DMG Perf"<br/>"HPA False Attr Daze"<br/>"HPA Disable Daze" | Summoning organs with a specified order  |
+> | "ravenous_feast_heart" | - | - |  -  | -  | 4321    | @1234   | "HPA Feast Heart Transfer Bleed"<br/>"HPA Feast Heart Transfer Blight"<br/>"HPA Feast Kill Target"<br/>"HPA Feast Heart Heal"<br/>"HPA False Attr Daze"<br/>"HPA Disable Daze"  |  <br/>Shared cooldown       |
+> | "ravenous_feast_liver" | - | - |  -  | -  | 4321    | @1234   | "HPA Feast Kill Target"<br/>"HPA Feast Liver Heal Cure"<br/>"HPA False Attr Daze"<br/>"HPA Disable Daze"  |  .self_target_valid false<br/>Shared cooldown         |
+> | "ravenous_feast_rib" | - | - |  -  | -  | 4321    | @1234   | "HPA Feast Kill Target"<br/>"HPA Feast Rib DMG Perf"<br/>"HPA False Attr Daze"<br/>"HPA Disable Daze"  |  .self_target_valid false<br/>Shared cooldown     | 
+> | "hpa_terrifying" | "ranged" | INF |  N/A  | N/A   | 4321    | 1234   | "HPA Terrifying Stress DoT"<br/>"HPA Terrifying Push" |  .ignore_stealth true   |
+> | "hpa_flailing_fist" | "melee" | 105% |  8 11  | 12%   | 4321    | 1234   |  |      |
+> | "hpa_trample" | "melee" | 105% |  8 11  | 12%   | 4321    | 1234   | "HPA Trample Stun" |      |
+> | "hpa_too_horrible_to_die_alive" | -  | -  | -  | -    | 4321   | Self   | "HPA False Attr Tag"<br/>"HPA Horrible Refresh"<br/>"HPA Horrible Healp"     | blocked after using once, resurrection |
 > | "hpa_too_horrible_to_die_emerge" | -  | -  | -  | -    | 4321    | Self   | "HPA Horrible Summon CRW"<br/>"HPA Horrible Summon CRH"<br/>"HPA Kill Self"       | .is_knowledgeable false |
 
-`HPA Avalanche Summon: summons one spawn, with 1/3 chance respectively`
+`HPA Avalanche Summon:
+90% HP: Rib, +100% blight amount received on HPA upon death
+70% HP: Liver, +100% bleed amount received on HPA upon death
+50% HP: Heart, disable Terrifying Form upon death`
 
-`Upon eating: 
-heart - 50 heal, transfer DoT from Heart to Hellpit Abom
-liver - 25 heal, cure DoT
-rib - 10 DMG to Hellpit Abom
+`Upon eating:
+rib - 50 damage upon eat
+liver - 50 heal, cures DoT upon eat
+heart - 100 heal upon eat, transfer DoT to Hell Pit Abomination
 `
-
-`Upon using terrifying, flailing fist, trample: 4 * 3rds Heal over time, 33% chance`
-
 `Stun: 140% chance`
 
-`Shuffle: 150% chance`
+`Shuffle and push: 150% chance`
 
 </details>
 
@@ -1011,11 +995,10 @@ rib - 10 DMG to Hellpit Abom
 
 > | .id             | .chance | cond                 |
 > | :-------------- | :------ | :------------------- |
-> | "hyperfast_metabolism" | -       | Used as a bonus initiative at the start of a turn  |
-> | "avalanche_of_flesh"  | 4294967295       | monsters_max: 1 |
-> | "ravenous_feast"  | 4294967295       | if heart/liver/rib is alive + Performer HP below 0.5 |
-> | "hpa_terrifying"    | 65535       |      |
-> | "hpa_flailing_fist"    | 1       |  non_stunned_heroes_min: 1    |
+> | "avalanche_of_flesh"  | rib > liver > heart       | monsters_max: 1 |
+> | "ravenous_feast"  | 4294967295       | if heart/liver/rib is alive and 2 rounds have passed after summon |
+> | "hpa_terrifying"    | 4096       |      |
+> | "hpa_flailing_fist"    | 1       |      |
 > | "hpa_trample"    | 1       |  non_stunned_heroes_min: 1    |
 > | "hpa_too_horrible_to_die"    | -       |  used as a normal initiative if HP below 0.1% (at 0 HP)    |
 
@@ -1023,7 +1006,7 @@ rib - 10 DMG to Hellpit Abom
 
 ***Stunned Target Preference***: 0.001 base chance for flailing fist, and trample to target a stunned hero.
 
-***Stun Target Preference***: 65536 base chance for flailing fist to target a hero with lowest stun resistance.
+***Mark Target Preference***: 2 base chance for trample and flailing fist to target marked heroes.
 
 </details>
 
@@ -1047,11 +1030,11 @@ rib - 10 DMG to Hellpit Abom
 
 > | .id               | .type   | .atk  | .dmg | .crit | .launch | .target | .effect                                                                                     | .misc                                  |
 > | :---------------- | :------ | :---- | :--- | :---- | :------ | :------ | :------------------------------------------------------------------------------------------ | :------------------------------------- |
-> | "vigorous_beating"     | "ranged" | 105% | -  | 5%    | 4321      | ~1234      | "HPH Beating StressRecv Debuff" "HPH Beating Worries" "HPH Beating Stress"                                                                      | .move 0 2                              |
+> | "vigorous_beating"     | "ranged" | 105% | -  | 5%    | 4321      | ~1234      | "HPH Beating StressRecv Debuff" "HPH Beating Worries" "HPH Beating Stress"                                                                      |                              |
 
 `Stress Received Debuff: 150% base chance, +20%`
 
-`Stress 5 Dealt, applied after debuff roll`
+`Stress 6 Dealt, applied after debuff roll`
 
 `Worries: 1% chance, crit roll is not applied to chance`
 
@@ -1063,7 +1046,7 @@ rib - 10 DMG to Hellpit Abom
 > | :---------------- | :------ |
 > | "vigorous_beating"    | 1       |
 
-`Hell Pit Abomination heals 50 HP & absorbs heart's DoT upon eating it.`
+`Hell Pit Abomination heals 100 HP & absorbs heart's DoT upon eating it.`
 
 ---
 
@@ -1089,7 +1072,7 @@ rib - 10 DMG to Hellpit Abom
 
 > | .id               | .type   | .atk  | .dmg | .crit | .launch | .target | .effect                                                                                     | .misc                                  |
 > | :---------------- | :------ | :---- | :--- | :---- | :------ | :------ | :------------------------------------------------------------------------------------------ | :------------------------------------- |
-> | "restless_dispersion"     | "melee" | 105% | 1 1  | 5%    | 4321      | ~12, ~23, ~34      | "HPL Dispersion Blight"                                                                      |           |
+> | "restless_dispersion"     | "melee" | 105% | 3 3  | 5%    | 4321      | ~12, ~23, ~34      | "HPL Dispersion Blight"                                                                      |           |
 
 `Blight: 5 * 3rds, 150% base chance`
 
@@ -1101,7 +1084,7 @@ rib - 10 DMG to Hellpit Abom
 > | :---------------- | :------ |
 > | "restless_dispersion"    | 1       |
 
-`Hell Pit Abomination heals 25 HP & cures DoT upon eating it.`
+`Hell Pit Abomination heals 50 HP and cures DoT upon eating it.`
 
 ---
 
@@ -1127,7 +1110,7 @@ rib - 10 DMG to Hellpit Abom
 
 > | .id               | .type   | .atk  | .dmg | .crit | .launch | .target | .effect                                                                                     | .misc                                  |
 > | :---------------- | :------ | :---- | :--- | :---- | :------ | :------ | :------------------------------------------------------------------------------------------ | :------------------------------------- |
-> | "unbounded_relaxation"     | "ranged" | 105% | 2 2  | 5%    | 4321      | 1234     | "HPR Relaxation Bleed"                                                                      |           |
+> | "unbounded_relaxation"     | "ranged" | 105% | 7 7  | 5%    | 4321      | 1234     | "HPR Relaxation Bleed"                                                                      |           |
 
 `Bleed: 10 * 3rds, 150% base chance`
 
@@ -1139,72 +1122,9 @@ rib - 10 DMG to Hellpit Abom
 > | :---------------- | :------ |
 > | "unbounded_relaxation"    | 1       |
 
-`Hell Pit Abomination is inflicted with 10 HP DMG upon eating it.`
+`Hell Pit Abomination is inflicted with 50 HP DMG upon eating it.`
 
 ---
-
-</details>
-
----
-
-## Rat Ogre Rage
-
-[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/rat_ogre_rage.png]]
-
-<details><summary>STAT</summary>
-
->**TYPE**: RAT, ELDRITCH<br/>**INITIATIVE**: 1 per rds<br/>**SIZE**: 2
-
-> |          | hp  | def    | prot | spd | stun_res | poison_res | bleed_res | debuff_res | move_res |
-> | :------- | :-- | :----- | :--- | :-- | :------- | :--------- | :-------- | :--------- | :------- |
-> | veteran  | 86  | 8.75%  | 0%   | 2   | 75%      | 40%        | 40%       | 50%        | 120%     |
-> | champion | 122 | 22.50% | 0%   | 3   | 95%      | 60%        | 60%       | 70%        | 140%     |
-
-</details>
-
-<details><summary>SKILL</summary>
-
-> | .id             | .type   | .atk   | .dmg  | .crit | .launch | .target | .effect                                                       | .misc                |
-> | :-------------- | :------ | :----- | :---- | :---- | :------ | :------ | :------------------------------------------------------------ | :------------------- |
-> | "battlecry"     |         | INF    |       |       | 4321    | ~1234   | "ROR BTC Debuff DmgRecv"<br/>"ROR BTC Debuff DmgRecv PerfGrp" | .ignore_stealth true |
-> | "battlecry"     |         | INF    |       |       | 4321    | ~1234   | "ROR BTC Debuff DmgRecv"<br/>"ROR BTC Debuff DmgRecv PerfGrp" | .ignore_stealth true |
-> | "cowered_blow"  | "melee" | 98.75% | 6 10  | 4%    | 43      | 1       | "ROR Armor Piercing 30p"<br/>"ROR BLO Push 3"<br/>"ROR BLO Bleed 3"                        | .move 0 2            |
-> | "cowered_blow"  | "melee" | 112.5% | 7 15  | 5%    | 43      | 1       | "ROR Armor Piercing 30p"<br/>"ROR BLO Push 5"<br/>"ROR BLO Bleed 5"                        | .move 0 2            |
-> | "powerful_blow" | "melee" | 98.75% | 8 15  | 11%   | 43      | 1       | "ROR Armor Piercing 30p"<br/>"ROR BLO Push 3"<br/>"ROR BLO Bleed 3"                        | .move 0 2            |
-> | "powerful_blow" | "melee" | 112.5% | 11 20 | 12%   | 43      | 1       | "ROR Armor Piercing 30p"<br/>"ROR BLO Push 5"<br/>"ROR BLO Bleed 5"                        | .move 0 2            |
-> | "ttaapp"        | "melee" | 98.75% | 4 9   | 6%    | 1       | 12      | "ROR Armor Piercing 30p"<br/>"ROR TMP Stun 3"                              
-> | "ttaapp"        | "melee" | 112.5% | 8 15  | 7%    | 1       | 12      | "ROR Armor Piercing 30p"<br/>"ROR TMP Stun 5"                              |                      |
-> | "tthhuummpp"    | "melee" | 98.75% | 6 14  | 16%   | 1       | 12      | "ROR Armor Piercing 30p"<br/>"ROR TMP Stun 3"                              |                      |
-> | "tthhuummpp"    | "melee" | 112.5% | 12 24 | 17%   | 1       | 12      | "ROR Armor Piercing 30p"<br/>"ROR TMP Stun 5"                              |                      |
-c
-`battle cry: Debuff - 200% * damage received percent 10% * combat end * not removable * on miss true, Debuff - performer group * 200% * damage received percent 10% * combat end * not removable * on miss true`
-
-`powerful blow/cowered blow: Push - 120/140% * 3, Bleed - 120/140% * 2/3 * 3rds, Ignores 30% of PROT`
-
-`tthhuummpp/ttaapp: Stun - 120/140% * 1, Ignores 30% of PROT`
-
-</details>
-
-<details><summary>AI & ATTRIBUTES</summary>
-
-> | .id             | .chance | cond                 |
-> | :-------------- | :------ | :------------------- |
-> | "powerful_blow" | 1       |                      |
-> | "cowered_blow"  | 1       | if below 40% HP      |
-> | "tthhuummpp"    | 1       |                      |
-> | "ttaapp"        | 1       | if below 40% HP      |
-
-***Battle Cry***: At first round, if not stunned then this unit uses battle cry which both heroes and monsters get more damage. If stunned, nothing happens.
-
-***Fragile***: When at 40% HP or lower, this unit will get weakened using cowered_blow/ttaapp instead of powerful_blow/tthhuummpp.
-
-***Mark Target Preference***: Marked heroes will get +3 targeting chance.
-
-***Stun Target Preference***: Stunned heroes will get -3.999 target chance of tthhummpp/ttaapp.
-
----
-
-</details>
 
 ## Rat Ogre Sly
 
@@ -1216,9 +1136,9 @@ c
 
 > |            | hp  | def    | prot | spd | stun_res | poison_res | bleed_res | debuff_res | move_res |
 > | :--------- | :-- | :----- | :--- | :-- | :------- | :--------- | :-------- | :--------- | :------- |
-> | apprentice | 45  | 0.00%  | 0%   | 10  | 100%     | 20%        | 20%       | 30%        | 100%     |
-> | veteran    | 65  | 8.75%  | 0%   | 11  | 120%     | 40%        | 40%       | 50%        | 120%     |
-> | champion   | 92 | 22.50% | 0%   | 12  | 140%     | 60%        | 60%       | 70%        | 140%     |
+> | apprentice | 58  | 0.00%  | 0%   | 8  | 50%     | 20%        | 20%       | 30%        | 100%     |
+> | veteran    | 86  | 8.75%  | 0%   | 9  | 70%     | 40%        | 40%       | 50%        | 120%     |
+> | champion   | 122 | 22.50% | 0%   | 10  | 90%     | 60%        | 60%       | 70%        | 140%     |
 
 </details>
 
@@ -1226,17 +1146,18 @@ c
 
 > | .id           | .type    | .atk    | .dmg | .crit | .launch | .target | .effect                                                                                                                                          | .misc                                               |
 > | :------------ | :------- | :------ | :--- | :---- | :------ | :------ | :----------------------------------------------------------------------------------------------------------------------------------------------- | :-------------------------------------------------- |
-> | "beasts_roar" | "ranged" | 92.5% |      | N/A   | 4321    | ~1234   | "ROS BRO Debuff Dmg 1"<br/>"ROS BRO Debuff Stress Recv 1"<br/>"ROS BRO Stress Dot"<br/>"ROS BRO Buff Spd Perf"<br/>"ROS BRO Debuff StunRes Perf" | .starting_cooldown 2                                |
-> | "beasts_roar" | "ranged" | 98.75% |      | N/A   | 4321    | ~1234   | "ROS BRO Debuff Dmg 3"<br/>"ROS BRO Debuff Stress Recv 3"<br/>"ROS BRO Stress Dot"<br/>"ROS BRO Buff Spd Perf"<br/>"ROS BRO Debuff StunRes Perf" | .starting_cooldown 2                                |
-> | "beasts_roar" | "ranged" | 112.5%  |      | N/A   | 4321    | ~1234   | "ROS BRO Debuff Dmg 5"<br/>"ROS BRO Debuff Stress Recv 5"<br/>"ROS BRO Stress Dot"<br/>"ROS BRO Buff Spd Perf"<br/>"ROS BRO Debuff StunRes Perf" | .starting_cooldown 2                                |
-> | "beasts_rush" | "melee"  | 82.5%   | 1 1  | 5%    | 4321    | ~1234   | "ROS BRU Shuffle Party 1"                                                                      | .move 0 2 .starting_cooldown 1 .ignore_stealth true |
-> | "beasts_rush" | "melee"  | 88.75%  | 2 2  | 7%    | 4321    | ~1234   | "ROS BRU Shuffle Party 3"                                                                      | .move 0 2 .starting_cooldown 1 .ignore_stealth true |
-> | "beasts_rush" | "melee"  | 102.5%  | 4 4  | 9%    | 4321    | ~1234   | "ROS BRU Shuffle Party 5"                                                                      | .move 0 2 .starting_cooldown 1 .ignore_stealth true |
+> | "beasts_roar" | "ranged" | 92.5% |      | N/A   | 4321    | ~1234   | "ROS BRO Debuff Dmg 1"<br/>"ROS BRO Debuff Stress Recv 1"<br/>"ROS BRO Stress Dot"<br/>"ROS BRO Buff Spd Perf" |                               |
+> | "beasts_roar" | "ranged" | 98.75% |      | N/A   | 4321    | ~1234   | "ROS BRO Debuff Dmg 3"<br/>"ROS BRO Debuff Stress Recv 3"<br/>"ROS BRO Stress Dot"<br/>"ROS BRO Buff Spd Perf" |                         |
+> | "beasts_roar" | "ranged" | 112.5%  |      | N/A   | 4321    | ~1234   | "ROS BRO Debuff Dmg 5"<br/>"ROS BRO Debuff Stress Recv 5"<br/>"ROS BRO Stress Dot"<br/>"ROS BRO Buff Spd Perf" |                             |
+> | "powerful_blow" | "melee"  | 72.5%   | 6 11  | 5%    | 4321    | 1   | "ROS BLO Push 1"                                                                      | .move 0 2 |
+> | "powerful_blow" | "melee"  | 78.75%   | 8 15  | 11%    | 4321    | 1   | "ROS BLO Push 3"                                                                      | .move 0 2 |
+> | "powerful_blow" | "melee"  | 92.5%   | 12 24  | 12%    | 4321    | 1   | "ROS BLO Push 5"                                                                      | .move 0 2 |
+> | "tthhuummpp" | "melee"  | 92.5%  | 2 4  | 8%    | 1    | ~12  | "ROS TMP Stun 1"                                                                      |  |
+> | "tthhuummpp" | "melee"  | 98.75%  | 3 5  | 13%    | 1    | ~12  | "ROS TMP Stun 3"                                                                      |  |
+> | "tthhuummpp" | "melee"  | 112.5%  | 4 8  | 14%    | 1    | ~12  | "ROS TMP Stun 5"                                                                      |  |
 
 
-`Beast's Roar: Debuff - 100/120/140% * dmg -10/15/20% * 3rds, Debuff - 100/120/140% * stress received percent +20% * 3rds, Dot Stress - 75% * 3 * 3rds, Buff - performer SPD 4 * 2rds, Debuff - performer * stun resistance -70% * 2rds, on miss true`
-
-`Beast's Rush: Shuffle Party: 80/90/100%`
+`Beast's Roar: Debuff - 100/120/140% * dmg -10/15/20% * 3rds, Debuff - 100/120/140% * stress received percent +20% * 3rds, Dot Stress - 75% * 3 * 3rds, Buff - performer SPD 4 * 2rds`
 
 </details>
 
@@ -1245,11 +1166,8 @@ c
 > | .id           | .chance |
 > | :------------ | :------ |
 > | "beasts_roar" | 1       |
-> | "beasts_rush" | 1       |
-
-***Beast's Roar***: At start stage of first round, this unit uses beasts roar.
-
-***Sharp Timer***: This unit has cooltime(1) for skills(beasts roar, beasts rush).
+> | "powerful_blow" | 1       |
+> | "tthhuummpp" | 1       |
 
 ---
 
@@ -1290,7 +1208,7 @@ c
 
 `Focusing Fire: Buff - tagged * dmg +100% `
 
-`Shoot That/This Thing: Buff - performer * spd +3/4/5 * 2rds * on_miss true, Mark - 3rds, Disease - 20%  * warp_stone_addiction_exposed`
+`Shoot That/This Thing: Buff - performer * spd +3/4/5 * 2rds * on_miss true, Mark - 3rds`
 
 `Suppression Fire - Stress 5, Debuff - 100/120/140% * crit -8/12/15 * atk -8/12/15 * 2rds`
 
@@ -2025,7 +1943,7 @@ c
 > | "unstable_explosion_4" | "ranged" | 248.75% |       | N/A   | 4       |         | "WT Suicide Queued"<br/>"WT PerfGrpOther Damage 3"             |                                                 |
 > | "unstable_explosion_4" | "ranged" | 262.5%  |       | N/A   | 4       |         | "WT Suicide Queued"<br/>"WT PerfGrpOther Damage 5"             |                                                 |
 
-`Die Die Flame Flame: - Blight - 100/120/140% * 2/3/4 * 3rds , Buff - dmg +50% * vs Marked, Disease - warp_stone_addiction_exposed * 20%`
+`Die Die Flame Flame: - Blight - 100/120/140% * 2/3/4 * 3rds , Buff - dmg +50% * vs Marked`
 
 `Unstable Explosion: Kill - performer, Health Damage - performer group other * 6/9/12 `
 
