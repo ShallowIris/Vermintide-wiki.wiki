@@ -128,3 +128,12 @@ Target: Performer
 
 Will drop upon killing certain enemies. Grants a quirk upon usage, and can be stored in the estate.
 
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/Halberdier Head.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/Gutter Head.png]]
+[[https://github.com/ShallowIris/Vermintide-wiki/blob/main/wiki/image/Sly Ogre Head.png]]
+
+| Name                            | Quirk                                     | Drop Table   | 
+| :--------------------------------------- |  :------------------------------------------- | :---------------- |
+| `Backroom Tryst` | `Mistwalker` |`From Gutter Runner: 2% Chance` |
+| `The Last of A Traitor` | `Mistwalker` |`From Clanrat, Stormvermin: 1% Chance` |
+| `Hunted Giant` | `Nemesis` |`From Ratogres: 3% Chance` |
