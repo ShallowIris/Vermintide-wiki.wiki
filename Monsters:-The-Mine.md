@@ -976,16 +976,20 @@ DM_weeping_blade cannot be used more than once per round.
 > | "hpa_too_horrible_to_die_alive" | -  | -  | -  | -    | 4321   | Self   | "HPA False Attr Tag"<br/>"HPA Horrible Refresh"<br/>"HPA Horrible Healp"     | blocked after using once, resurrection |
 > | "hpa_too_horrible_to_die_emerge" | -  | -  | -  | -    | 4321    | Self   | "HPA Horrible Summon CRW"<br/>"HPA Horrible Summon CRH"<br/>"HPA Kill Self"       | .is_knowledgeable false |
 
-`HPA Avalanche Summon:
-90% HP: Rib, +100% blight amount received on HPA upon death
-70% HP: Liver, +100% bleed amount received on HPA upon death
-50% HP: Heart, disable Terrifying Form upon death`
+```
+HPA Avalanche Summon:</br>
+90% HP: Rib, +100% blight amount received on HPA upon death</br>
+70% HP: Liver, +100% bleed amount received on HPA upon death</br>
+50% HP: Heart, disable Terrifying Form upon death
+```
 
-`Upon eating:
-rib - 50 damage upon eat
-liver - 50 heal, cures DoT upon eat
+```
+Upon eating:</br>
+rib - 50 damage upon eat</br>
+liver - 50 heal, cures DoT upon eat</br>
 heart - 100 heal upon eat, transfer DoT to Hell Pit Abomination
-`
+```
+
 `Stun: 140% chance`
 
 `Shuffle and push: 150% chance`
