@@ -43,6 +43,8 @@ Lay your hand on this wretched stone...
 | :--------- |  :--------------------------------- | :---------------- | :---------------------------- | 
 | Quirk Removal | Remove a random **negative** quirk | Holy Water, 100% | `신성한 기운이 삼각형과 영웅을 정화합니다.`<br/>`A holy force cleanses both triangle and the hero.`  |
 | Effect | Hero: Stress +100 | Shovel, 100% | `영웅은 끔찍한 저주를 받았습니다!`<br/>`The hero was appalled with the revelation!` |
+| Effect | Hero: SPD +3, CRIT +6% | Warpstone, 100% | `강렬한 기운이 영웅에게 흘러들어옵니다!`<br/>`Intense force flows through the hero!` |
+| Effect | Hero: Stress -20% | Laudanum, 100% | `정신을 안정시키자 문양의 뜻이 이해되기 시작합니다.`<br/>`Calm mind helps you to understand the sign.` |
 
 ## Stolen Supplies (도둑맞은 물자)
 
@@ -81,6 +83,7 @@ Let's look for something to take.
 | Loot | Drop 1 Advanced Medical Supplies | herbs, 30% | `약초로 망가진 의료품을 복구했습니다.`<br/>`Tainted medicines were restored with herbs.` |
 | Loot | Drop 1 Firewood | Shovel, 25% | `상자를 쪼개 쓸만한 보급품을 얻었습니다.`<br/>`Smashing the boxes gives you valuable provisions.` |
 | Loot | Drop 4 Torches | Shovel, 75% | `상자를 쪼개 쓸만한 보급품을 얻었습니다.`<br/>`Smashing the boxes gives you valuable provisions.` |
+| Effect | Hero: Stress -20 | Torch, 100% | `쥐들의 보급품을 태워버리자 안도감이 듭니다.`<br/>`Now the rats won't be using these provisions.` |
 
 ## Abandoned Potion Table (버려진 포션 테이블)
 
@@ -117,6 +120,9 @@ Handle paraphernalias with bare hands...
 | :--------- |  :--------------------------------- | :---------------- | :---------------------------- | 
 | Loot | Drop 1 random potion | antivenom, 100% | `오염된 포션을 해독제로 중화했습니다!`<br/>`Contaminant in the potion has been neutralized!` |
 | Effect | +25% Healing Received | herbs, 100% | `포션을 약초와 배합해 강력한 치유효과를 이끌어냅니다!`<br/>`A bottle of potion laced with herbs gives the hero potent power of regeneration!` |
+| Effect | Hero: Stress 15 | Torch, 100% | `매캐한 냄새가 납니다.`<br/>`It smells gross.` |
+| Effect | Hero: DMG +15% | Warpstone, 80% | `포션과 돌이 섞이자 기이한 기운이 발생합니다.`<br/>`Inexplicable emanation rises from the solution.` |
+| Effect | Hero: DMG -15% | Warpstone, 20% | `포션과 돌이 섞이자 기이한 기운이 발생합니다.`<br/>`Inexplicable emanation rises from the solution.` |
 
 ## Huge Warpstone Ore (대형 워프스톤 광맥)
 
@@ -191,7 +197,9 @@ Look through bladeware with care.
 | effect type     | effect       | Provision, Chance  | String | 
 | :--------- |  :--------------------------------- | :---------------- | :---------------------------- | 
 | Loot | Drop 3 Torches | Shovel, 100% | `일부 무기들은 횃불로 활용할 수 있을 것 같습니다.`<br/>`Some of them can be kindled and used as torches.` |
+| Loot | 3 Gold Tables | Herbs, 100% | `날붙이들은 팔아도 꽤 비쌀 것 같군요.`<br/>`Deterged steels would sell for hefty dough.` |
 | Effect | +20% DMG, +10% PROT | Bandage, 100% | `손을 보호하면서 꽤 쓸만한 날붙이를 발견했습니다.`<br/>`The hero found usable weapon with protected hands.` |
+| Effect | Hero: Stress -20 | Torch, 100% | `쥐들의 무기를 태워버리자 안도감이 듭니다.`<br/>`Now the rats won't be using this equipment.` |
 
 ## Furless Thing Cage (민머리 전시 철장)
 
@@ -226,6 +234,7 @@ Forcefully open the cage.
 | :--------- |  :--------------------------------- | :---------------- | :---------------------------- | 
 | Summon | 2 Mutated Rat Wolves, 1 Unclean Hybrid | Shovel, 100% | `철장이 열리자 이를 눈치챈 주인이 돌아왔습니다!`<br/>`Upon opening the cage, the owner noticed it and returned!` |
 | Effect | Stress -25 | Skeleton Key, 100% | `갇혀있던 인질을 성공적으로 구출했습니다!`<br/>`Successfully rescued the victim!` |
+| Effect | Party: Stress +5 | Torch, 100% | `갇혀있는 사람이 비명을 지르며 타들어갑니다!`<br/>`Why would you set them on fire?!` |
 
 ## Unfinished Doomwheel (미완성된 둠휠)
 
@@ -263,7 +272,8 @@ Mess around with this machine.
 | :--------- |  :--------------------------------- | :---------------- | :---------------------------- | 
 | Quirk | Warp Engineer Quirk | Shovel, 20% | `정교한 공학 설계가 영감을 불어넣었습니다!`<br/>`Delicate engineering inspires the hero!` |
 | Quirk | Random Positive Quirk | Shovel, 80% | `정교한 공학 설계에 영감을 불어넣었습니다!`<br/>`Delicate engineering inspires the hero!` |
-| Loot | 1 "G" + Drop 1 random potion, or a warpstone | Torch, 100% | `횃불로 태우자 잔해들이 결정화됩니다.`<br/>`Burning it left us with crystalized gems.` |
+| Loot | 1 Gem + Drop 1 random potion, or a warpstone | Torch, 100% | `횃불로 태우자 잔해들이 결정화됩니다.`<br/>`Burning it left us with crystalized gems.` |
+| Loot | 3 Gem Tables | Warpstone, 100% | `워프스톤 배터리가 안정화되며 회수가 가능해졌습니다.`<br/>`Retrieve the battery after stabilizing it.` |
 
 ## Sack Rat's Stash (주머니쥐의 상자): Secret Room
 
