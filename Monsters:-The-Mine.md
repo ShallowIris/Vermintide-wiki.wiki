@@ -631,7 +631,8 @@ DM_weeping_blade cannot be used more than once per round.
 > | :------ | :-- | :-- | :--- | :-- | :------- | :--------- | :-------- | :--------- | :------- |
 > | darkest | 215 | 35% | 30%  | 10  | 140%     | 110%       | 90%       | 120%       | 70%      |
 
-**PAHSE 3**
+**PHASE 3**
+> **INITIATIVE**: 2 per rds
 > |         | hp  | def | prot | spd | stun_res | poison_res | bleed_res | debuff_res | move_res |
 > | :------ | :-- | :-- | :--- | :-- | :------- | :--------- | :-------- | :--------- | :------- |
 > | darkest | 215 | 35% | 30%  | 10  | 140%     | 110%       | 90%       | 120%       | 70%      |
