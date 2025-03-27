@@ -124,9 +124,9 @@
 
 > |            | hp  | def    | prot | spd | stun_res | poison_res | bleed_res | debuff_res | move_res |
 > | :--------- | :-- | :----- | :--- | :-- | :------- | :--------- | :-------- | :--------- | :------- |
-> | apprentice | 12  | 0%     | 30%  | 6   | 45%      | 10%        | 10%       | 20%        | 30%      |
-> | veteran    | 17  | 8.75%  | 30%  | 7   | 65%      | 30%        | 30%       | 40%        | 50%      |
-> | champion   | 25  | 22.50% | 30%  | 8   | 85%      | 50%        | 50%       | 60%        | 70%      |
+> | apprentice | 12  | 0%     | 10%  | 6   | 45%      | 10%        | 10%       | 20%        | 30%      |
+> | veteran    | 17  | 8.75%  | 10%  | 7   | 65%      | 30%        | 30%       | 40%        | 50%      |
+> | champion   | 25  | 22.50% | 10%  | 8   | 85%      | 50%        | 50%       | 60%        | 70%      |
 
 </details>
 
@@ -134,19 +134,16 @@
 
 > | .id                 | .type   | .atk   | .dmg | .crit | .launch | .target | .effect                                                      | .misc               |
 > | :------------------ | :------ | :----- | :--- | :---- | :------ | :------ | :----------------------------------------------------------- | :------------------ |
-> | "hymn_of_vengeance" |         |        |      |       | 4321    |         | "PMM HoV Riposte"                                            | .per_battle_limit 1 |
-> | "hymn_of_vengeance" |         |        |      |       | 4321    |         | "PMM HoV Riposte"                                            | .per_battle_limit 1 |
-> | "hymn_of_vengeance" |         |        |      |       | 4321    |         | "PMM HoV Riposte"                                            | .per_battle_limit 1 |
-> | "rusty_blow"        | "melee" | 82.5%  | 1 1  | 6%    | 4321    | 1234    | "PMM RB Blight 1"<br/>"PMM RB Stun 1"<br/>"PMM RB Actor Dot" |                     |
-> | "rusty_blow"        | "melee" | 88.75% | 1 2  | 11%   | 4321    | 1234    | "PMM RB Blight 3"<br/>"PMM RB Stun 3"<br/>"PMM RB Actor Dot" |                     |
-> | "rusty_blow"        | "melee" | 102.5% | 1 3  | 12%   | 4321    | 1234    | "PMM RB Blight 5"<br/>"PMM RB Stun 5"<br/>"PMM RB Actor Dot" |                     |
-> | "riposte"           | "melee" | 82.5%  | 1 1  | -    | 4321    | 1234    | "PMM Riposte Blight 1"                                       |                     |
-> | "riposte"           | "melee" | 88.75% | 1 1  | -    | 4321    | 1234    | "PMM Riposte Blight 3"                                       |                     |
-> | "riposte"           | "melee" | 102.5% | 1 1  | -    | 4321    | 1234    | "PMM Riposte Blight 5"                                       |                     |
+> | "hymn_of_vengeance" |         |        |      |       | 4321    |         | "PM Hymn Self DMG Buff 1"                                            | .per_battle_limit 1 |
+> | "hymn_of_vengeance" |         |        |      |       | 4321    |         | "PM Hymn Self DMG Buff 3"                                            | .per_battle_limit 1 |
+> | "hymn_of_vengeance" |         |        |      |       | 4321    |         | "PM Hymn Self DMG Buff 5"                                            | .per_battle_limit 1 |
+> | "rusty_blow"        | "melee" | 82.5%  | 2 3  | 6%    | 4321    | 1234    | "PMM RB Blight 1"<br/>"PMM RB Stun 1"<br/>"PMM RB Actor Dot" "PM SPD Buff" |                     |
+> | "rusty_blow"        | "melee" | 88.75% | 3 5  | 11%   | 4321    | 1234    | "PMM RB Blight 3"<br/>"PMM RB Stun 3"<br/>"PMM RB Actor Dot" "PM SPD Buff" |                     |
+> | "rusty_blow"        | "melee" | 102.5% | 4 6  | 12%   | 4321    | 1234    | "PMM RB Blight 5"<br/>"PMM RB Stun 5"<br/>"PMM RB Actor Dot" "PM SPD Buff" |                     |
 
-`Hymn of Vengeance: Riposte - [Blight - 100/120/140% * 4/6/8 * 1rds] * hit chance add 100% * miss chance add 100%`
+`Hymn of Vengeance: Free action when HP goes below 50%, DMG +2/3/4 until the end of combat`
 
-`Rusty Blow: Blight - 100/120/140% * 2/3/4 * 3rds, Stun - 100/120/140% * 1rds`
+`Rusty Blow: Blight - 100/120/140% * 2/3/4 * 3rds, Stun - 100/120/140% * 1rds, SPD +1`
 
 </details>
 
@@ -154,10 +151,9 @@
 
 > | .id                 | .chance |
 > | :------------------ | :------ |
-> | "hymn_of_vengeance" | 1       |
 > | "rusty_blow"        | 1       |
 
-***MUSICIAN***: At first round, this unit sings vengenful hymn(Blight - 100/120/140% * 4/6/8 on ripsote).
+***MUSICIAN***: If HP goes below 50%, this unit sings vengeful hymn.
 
 ***Scar Maker***: Rusty Blow leaves scar on target(actor dot - *poetid scar*).
 
@@ -177,9 +173,9 @@
 
 > |            | hp  | def    | prot | spd | stun_res | poison_res | bleed_res | debuff_res | move_res |
 > | :--------- | :-- | :----- | :--- | :-- | :------- | :--------- | :-------- | :--------- | :------- |
-> | apprentice | 12  | 0%     | 30%  | 6   | 45%      | 10%        | 10%       | 20%        | 30%      |
-> | veteran    | 17  | 8.75%  | 30%  | 7   | 65%      | 30%        | 30%       | 40%        | 50%      |
-> | champion   | 25  | 22.50% | 30%  | 8   | 85%      | 50%        | 50%       | 60%        | 70%      |
+> | apprentice | 12  | 0%     | 10%  | 6   | 45%      | 10%        | 10%       | 20%        | 30%      |
+> | veteran    | 17  | 8.75%  | 10%  | 7   | 65%      | 30%        | 30%       | 40%        | 50%      |
+> | champion   | 25  | 22.50% | 10%  | 8   | 85%      | 50%        | 50%       | 60%        | 70%      |
 
 </details>
 
@@ -187,19 +183,17 @@
 
 > | .id                 | .type   | .atk   | .dmg | .crit | .launch | .target | .effect                                                             | .misc               |
 > | :------------------ | :------ | :----- | :--- | :---- | :------ | :------ | :------------------------------------------------------------------ | :------------------ |
-> | "hymn_of_vengeance" |         |        |      |       | 4321    |         | "PMS HoV Riposte"                                                   | .per_battle_limit 1 |
-> | "hymn_of_vengeance" |         |        |      |       | 4321    |         | "PMS HoV Riposte"                                                   | .per_battle_limit 1 |
-> | "hymn_of_vengeance" |         |        |      |       | 4321    |         | "PMS HoV Riposte"                                                   | .per_battle_limit 1 |
-> | "rusty_slice"       | "melee" | 82.5%  | 3 5  | 6%    | 4321    | 1234    | "PMS RS Blight 1"<br/>"PMS RS Black Plague"<br/> "PMS RS Actor Dot" |                     |
-> | "rusty_slice"       | "melee" | 88.75% | 3 7  | 11%   | 4321    | 1234    | "PMS RS Blight 3"<br/>"PMS RS Black Plague"<br/> "PMS RS Actor Dot" |                     |
-> | "rusty_slice"       | "melee" | 102.5% | 5 11 | 12%   | 4321    | 1234    | "PMS RS Blight 5"<br/>"PMS RS Black Plague"<br/> "PMS RS Actor Dot" |                     |
-> | "riposte"           | "melee" | 82.5%  | 1 1  | -     | 4321    | 1234    | "PMS Riposte Blight 1"                                              |                     |
-> | "riposte"           | "melee" | 88.75% | 1 1  | -     | 4321    | 1234    | "PMS Riposte Blight 3"                                              |                     |
-> | "riposte"           | "melee" | 102.5% | 1 1  | -     | 4321    | 1234    | "PMS Riposte Blight 5"                                              |                     |
+> | "hymn_of_vengeance" |         |        |      |       | 4321    |         | "PM Hymn Self DMG Buff 1"                                            | .per_battle_limit 1 |
+> | "hymn_of_vengeance" |         |        |      |       | 4321    |         | "PM Hymn Self DMG Buff 3"                                            | .per_battle_limit 1 |
+> | "hymn_of_vengeance" |         |        |      |       | 4321    |         | "PM Hymn Self DMG Buff 5"                                            | .per_battle_limit 1 |
+> | "rusty_slice"       | "melee" | 82.5%  | 3 6  | 6%    | 4321    | 1234    | "PMS RS Blight 1"<br/>"PMS RS Black Plague"<br/> "PMS RS Actor Dot" "PM SPD Buff" |                     |
+> | "rusty_slice"       | "melee" | 88.75% | 4 9  | 11%   | 4321    | 1234    | "PMS RS Blight 3"<br/>"PMS RS Black Plague"<br/> "PMS RS Actor Dot" "PM SPD Buff" |                     |
+> | "rusty_slice"       | "melee" | 102.5% | 6 11 | 12%   | 4321    | 1234    | "PMS RS Blight 5"<br/>"PMS RS Black Plague"<br/> "PMS RS Actor Dot" "PM SPD Buff" |                     |
 
-`Hymn of Vengeance: Riposte - [Blight - 100/120/140% * 4/6/8 * 1rds] * hit chance add 100% * miss chance add 100%`
 
-`Rusty Slice: Blight - 100/120/140% * 2/3/4 * 3rds, Disease - 12% * the black plague, Actor Dot - 1000% * poetid scar`
+`Hymn of Vengeance: Free action when HP goes below 50%, DMG +2/3/4 until the end of combat`
+
+`Rusty Slice: Blight - 100/120/140% * 2/3/4 * 3rds, Disease - 12% * the black plague, Actor Dot - 1000% * poetid scar, SPD +1`
 
 </details>
 
@@ -207,10 +201,9 @@
 
 > | .id                 | .chance |
 > | :------------------ | :------ |
-> | "hymn_of_vengeance" | 1       |
 > | "rusty_slice"       | 1       |
 
-***MUSICIAN***: At first round, this unit sings vengenful hymn(Blight - 100/120/140% * 4/6/8 on ripsote).
+***MUSICIAN***: If HP goes below 50%, this unit sings vengeful hymn.
 
 ***Scar Maker***: Rusty Slice leaves scar on target(actor dot - *poetid scar*).
 
@@ -226,12 +219,12 @@
 
 <details><summary>STAT</summary>
 
-> **TYPE**: RAT, UNHOLY<br/>**INITIATIVE**: 1 per rds
+> **TYPE**: RAT, UNHOLY<br/>**INITIATIVE**: 1 per rds<br/>Nullifies any healing debuff
 
 **DEVOTING**
 > |            | hp  | def    | prot | spd | stun_res | poison_res | bleed_res | debuff_res | move_res |
 > | :--------- | :-- | :----- | :--- | :-- | :------- | :--------- | :-------- | :--------- | :------- |
-> | apprentice | 66  | 0%     | 10%  | 0   | 225%     | 20%        | 20%       | 0%         | 50%      |
+> | apprentice | 75  | 0%     | 10%  | 0   | 225%     | 20%        | 20%       | 0%         | 50%      |
 > | champion   | 100 | 22.50% | 10%  | 0   | 265%     | 60%        | 60%       | 40%        | 90%      |
 
 **SACRIFICE**
@@ -246,8 +239,8 @@
 
 > | .id                  | .type    | .atk    | .dmg  | .crit | .launch | .target | .effect                                                                           | .misc |
 > | :------------------- | :------- | :------ | :---- | :---- | :------ | :------ | :-------------------------------------------------------------------------------- | :---- |
-> | "book_of_woes"       |          | INF     |       |       | 4321    | 1234   | "PP BoW Main Target"<br/>"PP BOW Heal Perf 1"<br/>"PP BOW Cure Perf"<br/>"To PP D" |       |
-> | "book_of_woes"       |          | INF     |       |       | 4321    | 1234   | "PP BoW Main Target"<br/>"PP BOW Heal Perf 5"<br/>"PP BOW Cure Perf"<br/>"To PP F" |       |
+> | "book_of_woes"       |          | INF     |       |       | 4321    | 1234   | "PP BoW Main Target"<br/>"PP BOW Heal Perf 1"<br/>"PP BOW Cure Perf"<br/>"PP BoW Maim Target"<br/>"To PP D" |       |
+> | "book_of_woes"       |          | INF     |       |       | 4321    | 1234   | "PP BoW Main Target"<br/>"PP BOW Heal Perf 5"<br/>"PP BOW Cure Perf"<br/>"PP BoW Maim Target"<br/>"To PP F" |       |
 > | "corrupting_frail"   | "melee"  | 102.5%  | 6 9  | 6%    | 4321     | 1234    | "PP CF Blight 1"<br/>"PP CF Stress"   |       |
 > | "corrupting_frail"   | "melee"  | 122.5%  | 11 16 | 12%   | 4321    | 1234    | "PP CF Blight 5"<br/>"PP CF Stress"   |       |
 > | "pestilent_rallying" |          | 102.5%  |       |       | 4321    | ~1234   | "PP PR Stress 1"<br/>"PP PR Summon 1"                                             | .is_continue_turn true     |
@@ -268,8 +261,8 @@
 
 > | .id               | .type    | .atk    | .dmg | .crit | .launch | .target | .effect                                          | .misc |
 > | :---------------- | :------- | :------ | :--- | :---- | :------ | :------ | :----------------------------------------------- | :---- |
-> | "poisonous_fumes" | "ranged" | 102.5%  | 2    | 6%    | 4321    | ~1234   | "PP PH2 PF Blight 1"<br/> "PP PF Debuff HealP 1" |       |
-> | "poisonous_fumes" | "ranged" | 122.5%  | 4    | 12%   | 4321    | ~1234   | "PP PH2 PF Blight 5"<br/> "PP PF Debuff HealP 5" |       |
+> | "poisonous_fumes" | "ranged" | 102.5%  | 2    | 6%    | 4321    | ~1234   | "PP PH2 PF Blight 1"<br/> "PP PF Debuff HealP 1" |  also triggered at the end of a round     |
+> | "poisonous_fumes" | "ranged" | 122.5%  | 4    | 12%   | 4321    | ~1234   | "PP PH2 PF Blight 5"<br/> "PP PF Debuff HealP 5" |  also triggered at the end of a round     |
 
 `Poisonous Fumes: Poison - 100/120/140% * 2/3 * 3rds, Debuff - 500% * heal received percent -20%`
 
@@ -307,8 +300,8 @@
 
 > |            | hp  | def    | prot | spd | stun_res | poison_res | bleed_res | debuff_res | move_res |
 > | :--------- | :-- | :----- | :--- | :-- | :------- | :--------- | :-------- | :--------- | :------- |
-> | apprentice | 17  | 0%     | 0%  | 0   | 500%     | 0%        | 500%       | 0%         | 500%      |
-> | champion   | 35  | 0%     | 0%  | 0   | 500%     | 40%       | 500%       | 40%        | 500%      |
+> | apprentice | 22  | 0%     | 0%  | 0   | 500%     | 0%        | 500%       | 0%         | 500%      |
+> | champion   | 45  | 0%     | 0%  | 0   | 500%     | 40%       | 500%       | 40%        | 500%      |
 
 </details>
 
