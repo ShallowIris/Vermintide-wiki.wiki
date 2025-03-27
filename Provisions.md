@@ -1,4 +1,4 @@
-# Potions
+# 포션 (Potions)
 
 Potions target only performer, unless Moulder District is built. In the latter case, it will target performer_group.
 
@@ -120,4 +120,11 @@ Target: Performer
 
 | effect                              | drop table                                                                                      | duration   | 
 | :--------------------------------------------------------------- |  :------------------------------------------- | :---------------- |
-| `Tends Warpstone Addiction` | `From Plague Priest: 12 per difficulty` |`instant`
+| `Tends Warpstone Addiction` | `From Plague Priest: 3 per difficulty`</br></br>`From Plague Monks: 5% chance` |`instant`
+
+
+
+# Quirk items
+
+Will drop upon killing certain enemies. Grants a quirk upon usage, and can be stored in the estate.
+
