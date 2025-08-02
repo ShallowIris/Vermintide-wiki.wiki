@@ -60,7 +60,7 @@ CoM Random Quirks: 22, Pos 11, Neg 9, Dis 2 (Base Chance 1)
 | WSA - Exposed   | `spd +1`<br/>`DMG +15%` | `stress recv +0.15`                                                                                                                                                                                                                              | CC <br/> Other WSAs <br/> Darkwraith, Pelagic <br/> Shivering (Mountain)  | 12~14 rds    |
 | WSA - Tended    |  `spd +1`<br/>`DMG +10%`<br/>`Disease Resist -20%` |                                                                                                                                                                            | Other WSAs |  indefinite    |
 
-* 20 rds passes when in hamlet
+* WSA - Exposed does not progress in town
 
 # Disease
 
